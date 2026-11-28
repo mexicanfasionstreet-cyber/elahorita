@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-11-25T13:17:25-08:00",
-  "origen": "nota",
-  "titulo": "Despiden en redes a joven hallado sin vida en la Vía Corta Parral - Chihuahua",
-  "link": "https://www.nmas.com.mx/puebla/seguridad/accidentes/choque-auto-barda-derribada-lateral-via-corta-santa-ana-central-abasto-puebla/",
-  "entidades": [
-   "chihuahua",
-   "corta",
-   "despiden",
-   "parral",
-   "via"
-  ],
-  "video": "https://youtube.com/shorts/5b8IAlXkgQ8"
- },
- {
   "cuando": "2026-11-25T15:02:59-08:00",
   "origen": "franja-tarde",
   "titulo": "México propone a China rastrear precursores químicos y reforzar controles aduaneros",
@@ -195,5 +181,18 @@
    "rica"
   ],
   "video": "https://youtube.com/shorts/_XShZZ7iuDY"
+ },
+ {
+  "cuando": "2026-11-28T15:02:19-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Activan Alerta Naranja por fuertes lluvias en las 16 alcaldías de la CDMX",
+  "link": "https://lopezdoriga.com/nacional/activan-alerta-naranja-por-fuertes-lluvias-en-las-16-alcaldias-de-la-cdmx/",
+  "entidades": [
+   "activan",
+   "alerta",
+   "cdmx",
+   "naranja"
+  ],
+  "video": "https://youtube.com/shorts/1tdLDv5YROk"
  }
 ]

@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 124,
+ "segundos_estimados": 45.9,
+ "historias": [
+  {
+   "titulo": "Activan Alerta Naranja por fuertes lluvias en las 16 alcaldías de la CDMX",
+   "link": "https://lopezdoriga.com/nacional/activan-alerta-naranja-por-fuertes-lluvias-en-las-16-alcaldias-de-la-cdmx/",
+   "seccion": "clima",
+   "medios": 4,
+   "score": 77.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/1280px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "Catedral_Metropolitana_de_la_Ciudad_de_México_1.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "CDMX activa Alerta Naranja por lluvias fuertes en las 16 alcaldías",
+  "gancho": "Se esperan lluvias fuertes en toda la ciudad, con posibles encharcamientos e inundaciones en calles y avenidas.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "Protección Civil activó la Alerta Naranja por lluvias fuertes en las 16 alcaldías de la Ciudad de México. Aplica desde la mañana de este sábado 28 de noviembre y hasta la madrugada del domingo 29. Se esperan precipitaciones de entre 30 y 49 milímetros. Con eso puede haber encharcamientos, inundaciones y corrientes de agua en calles y avenidas. La recomendación es no cruzar vialidades inundadas, no caminar sobre puentes ni banquetas con corriente, y no refugiarse debajo de árboles. También piden mantenerse informados y, si se puede, esperar a que baje la lluvia antes de salir.",
+    "pantalla": "Alerta Naranja en las 16 alcaldías de la CDMX",
+    "foto": "Ciudad de México",
+    "foto2": "",
+    "datos": [
+     "16 alcaldías en alerta",
+     "De 30 a 49 milímetros",
+     "Sábado 28 y domingo 29"
+    ]
+   }
+  ],
+  "cierre": "Aquí en El Ahorita te seguimos contando cómo va el clima.",
+  "gancho_pantalla": "ALERTA NARANJA EN CDMX"
+ }
+}

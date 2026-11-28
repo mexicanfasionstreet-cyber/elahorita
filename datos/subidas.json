@@ -1,26 +1,4 @@
 {
- "2026-11-21": [
-  {
-   "hora": "05:02",
-   "id": "sQSSxwxNbv8",
-   "titulo": "La Nueva Familia Michoacana: EU acusa a 21 personas con ley RICO"
-  },
-  {
-   "hora": "12:03",
-   "id": "1UKsH3pxy_Q",
-   "titulo": "Capturan a 'Chapo Isidro' en Sinaloa y lo trasladan a la CDMX"
-  },
-  {
-   "hora": "15:03",
-   "id": "zkPCjbo9uog",
-   "titulo": "Captura del Chapo Isidro en Sinaloa: EU reconoce a las fuerzas mexicanas"
-  },
-  {
-   "hora": "20:03",
-   "id": "wT0Kl20IvpQ",
-   "titulo": "Detenido El Chapo Isidro en Sinaloa y ciberataque al FBI"
-  }
- ],
  "2026-11-22": [
   {
    "hora": "05:03",
@@ -146,6 +124,13 @@
    "hora": "20:02",
    "id": "h143Ni_uzi8",
    "titulo": "Caro Quintero recibe oferta de acuerdo en EU para declararse culpable"
+  }
+ ],
+ "2026-11-28": [
+  {
+   "hora": "05:02",
+   "id": "e20t5Pe6F8U",
+   "titulo": "Costa Rica le niega la entrada a la relatora de la ONU Francesca Albanese"
   }
  ]
 }

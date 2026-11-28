@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 163,
+ "segundos_estimados": 60.4,
+ "historias": [
+  {
+   "titulo": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
+   "link": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 88.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Conferencia_emergencia_Palestina-Joel_Gonz%C3%A1lez_21.jpg/1280px-Conferencia_emergencia_Palestina-Joel_Gonz%C3%A1lez_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Fotografía oficial de la Presidencia de Colombia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Conferencia_emergencia_Palestina-Joel_Gonz%C3%A1lez_21.jpg",
+    "credito": "Fotografía oficial de la Presidencia de Colombia (Public domain), Wikimedia Commons",
+    "termino": "Francesca Albanese",
+    "archivo": "Conferencia_emergencia_Palestina-Joel_González_21.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/062_Lesson%27s_motmot_in_San_Jos%C3%A9_Province_Photo_by_Giles_Laurent.jpg/1280px-062_Lesson%27s_motmot_in_San_Jos%C3%A9_Province_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Giles Laurent",
+    "pagina": "https://commons.wikimedia.org/wiki/File:062_Lesson%27s_motmot_in_San_Jos%C3%A9_Province_Photo_by_Giles_Laurent.jpg",
+    "credito": "Giles Laurent (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "062_Lesson's_motmot_in_San_José_Province_Photo_by_Giles_Laurent.jpg",
+    "termino": "San José"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Costa Rica le niega la entrada a la relatora de la ONU Francesca Albanese",
+  "gancho": "Una relatora de la ONU terminó durmiendo en el suelo de un aeropuerto porque Costa Rica no la dejó entrar.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos, llegó a Costa Rica para recibir un título honoris causa de la Universidad de Costa Rica. Las autoridades migratorias le impidieron ingresar al país. Durmió la noche del jueves en el suelo de una sala del aeropuerto internacional de San José y al día siguiente asistió a la ceremonia a distancia, desde su computadora. Afuera se desató una tormenta diplomática para el Gobierno de Laura Fernández, alineado con Donald Trump. Albanese criticó la decisión y dijo: conoce la cara del imperio el día que le tocas los nervios. El director de Migración, Omer Badilla, alegó que el impedimento responde a una alerta internacional. La Sala Constitucional admitió un recurso de hábeas corpus y ordenó frenar su expulsión hasta analizar las explicaciones del Ejecutivo.",
+    "foto": "Francesca Albanese",
+    "foto2": "San José",
+    "datos": [
+     "Durmió en el aeropuerto",
+     "Honoris causa de la UCR",
+     "Hábeas corpus admitido"
+    ],
+    "pantalla": "Costa Rica bloquea entrada a relatora de la ONU"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "VETO A LA ONU EN COSTA RICA"
+ }
+}

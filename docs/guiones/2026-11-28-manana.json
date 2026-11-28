@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 165,
+ "segundos_estimados": 61.1,
+ "historias": [
+  {
+   "titulo": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
+   "link": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 85.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Encontro_com_relatora_especial_da_ONU%2C_Francesca_Albanese_-_Out.24_%2854304991415%29_%28cropped%29.jpg/1280px-Encontro_com_relatora_especial_da_ONU%2C_Francesca_Albanese_-_Out.24_%2854304991415%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Esquerda.net",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Encontro_com_relatora_especial_da_ONU,_Francesca_Albanese_-_Out.24_(54304991415)_(cropped).jpg",
+    "credito": "Esquerda.net (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Francesca Albanese",
+    "archivo": "Encontro_com_relatora_especial_da_ONU,_Francesca_Albanese_-_Out.24_(54304991415)_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Juan_Santamaria_Airport_SJO_12_2009_4900.jpg/1280px-Juan_Santamaria_Airport_SJO_12_2009_4900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Mariordo Mario Roberto Duran Ortiz/Mario Duran Valerio",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Juan_Santamaria_Airport_SJO_12_2009_4900.jpg",
+    "credito": "Mariordo Mario Roberto Duran Ortiz/Mario Duran Valerio (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Aeropuerto Internacional Juan Santamaría",
+    "archivo": "Juan_Santamaria_Airport_SJO_12_2009_4900.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Francesca Albanese sale de Costa Rica y llega a México",
+  "gancho": "Costa Rica le negó la entrada y ahora la relatora de la ONU ya está en México.",
+  "gancho_pantalla": "ALBANESE LLEGA A MÉXICO",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Albanese deja Costa Rica y viaja a México",
+    "texto": "La relatora especial de la ONU para los Territorios Palestinos Ocupados, Francesca Albanese, ya está en México. Salió de Costa Rica este sábado, después de permanecer casi dos días varada en el aeropuerto internacional Juan Santamaría, a donde llegó el jueves procedente de París. Migración de Costa Rica le negó el ingreso por motivos de seguridad nacional. Su director, Omer Badilla, dijo que pesa sobre ella una alerta internacional por presuntos vínculos con actos terroristas. Albanese lo rechazó: afirmó que defender los derechos humanos no es terrorismo y que el gobierno costarricense difundió informaciones falsas. La Universidad de Costa Rica la había invitado a recibir un doctorado honoris causa, y el acto se celebró igual, con ella participando por videollamada desde el aeropuerto. Desde su despacho informaron que tiene previsto quedarse en México hasta finales de la próxima semana.",
+    "foto": "Francesca Albanese",
+    "foto2": "Aeropuerto Internacional Juan Santamaría",
+    "datos": [
+     "Casi dos días varada",
+     "Doctorado honoris causa",
+     "Se queda en México"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

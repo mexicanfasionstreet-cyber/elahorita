@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 78,
+ "segundos_estimados": 28.9,
+ "historias": [
+  {
+   "titulo": "Costa Rica niega el ingreso a la relatora especial de la ONU sobre palestinos; llega a México - AP News",
+   "link": "https://apnews.com/article/albanese-costa-rica-mexico-onu-palestinos-gaza-israel-8f2c685ec7f7841bfcdb7f9fde120daf",
+   "seccion": "migracion",
+   "medios": 6,
+   "score": 91.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Francesca_albanese_-_Berlin_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Laryllian",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Francesca_albanese_-_Berlin_-_2025.jpg",
+    "credito": "Laryllian (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Francesca Albanese",
+    "archivo": "Francesca_albanese_-_Berlin_-_2025.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Costa_Rica%2C_Lim%C3%B3n%2C_Veragua_Rainforest_%28Trichonephila_clavipes%29.jpg/1280px-Costa_Rica%2C_Lim%C3%B3n%2C_Veragua_Rainforest_%28Trichonephila_clavipes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Dr. Thomas Liptak",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Costa_Rica,_Lim%C3%B3n,_Veragua_Rainforest_(Trichonephila_clavipes).jpg",
+    "credito": "Dr. Thomas Liptak (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Costa_Rica,_Limón,_Veragua_Rainforest_(Trichonephila_clavipes).jpg",
+    "termino": "Costa Rica"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Francesca Albanese llega a México tras prohibición de Costa Rica",
+  "gancho": "La relatora de la ONU sobre los palestinos ya está en México después de que Costa Rica le cerrara la puerta.",
+  "gancho_pantalla": "ALBANESE LLEGA A MÉXICO",
+  "notas": [
+   {
+    "kicker": "MIGRACIÓN",
+    "pantalla": "Albanese llega a México tras negativa de Costa Rica",
+    "texto": "Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos, ya está en México. Llegó después de que Costa Rica le negara el ingreso a su país, un caso que ya les contamos hoy. La negativa de Costa Rica quedó como el antecedente inmediato de esta llegada.",
+    "foto": "Francesca Albanese",
+    "foto2": "Costa Rica",
+    "datos": [
+     "Relatora especial de la ONU",
+     "Costa Rica le negó el ingreso",
+     "Ahora está en México"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

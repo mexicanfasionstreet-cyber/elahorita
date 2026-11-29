@@ -1,3 +1,75 @@
-2026-11-28 19:55 Tijuana · franja pendiente: ninguna
+2026-11-28 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (21.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 71
+
+1099 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+309 nuevas, 21588 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  131 historias desde 28 15:00
+    91.8 peso  24.0 · Costa Rica niega el ingreso a la relatora especial de la ONU sobre pal
+    84.7 peso  18.0 · Vinculan a proceso a 'Chapo Isidro' y dos operadores
+    78.2 peso  13.0 · Hugo Aguilar presenta libro en la FIL Guadalajara
+    71.7 peso  15.5 · Asesinan a Julio César Osuna, regidor del Partido Verde en Culiacán
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-28-noche.json --link https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlRaM2phRnlzNGJtZ1hVeVN5MUxNTkd0YnhkSzBQOFIxY3EyQUF5R3RLZjVpMFo4STVTZ3pOUWx4c2dsWFdVMDFQY011dE9zSzZnQlI3bWJFLVBwZlcxZG41WndpbmJqUWtlZ3hoNmpnRmU3NEJJd0daRzB1VHowdlBTa1hOZ1drNGdPZkhkcll5WF9XR19WSXpiQk5yYXkxdXZlZlVFZE1NQVJfUmtUWklkQQ?oc=5 --previo "Ni EE.UU. llegó tan lejos": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos --link https://www.reforma.com/vinculan-a-proceso-a-chapo-isidro-y-dos-operadores/ar3323639 --previo  --reserva https://www.eluniversal.com.mx/nacion/hugo-aguilar-presenta-libro-en-la-fil-guadalajara-no-basta-con-haber-sido-votados-fallos-deben-impactar-positivamente-dice/ --reserva https://24-horas.mx/estados/asesinan-a-julio-cesar-osuna-regidor-del-partido-verde-en-culiacan/
+  (14.5 s)
+  material nota 1: 0 palabras de https://apnews.com/article/albanese-costa-rica-mexico-onu-pa
+  material nota 2: 45 palabras de https://www.reforma.com/vinculan-a-proceso-a-chapo-isidro-y-
+aviso: la nota 1 tiene poco material (19 palabras); se quita
+aviso: la nota 2 tiene poco material (51 palabras); se quita
+  material nota 1: 0 palabras de https://www.eluniversal.com.mx/nacion/hugo-aguilar-presenta-
+  material nota 1: 0 palabras de https://24-horas.mx/estados/asesinan-a-julio-cesar-osuna-reg
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 78 palabras ~ 29 s ---
+
+TITULO YOUTUBE: Francesca Albanese llega a México tras prohibición de Costa Rica
+GANCHO: La relatora de la ONU sobre los palestinos ya está en México después de que Costa Rica le cerrara la puerta.
+
+[MIGRACIÓN] Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos, ya está en México. Llegó después de que Costa Rica le negara el ingreso a su país, un caso que ya les contamos hoy. La negativa de Costa Rica quedó como el antecedente inmediato de esta llegada.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Costa Rica niega el ingreso a la relatora especial de la ONU sobre pal (6 medios)
+  foto nota 1: Francesca Albanese -> Laryllian (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Costa Rica -> Dr. Thomas Liptak (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-28-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-28-noche.json
+  (5.7 s)
+guion 2026-11-28-noche.json · 78 palabras · proveedor elevenlabs
+
+  gancho     6.40 s  [elevenlabs]  21 palabras con tiempo  La relatora de la ONU sobre los palestinos y…
+  nota1     16.00 s  [elevenlabs]  48 palabras con tiempo  Francesca Albanese, relatora especial de la …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 26.36 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-28-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-28-noche.json
+  (28.6 s)
+  diapositiva 00-gancho.png · tomas: principal(6.7)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(3.0) dato(3.0) foto2(2.5) principal(2.5)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 70 estados · 395 cuadros · 26.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-28-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-28-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-28-noche-portada.jpg
+duracion: 26.4 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-28-noche.mp4
+  titulo: Francesca Albanese llega a México tras prohibición de Costa Rica
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/ldBBRG9h3JA
+

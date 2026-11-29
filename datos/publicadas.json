@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-11-25T15:02:59-08:00",
-  "origen": "franja-tarde",
-  "titulo": "México propone a China rastrear precursores químicos y reforzar controles aduaneros",
-  "link": "https://lopezdoriga.com/internacional/mexico-propone-a-china-rastrear-precursores-quimicos-y-reforzar-controles-aduaneros/",
-  "entidades": [
-   "china",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/36l4ILzLua0"
- },
- {
   "cuando": "2026-11-25T20:03:02-08:00",
   "origen": "franja-noche",
   "titulo": "Muere a los 65 años el guitarrista de la banda de pop Duran Duran",
@@ -194,5 +183,20 @@
    "naranja"
   ],
   "video": "https://youtube.com/shorts/1tdLDv5YROk"
+ },
+ {
+  "cuando": "2026-11-28T20:01:49-08:00",
+  "origen": "franja-noche",
+  "titulo": "Costa Rica niega el ingreso a la relatora especial de la ONU sobre palestinos; llega a México - AP News",
+  "link": "https://apnews.com/article/albanese-costa-rica-mexico-onu-palestinos-gaza-israel-8f2c685ec7f7841bfcdb7f9fde120daf",
+  "entidades": [
+   "ap",
+   "costa",
+   "mexico",
+   "news",
+   "onu",
+   "rica"
+  ],
+  "video": "https://youtube.com/shorts/ldBBRG9h3JA"
  }
 ]

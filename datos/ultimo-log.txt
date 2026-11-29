@@ -1,3 +1,80 @@
-2026-11-29 04:55 Tijuana · franja pendiente: ninguna
+2026-11-29 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (17.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 83
+
+1081 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+394 nuevas, 21982 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  201 historias desde 28 20:00
+    78.6 peso  29.5 · The Beach Boys co-founder Mike Love dies aged 85
+    75.2 peso  16.5 · China advierte que la “reunificación” con Taiwán es “inevitable” tras 
+    75.1 peso  23.5 · Desfile del Día de Acción de Gracias
+    74.4 peso  13.0 · Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthi
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-madrugada.json --link https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss --previo  --link https://lopezdoriga.com/internacional/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-tras-elecciones-locales/ --previo  --reserva https://www.jornada.com.mx/2026/11/29/espectaculos/a07n1esp --reserva https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
+  (9.3 s)
+  material nota 1: 519 palabras de https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=
+  material nota 2: 229 palabras de https://lopezdoriga.com/internacional/china-advierte-que-la-
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 175 palabras ~ 65 s ---
+
+TITULO YOUTUBE: Muere Mike Love, cofundador de The Beach Boys, a los 85 años
+GANCHO: El cofundador de The Beach Boys que coescribió clásicos como California Girls y se mantuvo en el escenario hasta el final.
+
+[CULTURA] Murió Mike Love, cofundador y cantante de The Beach Boys, a los 85 años. Su publicista confirmó que falleció el sábado por la noche rodeado de su familia. No se dio a conocer la causa, aunque en los últimos meses enfrentaba problemas de salud. Love formó la banda en 1961 en California junto a sus primos, entre ellos Brian Wilson, y un amigo. Fue el único miembro constante del grupo y coescribió las letras de clásicos como California Girls, Good Vibrations y I Get Around.
+
+[MUNDO] China calificó de inevitable la reunificación con Taiwán, luego de las elecciones locales en la isla. El gobernante Partido Democrático Progresista ganó diez de las veintidós alcaldías en disputa, el doble que en 2022. Un portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado dijo que ningún cambio político en la isla puede frenar esa tendencia histórica.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: The Beach Boys co-founder Mike Love dies aged 85 (7 medios)
+  fuente: China advierte que la “reunificación” con Taiwán es “inevitable” tras  (4 medios)
+  foto nota 1: Mike Love -> Drussel1 (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: The Beach Boys -> Capitol Records (Public domain), Wikimedia Commons
+  foto nota 2: Lai Ching-te -> 總統府 (CC BY 4.0), Wikimedia Commons
+  foto2 nota 2: Taiwán -> Tiouraren (Y.-C. Tsai) (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-madrugada.json
+  (12.3 s)
+guion 2026-11-29-madrugada.json · 175 palabras · proveedor elevenlabs
+
+  gancho     6.96 s  [elevenlabs]  21 palabras con tiempo  El cofundador de The Beach Boys que coescrib…
+  nota1     31.44 s  [elevenlabs]  85 palabras con tiempo  Murió Mike Love, cofundador y cantante de Th…
+  nota2     22.88 s  [elevenlabs]  60 palabras con tiempo  China calificó de inevitable la reunificació…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 65.52 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-29-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-madrugada.json
+  (80.4 s)
+  diapositiva 00-gancho.png · tomas: principal(7.2)
+  diapositiva 01-nota1.png · tomas: principal(3.8) dato(3.0) limpia(3.4) foto2(3.4) principal(3.4) dato(3.0) limpia(3.9) foto2(3.9) principal(3.9)
+  diapositiva 02-nota2.png · tomas: principal(4.2) limpia(4.2) foto2(4.2) dato(3.0) principal(3.7) limpia(3.7)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 167 estados · 983 cuadros · 65.5 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-29-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-madrugada-portada.jpg
+duracion: 65.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-madrugada.mp4
+  titulo: Muere Mike Love, cofundador de The Beach Boys, a los 85 años
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/kX1ZomwhvIc
+

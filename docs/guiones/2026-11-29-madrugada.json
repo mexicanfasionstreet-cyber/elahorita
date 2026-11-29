@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 175,
+ "segundos_estimados": 64.8,
+ "historias": [
+  {
+   "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+   "seccion": "cultura",
+   "medios": 7,
+   "score": 78.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mike_Love_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Drussel1",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mike_Love_2022_(cropped).jpg",
+    "credito": "Drussel1 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Mike Love",
+    "archivo": "Mike_Love_2022_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beach_Boys_1967_%28cropped_and_restored%29.jpg/1280px-Beach_Boys_1967_%28cropped_and_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Capitol Records",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Beach_Boys_1967_(cropped_and_restored).jpg",
+    "credito": "Capitol Records (Public domain), Wikimedia Commons",
+    "termino": "The Beach Boys",
+    "archivo": "Beach_Boys_1967_(cropped_and_restored).jpg"
+   }
+  },
+  {
+   "titulo": "China advierte que la “reunificación” con Taiwán es “inevitable” tras elecciones locales",
+   "link": "https://lopezdoriga.com/internacional/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-tras-elecciones-locales/",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 75.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E8%B3%B4%E6%B8%85%E5%BE%B7%E4%B8%AD%E5%B1%B1%E5%8B%B3%E7%AB%A0_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "總統府",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%E8%B3%B4%E6%B8%85%E5%BE%B7%E4%B8%AD%E5%B1%B1%E5%8B%B3%E7%AB%A0_1.jpg",
+    "credito": "總統府 (CC BY 4.0), Wikimedia Commons",
+    "termino": "Lai Ching-te",
+    "archivo": "賴清德中山勳章_1.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg/1280px-Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Tiouraren (Y.-C. Tsai)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg",
+    "credito": "Tiouraren (Y.-C. Tsai) (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg",
+    "termino": "Taiwán"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Mike Love, cofundador de The Beach Boys, a los 85 años",
+  "gancho": "El cofundador de The Beach Boys que coescribió clásicos como California Girls y se mantuvo en el escenario hasta el final.",
+  "gancho_pantalla": "MIKE LOVE Y THE BEACH BOYS",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "pantalla": "Muere Mike Love, cofundador de The Beach Boys",
+    "texto": "Murió Mike Love, cofundador y cantante de The Beach Boys, a los 85 años. Su publicista confirmó que falleció el sábado por la noche rodeado de su familia. No se dio a conocer la causa, aunque en los últimos meses enfrentaba problemas de salud. Love formó la banda en 1961 en California junto a sus primos, entre ellos Brian Wilson, y un amigo. Fue el único miembro constante del grupo y coescribió las letras de clásicos como California Girls, Good Vibrations y I Get Around.",
+    "foto": "Mike Love",
+    "foto2": "The Beach Boys",
+    "datos": [
+     "85 años al morir",
+     "Fundó la banda en 1961",
+     "Más de 100 millones de discos"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "China llama inevitable la reunificación con Taiwán",
+    "texto": "China calificó de inevitable la reunificación con Taiwán, luego de las elecciones locales en la isla. El gobernante Partido Democrático Progresista ganó diez de las veintidós alcaldías en disputa, el doble que en 2022. Un portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado dijo que ningún cambio político en la isla puede frenar esa tendencia histórica.",
+    "foto": "Lai Ching-te",
+    "foto2": "Taiwán",
+    "datos": [
+     "10 de 22 alcaldías",
+     "El doble que en 2022",
+     "PDP en el poder desde 2016"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

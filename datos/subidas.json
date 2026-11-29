@@ -1,26 +1,4 @@
 {
- "2026-11-22": [
-  {
-   "hora": "05:03",
-   "id": "-v1u1us_Xhs",
-   "titulo": "Sobrino de Caro Quintero es asesinado a balazos en Puebla"
-  },
-  {
-   "hora": "12:03",
-   "id": "1VxNgerjhgo",
-   "titulo": "Sobrino de Caro Quintero es asesinado a balazos en Puebla"
-  },
-  {
-   "hora": "15:03",
-   "id": "-OIqic7BVGE",
-   "titulo": "ICE arresta a dos mexicanos en el aeropuerto de Seattle"
-  },
-  {
-   "hora": "20:03",
-   "id": "I7rKOVEqXi0",
-   "titulo": "Chivas lidera la Liguilla del Apertura 2026 y Colombia pide cerrar X de Petro"
-  }
- ],
  "2026-11-23": [
   {
    "hora": "05:03",
@@ -146,6 +124,13 @@
    "hora": "20:01",
    "id": "ldBBRG9h3JA",
    "titulo": "Francesca Albanese llega a México tras prohibición de Costa Rica"
+  }
+ ],
+ "2026-11-29": [
+  {
+   "hora": "05:02",
+   "id": "kX1ZomwhvIc",
+   "titulo": "Muere Mike Love, cofundador de The Beach Boys, a los 85 años"
   }
  ]
 }

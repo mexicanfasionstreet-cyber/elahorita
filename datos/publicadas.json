@@ -1,28 +1,5 @@
 [
  {
-  "cuando": "2026-11-25T20:03:02-08:00",
-  "origen": "franja-noche",
-  "titulo": "Muere a los 65 años el guitarrista de la banda de pop Duran Duran",
-  "link": "https://www.bbc.com/mundo/articles/cmwy8gjdgwy6o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "duran",
-   "muere"
-  ],
-  "video": "https://youtube.com/shorts/dpFpHpDufAU"
- },
- {
-  "cuando": "2026-11-26T05:02:23-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",
-  "link": "https://www.npr.org/2026/11/26/g-s1-155934/andy-taylor-duran-duran-obit",
-  "entidades": [
-   "andy",
-   "duran",
-   "taylor"
-  ],
-  "video": "https://youtube.com/shorts/zYafJ45XD8E"
- },
- {
   "cuando": "2026-11-26T11:47:26-08:00",
   "origen": "nota",
   "titulo": "Sheinbaum acusa de injerencia a director de la DEA por abrir línea telefónica para denunciar a integrantes del Cártel de Sinaloa",
@@ -198,5 +175,29 @@
    "rica"
   ],
   "video": "https://youtube.com/shorts/ldBBRG9h3JA"
+ },
+ {
+  "cuando": "2026-11-29T05:02:41-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
+  "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "beach",
+   "boys",
+   "love",
+   "mike"
+  ],
+  "video": "https://youtube.com/shorts/kX1ZomwhvIc"
+ },
+ {
+  "cuando": "2026-11-29T05:02:41-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "China advierte que la “reunificación” con Taiwán es “inevitable” tras elecciones locales",
+  "link": "https://lopezdoriga.com/internacional/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-tras-elecciones-locales/",
+  "entidades": [
+   "china",
+   "taiwan"
+  ],
+  "video": "https://youtube.com/shorts/kX1ZomwhvIc"
  }
 ]

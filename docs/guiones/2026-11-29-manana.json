@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 118,
+ "segundos_estimados": 43.7,
+ "historias": [
+  {
+   "titulo": "Urge Iglesia al INE evitar sobrerrepresentación en Congreso",
+   "link": "https://www.reforma.com/urge-iglesia-al-ine-evitar-sobrerrepresentacion-en-congreso/ar3323831",
+   "seccion": "politica",
+   "medios": 4,
+   "score": 82.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%27Mexico_City_Cathedral%27_%281850-1900%29_by_Ignacio_Serrano_-_Museo_Soumaya_-_Mexico_2024.jpg/1280px-%27Mexico_City_Cathedral%27_%281850-1900%29_by_Ignacio_Serrano_-_Museo_Soumaya_-_Mexico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "José Luiz",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%27Mexico_City_Cathedral%27_(1850-1900)_by_Ignacio_Serrano_-_Museo_Soumaya_-_Mexico_2024.jpg",
+    "credito": "José Luiz (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Catedral Metropolitana de la Ciudad de México",
+    "archivo": "'Mexico_City_Cathedral'_(1850-1900)_by_Ignacio_Serrano_-_Museo_Soumaya_-_Mexico_2024.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Instituto Nacional Electoral",
+    "archivo": "Sede_central_del_Instituto_Nacional_Electoral.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "La Iglesia Católica pide al INE cambiar la repartición de diputados",
+  "gancho": "La Iglesia Católica mete mano en la repartición de diputados y le exige al INE cambiar la fórmula.",
+  "gancho_pantalla": "IGLESIA EXIGE AL INE",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Iglesia Católica exige al INE cambiar la fórmula",
+    "texto": "La Iglesia Católica le exigió al INE modificar la fórmula con la que se reparten los diputados plurinominales. El objetivo, según la propia Iglesia, es evitar la sobrerrepresentación en el Congreso. Es decir, que un partido no termine con más curules de las que le corresponden por su voto. La exigencia va dirigida directo al instituto que organiza las elecciones, el INE, que es quien aplica esa fórmula. No se conocen más detalles sobre cómo plantea la Iglesia el cambio ni si ya hubo respuesta del instituto.",
+    "foto": "Catedral Metropolitana de la Ciudad de México",
+    "foto2": "Instituto Nacional Electoral",
+    "datos": [
+     "Exige cambiar la fórmula",
+     "Diputados plurinominales",
+     "Evitar sobrerrepresentación"
+    ]
+   }
+  ],
+  "cierre": "Aquí en El Ahorita seguimos pendientes de lo que pasa en el Congreso."
+ }
+}

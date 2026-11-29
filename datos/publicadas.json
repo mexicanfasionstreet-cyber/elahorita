@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-11-26T11:47:26-08:00",
-  "origen": "nota",
-  "titulo": "Sheinbaum acusa de injerencia a director de la DEA por abrir línea telefónica para denunciar a integrantes del Cártel de Sinaloa",
-  "link": "https://www.infobae.com/mexico/2026/11/26/claudia-sheinbaum-acusa-de-injerencia-a-terry-cole-por-linea-contra-el-cartel-de-sinaloa-y-pide-a-eeuu-atender-consumo-de-fentanilo/",
-  "entidades": [
-   "cartel",
-   "dea",
-   "sheinbaum",
-   "sinaloa"
-  ],
-  "video": "https://youtube.com/shorts/RpGsvZWVQps"
- },
- {
   "cuando": "2026-11-26T12:36:24-08:00",
   "origen": "franja-manana",
   "titulo": "El Gobierno mexicano pide a España que aplique el tratado de extradición con Inés Gómez Mont",
@@ -199,5 +186,18 @@
    "taiwan"
   ],
   "video": "https://youtube.com/shorts/kX1ZomwhvIc"
+ },
+ {
+  "cuando": "2026-11-29T12:02:39-08:00",
+  "origen": "franja-manana",
+  "titulo": "Urge Iglesia al INE evitar sobrerrepresentación en Congreso",
+  "link": "https://www.reforma.com/urge-iglesia-al-ine-evitar-sobrerrepresentacion-en-congreso/ar3323831",
+  "entidades": [
+   "congreso",
+   "iglesia",
+   "ine",
+   "urge"
+  ],
+  "video": "https://youtube.com/shorts/9iCEx4yBYd0"
  }
 ]

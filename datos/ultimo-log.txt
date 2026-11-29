@@ -1,3 +1,77 @@
-2026-11-29 11:58 Tijuana · franja pendiente: ninguna
+2026-11-29 12:01 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (12.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 67
+  ! Proceso: HTTPError: HTTP Error 429: Too Many Requests
+  ! Aristegui: HTTPError: HTTP Error 429: Too Many Requests
+
+1056 noticias · 40/42 fuentes · 2 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+457 nuevas, 22439 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  210 historias desde 29 05:00
+    82.4 peso  15.5 · Urge Iglesia al INE evitar sobrerrepresentación en Congreso
+    78.9 peso  12.5 · Expulsan a alumno de la Universidad Politécnica de Puebla por disparar
+    74.9 peso  12.0 · La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Go
+    74.6 peso  17.5 · Cómo ha votado España en todas las elecciones generales desde 1977, en
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-manana.json --link https://www.reforma.com/urge-iglesia-al-ine-evitar-sobrerrepresentacion-en-congreso/ar3323831 --previo  --link https://www.eluniversal.com.mx/estados/expulsan-a-alumno-de-la-universidad-politecnica-de-puebla-por-disparar-contra-un-perro-video-de-la-agresion-causa-indignacion/ --previo  --reserva https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html --reserva https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html
+  (12.8 s)
+  material nota 1: 22 palabras de https://www.reforma.com/urge-iglesia-al-ine-evitar-sobrerrep
+  material nota 2: 0 palabras de https://www.eluniversal.com.mx/estados/expulsan-a-alumno-de-
+aviso: la nota 1 tiene poco material (42 palabras); se quita
+aviso: la nota 2 tiene poco material (28 palabras); se quita
+  material nota 1: 0 palabras de https://elpais.com/internacional/2026-11-29/la-reunion-entre
+  material nota 1: 0 palabras de https://elpais.com/espana/elecciones-generales/2026-11-29/co
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 118 palabras ~ 44 s ---
+
+TITULO YOUTUBE: La Iglesia Católica pide al INE cambiar la repartición de diputados
+GANCHO: La Iglesia Católica mete mano en la repartición de diputados y le exige al INE cambiar la fórmula.
+
+[POLITICA] La Iglesia Católica le exigió al INE modificar la fórmula con la que se reparten los diputados plurinominales. El objetivo, según la propia Iglesia, es evitar la sobrerrepresentación en el Congreso. Es decir, que un partido no termine con más curules de las que le corresponden por su voto. La exigencia va dirigida directo al instituto que organiza las elecciones, el INE, que es quien aplica esa fórmula. No se conocen más detalles sobre cómo plantea la Iglesia el cambio ni si ya hubo respuesta del instituto.
+
+CIERRE: Aquí en El Ahorita seguimos pendientes de lo que pasa en el Congreso.
+
+  fuente: Urge Iglesia al INE evitar sobrerrepresentación en Congreso (4 medios)
+  foto nota 1: Catedral Metropolitana de la Ciudad de México -> José Luiz (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Instituto Nacional Electoral -> ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-manana.json
+  (8.1 s)
+guion 2026-11-29-manana.json · 118 palabras · proveedor elevenlabs
+
+  gancho     5.84 s  [elevenlabs]  18 palabras con tiempo  La Iglesia Católica mete mano en la repartic…
+  nota1     31.28 s  [elevenlabs]  87 palabras con tiempo  La Iglesia Católica le exigió al INE modific…
+  cierre     3.68 s  [elevenlabs]  13 palabras con tiempo  Aquí en El Ahorita seguimos pendientes de lo…
+
+total voz: 41.64 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-29-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-manana.json
+  (49.5 s)
+  diapositiva 00-gancho.png · tomas: principal(6.1)
+  diapositiva 01-nota1.png · tomas: principal(4.9) dato(3.0) limpia(1.8) dato(3.0) foto2(4.7) principal(4.7) limpia(4.7) foto2(4.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 106 estados · 625 cuadros · 41.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-29-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-manana-portada.jpg
+duracion: 41.7 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-manana.mp4
+  titulo: La Iglesia Católica pide al INE cambiar la repartición de diputados
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/9iCEx4yBYd0
+

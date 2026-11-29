@@ -1,3 +1,78 @@
-2026-11-29 14:55 Tijuana · franja pendiente: ninguna
+2026-11-29 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (23.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 71
+
+1093 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+294 nuevas, 22733 en 30 dias)
+
+  secciones revisadas con IA: 6 cambio(s)
+  117 historias desde 29 12:00
+    91.0 peso  20.5 · Resultados de las elecciones de España: el conservador PP gana los com
+    89.2 peso  23.0 · La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Go
+    82.9 peso  15.5 · Universidad de Puebla expulsa a alumno que disparó contra perro
+    76.7 peso  12.0 · Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un traba
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-tarde.json --link https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss --previo  --link https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html --previo  --reserva https://lopezdoriga.com/nacional/universidad-de-puebla-expulsa-alumno-disparo-perro/ --reserva https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html
+  (14.6 s)
+para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 186 palabras ~ 69 s ---
+
+TITULO YOUTUBE: España: el PP gana las elecciones y Feijóo podrá gobernar con Vox
+GANCHO: España votó por el cambio y Feijóo ya tiene la puerta abierta para gobernar con la extrema derecha.
+
+[MUNDO] El Partido Popular ganó las elecciones generales de España, unos comicios anticipados convocados por el presidente del gobierno. Con ese resultado, Alberto Núñez Feijóo podrá gobernar con el partido de extrema derecha Vox. En la calle Génova de Madrid, sede del PP, cientos de personas celebraron entre banderas de España, música y bailes mientras esperaban la salida de Feijóo al balcón. Una simpatizante decía que España necesitaba un cambio; otra, que espera honestidad y justicia para la gente que trabaja.
+
+[MUNDO] En Israel, la reunión entre el primer ministro Benjamín Netanyahu y el líder opositor Gadi Eisenkot terminó sin acuerdo para formar un gobierno de unidad. Fue el primer encuentro directo entre ambos desde las elecciones del 27 de octubre. Netanyahu había ofrecido rotar el cargo de primer ministro, pero sus partidos admitieron diferencias sustanciales sobre cómo armar ese gobierno. Ahora Eisenkot se mueve hacia su otra opción: un ejecutivo en minoría con apoyos externos, que anunciaría esta próxima semana.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Resultados de las elecciones de España: el conservador PP gana los com (6 medios)
+  fuente: La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Go (6 medios)
+  foto nota 1: Alberto Núñez Feijóo -> Partido Popular PP (CC0), Wikimedia Commons
+  foto2 nota 1: Calle de Génova -> Benjamín Núñez González (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Benjamín Netanyahu -> Avi Ohayon (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 2: Gadi Eisenkot -> יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-tarde.json
+  (9.6 s)
+guion 2026-11-29-tarde.json · 186 palabras · proveedor elevenlabs
+
+  gancho     5.92 s  [elevenlabs]  18 palabras con tiempo  España votó por el cambio y Feijóo ya tiene …
+  nota1     31.44 s  [elevenlabs]  80 palabras con tiempo  El Partido Popular ganó las elecciones gener…
+  nota2     31.44 s  [elevenlabs]  79 palabras con tiempo  En Israel, la reunión entre el primer minist…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 73.04 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-29-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-tarde.json
+  (108.5 s)
+  diapositiva 00-gancho.png · tomas: principal(6.2)
+  diapositiva 01-nota1.png · tomas: principal(3.4) dato(3.0) limpia(3.6) dato(3.0) foto2(4.7) principal(4.7) limpia(4.7) foto2(4.7)
+  diapositiva 02-nota2.png · tomas: principal(3.5) limpia(3.5) dato(3.0) foto2(4.3) principal(4.3) limpia(4.3) foto2(4.3) principal(4.3)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 178 estados · 1096 cuadros · 73.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-29-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-tarde-portada.jpg
+duracion: 73.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-tarde.mp4
+  titulo: España: el PP gana las elecciones y Feijóo podrá gobernar con Vox
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/cvsV2wlXYRE
+

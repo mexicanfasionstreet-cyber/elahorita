@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-11-26T12:36:24-08:00",
-  "origen": "franja-manana",
-  "titulo": "El Gobierno mexicano pide a España que aplique el tratado de extradición con Inés Gómez Mont",
-  "link": "https://elpais.com/mexico/2026-11-26/el-gobierno-mexicano-pide-a-espana-que-aplique-el-tratado-de-extradicion-con-ines-gomez-mont.html",
-  "entidades": [
-   "espana",
-   "gobierno",
-   "gomez",
-   "ines",
-   "mont"
-  ],
-  "video": "https://youtube.com/shorts/DzXRJPJu-8k"
- },
- {
-  "cuando": "2026-11-26T15:02:28-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-  "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "iran",
-   "italians",
-   "kuwait",
-   "two"
-  ],
-  "video": "https://youtube.com/shorts/szmyteigaWs"
- },
- {
   "cuando": "2026-11-26T20:03:46-08:00",
   "origen": "franja-noche",
   "titulo": "El Gobierno mexicano pide a España que aplique el tratado de extradición con Inés Gómez Mont",
@@ -199,5 +172,32 @@
    "urge"
   ],
   "video": "https://youtube.com/shorts/9iCEx4yBYd0"
+ },
+ {
+  "cuando": "2026-11-29T15:03:22-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Resultados de las elecciones de España: el conservador PP gana los comicios y Feijóo podrá gobernar con el partido de extrema derecha Vox",
+  "link": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "espana",
+   "feijoo",
+   "pp",
+   "resultados",
+   "vox"
+  ],
+  "video": "https://youtube.com/shorts/cvsV2wlXYRE"
+ },
+ {
+  "cuando": "2026-11-29T15:03:22-08:00",
+  "origen": "franja-tarde",
+  "titulo": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Gobierno de unidad en Israel",
+  "link": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
+  "entidades": [
+   "eisenkot",
+   "gobierno",
+   "israel",
+   "netanyahu"
+  ],
+  "video": "https://youtube.com/shorts/cvsV2wlXYRE"
  }
 ]

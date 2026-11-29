@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "Resultados de las elecciones de España: el conservador PP gana los comicios y Feijóo podrá gobernar con el partido de extrema derecha Vox",
+   "link": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 91.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/1280px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Partido Popular PP",
+    "pagina": "https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg",
+    "credito": "Partido Popular PP (CC0), Wikimedia Commons",
+    "termino": "Alberto Núñez Feijóo",
+    "archivo": "ALBERTO_NÚÑEZ_FEIJÓO.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Plaza_de_Col%C3%B3n%2C_panorama%2C_Madrid%2C_Espa%C3%B1a%2C_2015.JPG/1280px-Plaza_de_Col%C3%B3n%2C_panorama%2C_Madrid%2C_Espa%C3%B1a%2C_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Benjamín Núñez González",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_de_Col%C3%B3n,_panorama,_Madrid,_Espa%C3%B1a,_2015.JPG",
+    "credito": "Benjamín Núñez González (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Calle de Génova",
+    "archivo": "Plaza_de_Colón,_panorama,_Madrid,_España,_2015.JPG"
+   }
+  },
+  {
+   "titulo": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Gobierno de unidad en Israel",
+   "link": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 89.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Avi Ohayon",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "credito": "Avi Ohayon (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "Benjamin_Netanyahu,_February_2023.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "credito": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Eisenkot_2_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "España: el PP gana las elecciones y Feijóo podrá gobernar con Vox",
+  "gancho": "España votó por el cambio y Feijóo ya tiene la puerta abierta para gobernar con la extrema derecha.",
+  "gancho_pantalla": "ESPAÑA VIRA A LA DERECHA",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "El PP gana y Feijóo podrá gobernar con Vox",
+    "texto": "El Partido Popular ganó las elecciones generales de España, unos comicios anticipados convocados por el presidente del gobierno. Con ese resultado, Alberto Núñez Feijóo podrá gobernar con el partido de extrema derecha Vox. En la calle Génova de Madrid, sede del PP, cientos de personas celebraron entre banderas de España, música y bailes mientras esperaban la salida de Feijóo al balcón. Una simpatizante decía que España necesitaba un cambio; otra, que espera honestidad y justicia para la gente que trabaja.",
+    "foto": "Alberto Núñez Feijóo",
+    "foto2": "Calle de Génova",
+    "datos": [
+     "PP gana los comicios",
+     "Feijóo podrá gobernar con Vox",
+     "Elecciones anticipadas en España"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Netanyahu y Eisenkot no logran acuerdo de unidad",
+    "texto": "En Israel, la reunión entre el primer ministro Benjamín Netanyahu y el líder opositor Gadi Eisenkot terminó sin acuerdo para formar un gobierno de unidad. Fue el primer encuentro directo entre ambos desde las elecciones del 27 de octubre. Netanyahu había ofrecido rotar el cargo de primer ministro, pero sus partidos admitieron diferencias sustanciales sobre cómo armar ese gobierno. Ahora Eisenkot se mueve hacia su otra opción: un ejecutivo en minoría con apoyos externos, que anunciaría esta próxima semana.",
+    "foto": "Benjamín Netanyahu",
+    "foto2": "Gadi Eisenkot",
+    "datos": [
+     "Sin acuerdo de unidad",
+     "Primer encuentro desde octubre",
+     "A una semana de agotarse el plazo"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

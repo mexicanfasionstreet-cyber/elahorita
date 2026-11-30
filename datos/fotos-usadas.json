@@ -183,5 +183,15 @@
   "cuando": "2026-11-30T19:25:44+00:00",
   "archivo": "nestlehq.jpg",
   "termino": "Nestlé"
+ },
+ {
+  "cuando": "2026-11-30T20:01:25+00:00",
+  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-11-30T20:01:25+00:00",
+  "archivo": "tony_blair_2010_(cropped).jpg",
+  "termino": "Tony Blair"
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
+   "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 77.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22TOP_SECRET_SCI%22_%28Top_Secret_Sensitive_Compartmented_Information%29_cover_sheets_-_from%2C_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "United States Department of Justice",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%22TOP_SECRET_SCI%22_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg",
+    "credito": "United States Department of Justice (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "\"TOP_SECRET_SCI\"_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tony_Blair_2010_%28cropped%29.jpg/1280px-Tony_Blair_2010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Pavel Golovkin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tony_Blair_2010_(cropped).jpg",
+    "credito": "Pavel Golovkin (CC BY 4.0), Wikimedia Commons",
+    "termino": "Tony Blair",
+    "archivo": "Tony_Blair_2010_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Board of Peace informa a Trump sobre la fuerza para Gaza",
+  "gancho": "La fuerza internacional para Gaza ya tiene países y acuerdo con Israel, pero falta lo más difícil.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El Consejo de Paz, respaldado por Estados Unidos, informa este lunes a Donald Trump en Washington sobre los avances de la llamada Fuerza Internacional de Estabilización para Gaza. En la reunión participan el enviado Nickolay Mladenov, el ex primer ministro británico Tony Blair y Jared Kushner, yerno de Trump y su enviado de paz. Mladenov dijo en la ONU que Israel aprobó y firmó el acuerdo de fuerzas con el Consejo de Paz, y que Marruecos, Kosovo y Albania aceptaron participar en la fuerza. También pidió a Israel detener los ataques que no respondan a una amenaza inmediata, porque un alto el fuego donde siguen muriendo civiles no se siente. El plan de Trump prevé que Hamás entregue sus armas a cambio de que las tropas israelíes salgan del enclave, con la reconstrucción bajo una nueva administración palestina. Mladenov insistió en que el éxito depende de que Hamás se desarme por completo, deje la actividad militante y termine la violencia interna.",
+    "foto": "Donald Trump",
+    "foto2": "Tony Blair",
+    "datos": [
+     "Israel firmó el acuerdo",
+     "Marruecos, Kosovo y Albania",
+     "Hamás debe desarmarse"
+    ],
+    "pantalla": "Board of Peace informa a Trump sobre Gaza"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "FUERZA PARA GAZA AVANZA"
+ }
+}

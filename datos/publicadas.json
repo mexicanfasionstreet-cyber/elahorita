@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-11-27T12:02:46-08:00",
-  "origen": "franja-manana",
-  "titulo": "ICE destaca colaboración con México en captura de “El Chapo Isidro” en Guasave",
-  "link": "https://zetatijuana.com/2026/11/ice-destaca-colaboracion-con-mexico-en-captura-de-el-chapo-isidro-en-guasave/",
-  "entidades": [
-   "chapo",
-   "guasave",
-   "ice",
-   "isidro",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/2jVTzPvJqgk"
- },
- {
   "cuando": "2026-11-27T15:03:10-08:00",
   "origen": "franja-tarde",
   "titulo": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
@@ -219,5 +205,20 @@
    "precio"
   ],
   "video": "https://youtube.com/shorts/LGXYW-AViIo"
+ },
+ {
+  "cuando": "2026-11-30T12:02:49-08:00",
+  "origen": "franja-manana",
+  "titulo": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
+  "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+  "entidades": [
+   "board",
+   "force",
+   "gaza",
+   "peace",
+   "stabilization",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/r47QyKsY7MY"
  }
 ]

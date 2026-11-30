@@ -1,0 +1,61 @@
+{
+ "origen": "nota_manual",
+ "tema": "mujeres Afganistán",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "articulos_leidos": [
+  "https://grupoanimal.mx/internacional/que-son-talibanes-origen-prohibiciones-mujeres-afganistan",
+  "https://www.milenio.com/internacional/talibanes-que-son-en-afganistan-por-que-restringen-libertad-mujeres",
+  "https://www.elfinanciero.com.mx/mundo/2026/11/27/mujeres-de-afganistan-resisten-ante-el-regimen-taliban-asi-estudian-y-trabajan-pese-a-prohibicion/"
+ ],
+ "historias": [
+  {
+   "titulo": "Talibanes en Afganistán: qué son, cuál es su origen y qué les prohíben hoy a las mujeres",
+   "link": "https://grupoanimal.mx/internacional/que-son-talibanes-origen-prohibiciones-mujeres-afganistan",
+   "seccion": "mundo",
+   "sensible": "",
+   "medios": 29,
+   "score": 0,
+   "region": "mundo",
+   "horas": 22.9,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/El_Correo_de_Kabul_%28Diario_de_un_soldado_en_Afganist%C3%A1n%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Lebrera",
+    "pagina": "https://commons.wikimedia.org/wiki/File:El_Correo_de_Kabul_(Diario_de_un_soldado_en_Afganist%C3%A1n).jpg",
+    "credito": "Lebrera (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "El_Correo_de_Kabul_(Diario_de_un_soldado_en_Afganistán).jpg",
+    "termino": "Afganistán"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Taliban_insurgents_turn_themselves_in_to_Afghan_National_Security_Forces_at_a_forward_operating_base_in_Puza-i-Eshan_-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "isafmedia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Taliban_insurgents_turn_themselves_in_to_Afghan_National_Security_Forces_at_a_forward_operating_base_in_Puza-i-Eshan_-a.jpg",
+    "credito": "isafmedia (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Taliban_insurgents_turn_themselves_in_to_Afghan_National_Security_Forces_at_a_forward_operating_base_in_Puza-i-Eshan_-a.jpg",
+    "termino": "Talibán"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Talibanes en Afganistán prohíben decir el nombre de las mujeres",
+  "gancho": "En una provincia afgana, a las mujeres ya no se les puede llamar por su nombre: en los registros solo aparece una palabra.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "En la provincia de Balj, al norte de Afganistán, las autoridades ordenaron omitir el nombre real de las mujeres en cualquier registro público o expediente. En lugar de escribirlo, el personal de gobierno y de los hospitales debe anotar solo la palabra Bibi, que en la cultura afgana se usa como muestra de respeto hacia una mujer mayor. Reportes señalan que en la práctica a muchas mujeres ya no solo se les etiqueta así, sino que se les llama con palabras despectivas de animales, como cabra o ganado. Los talibanes recuperaron el poder en agosto de 2021, tras la salida de las tropas internacionales y el colapso del gobierno elegido democráticamente. Desde entonces impusieron decretos que restringen la educación, el empleo, la movilidad, la salud y la participación pública de mujeres y niñas. La ONU documentó que a las mujeres se les niega el acceso al mercado laboral.",
+    "foto": "Afganistán",
+    "foto2": "Talibán",
+    "datos": [
+     "Provincia de Balj",
+     "Solo la palabra Bibi",
+     "Poder desde agosto de 2021"
+    ],
+    "pantalla": "Talibanes ordenan borrar el nombre de las mujeres"
+   }
+  ],
+  "cierre": "Esto es El Ahorita; nos vemos en el siguiente.",
+  "gancho_pantalla": "SIN NOMBRE EN AFGANISTÁN"
+ }
+}

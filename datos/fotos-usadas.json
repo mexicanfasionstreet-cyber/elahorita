@@ -163,5 +163,15 @@
   "cuando": "2026-11-30T13:01:28+00:00",
   "archivo": "prime_minister_keir_starmer_visits_china_(55066713683)_(cropped+angle).jpg",
   "termino": "Xi Jinping"
+ },
+ {
+  "cuando": "2026-11-30T17:13:17+00:00",
+  "archivo": "el_correo_de_kabul_(diario_de_un_soldado_en_afganistán).jpg",
+  "termino": "Afganistán"
+ },
+ {
+  "cuando": "2026-11-30T17:13:19+00:00",
+  "archivo": "taliban_insurgents_turn_themselves_in_to_afghan_national_security_forces_at_a_forward_operating_base_in_puza-i-eshan_-a.jpg",
+  "termino": "Talibán"
  }
 ]

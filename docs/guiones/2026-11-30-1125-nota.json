@@ -1,0 +1,61 @@
+{
+ "origen": "nota_manual",
+ "tema": "caficultores de chispas precio del café nestle",
+ "palabras": 149,
+ "segundos_estimados": 55.2,
+ "articulos_leidos": [
+  "https://ahoratabasco.com/sheinbaum-busca-garantizar-precio-justo-para-caficultores-de-chiapas-ante-conflicto-con-nestle/",
+  "https://laparadoja.com.mx/2026/11/sheinbaum-exige-precios-justos-en-la-negociacion-entre-nestle-y-caficultores-de-chiapas",
+  "https://www.cartademexico.com/nota/nestle-y-los-senores-del-cafe-en-mexico"
+ ],
+ "historias": [
+  {
+   "titulo": "Precio del café en México: el conflicto entre Nestlé y los caficultores que pone en debate a la industria",
+   "link": "https://ahoratabasco.com/sheinbaum-busca-garantizar-precio-justo-para-caficultores-de-chiapas-ante-conflicto-con-nestle/",
+   "seccion": "economia",
+   "sensible": "",
+   "medios": 4,
+   "score": 0,
+   "region": "mx",
+   "horas": 1.0,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg/1280px-Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg",
+    "credito": "ProtoplasmaKid (CC BY 4.0), Wikimedia Commons",
+    "termino": "Chiapas",
+    "archivo": "Cañón_del_Sumidero_2018_-_01.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/NestleHQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Nestlé",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NestleHQ.jpg",
+    "credito": "Nestlé (CC BY 2.0), Wikimedia Commons",
+    "termino": "Nestlé",
+    "archivo": "NestleHQ.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Caficultores de Chiapas y Nestlé chocan por el precio del café",
+  "gancho": "Les pagan 43 pesos por un kilo de café que en el supermercado cuesta 580.",
+  "gancho_pantalla": "CAFÉ A 43 PESOS",
+  "notas": [
+   {
+    "kicker": "ECONOMÍA",
+    "pantalla": "Caficultores chiapanecos frenan a Nestlé",
+    "texto": "Caficultores de Chiapas acusan que Nestlé les bajó el pago del kilo de café de 60 a 43 pesos. Dicen que la medida afectaría a 165 mil familias de unos 20 municipios del estado. Por eso marcharon en Tapachula, desde las regiones Costa, Sierra y Frontera, y anunciaron un boicot contra la empresa. La presidenta Claudia Sheinbaum dijo que la Secretaría de Agricultura mantiene conversaciones con Nestlé México y con los productores para buscar un precio justo. La titular de Agricultura, Columba Jazmín López Gutiérrez, primero se reunió con directivos de Nestlé y luego viajó a Chiapas para dialogar con los caficultores. Sheinbaum también advirtió que Nestlé promueve variedades patentadas que solo compra ella, y pidió conservar las variedades tradicionales y el café de sombra.",
+    "foto": "Chiapas",
+    "foto2": "Nestlé",
+    "datos": [
+     "De 60 a 43 pesos el kilo",
+     "165 mil familias afectadas",
+     "Marcha en Tapachula"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

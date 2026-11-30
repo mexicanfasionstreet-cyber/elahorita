@@ -1,11 +1,4 @@
 {
- "2026-11-19": [
-  {
-   "hora": "08:58",
-   "tipo": "nota_video",
-   "texto": "Anthropic su salida a bosla"
-  }
- ],
  "2026-11-20": [
   {
    "hora": "20:01",
@@ -161,6 +154,13 @@
    "hora": "12:06",
    "tipo": "franja_fallida",
    "texto": "manana"
+  }
+ ],
+ "2026-11-30": [
+  {
+   "hora": "11:32",
+   "tipo": "fallo",
+   "texto": "nota.py: listo: https://youtube.com/shorts/LGXYW-AViIo"
   }
  ]
 }

@@ -52,7 +52,8 @@
   "2026-11-29-tarde": "automatica 15:03",
   "2026-11-29-noche": "automatica 20:02",
   "2026-11-30-madrugada": "automatica 05:03",
-  "2026-11-30-manana": "automatica 12:02"
+  "2026-11-30-manana": "automatica 12:02",
+  "2026-11-30-tarde": "automatica 15:02"
  },
  "resumen": "2026-11-29",
  "comandos": 2,

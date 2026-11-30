@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-11-26T20:42:03+00:00",
-  "archivo": "tj.jpg",
-  "termino": "Tijuana"
- },
- {
-  "cuando": "2026-11-26T23:01:16+00:00",
-  "archivo": "abbas_araghchi_in_a_interview_with_khamenei.ir_(cropped).jpg",
-  "termino": "Abbas Araghchi"
- },
- {
   "cuando": "2026-11-27T04:01:28+00:00",
   "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
   "termino": "Claudia Sheinbaum"
@@ -193,5 +183,15 @@
   "cuando": "2026-11-30T20:01:25+00:00",
   "archivo": "tony_blair_2010_(cropped).jpg",
   "termino": "Tony Blair"
+ },
+ {
+  "cuando": "2026-11-30T23:01:26+00:00",
+  "archivo": "monumento_al_centenario_de_arriaga.jpg",
+  "termino": "Arriaga"
+ },
+ {
+  "cuando": "2026-11-30T23:01:27+00:00",
+  "archivo": "servicio_sismológico_nacional,_instituto_de_geofísica_unam.jpg",
+  "termino": "Servicio Sismológico Nacional"
  }
 ]

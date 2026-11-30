@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 154,
+ "segundos_estimados": 57.0,
+ "historias": [
+  {
+   "titulo": "Sismo de magnitud 6.8 en Chiapas suma 13 réplicas, la mayor fue de 4.0",
+   "link": "https://lopezdoriga.com/nacional/sismo-de-magnitud-6-8-en-chiapas-suma-13-replicas-la-mayor-fue-de-4-0/",
+   "seccion": "clima",
+   "medios": 6,
+   "score": 94.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Monumento_al_centenario_de_Arriaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Jorgeluist89",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Monumento_al_centenario_de_Arriaga.jpg",
+    "credito": "Jorgeluist89 (CC BY-SA 3.0), Wikimedia Commons",
+    "archivo": "Monumento_al_centenario_de_Arriaga.jpg",
+    "termino": "Arriaga"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Servicio_sismol%C3%B3gico_nacional%2C_instituto_de_geof%C3%ADsica_UNAM.jpg/1280px-Servicio_sismol%C3%B3gico_nacional%2C_instituto_de_geof%C3%ADsica_UNAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Isacdaavid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Servicio_sismol%C3%B3gico_nacional,_instituto_de_geof%C3%ADsica_UNAM.jpg",
+    "credito": "Isacdaavid (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Servicio_sismológico_nacional,_instituto_de_geofísica_UNAM.jpg",
+    "termino": "Servicio Sismológico Nacional"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sismo de magnitud 6.8 en Chiapas deja 13 réplicas hasta ahora",
+  "gancho": "El sismo se sintió lejos, pero el conteo de réplicas sigue y no es definitivo.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "Un sismo de magnitud 6.8 sacudió el sur de México este lunes 30 de noviembre, con epicentro en Arriaga, Chiapas. El Servicio Sismológico Nacional reportó el movimiento a las 07:36 hora local, a 15 kilómetros al suroeste de Tonalá y a 123 kilómetros de profundidad. Hasta las 11:00 de la mañana, el organismo contabilizó 13 réplicas; la mayor fue de magnitud 4.0. Ese conteo es el corte de esa hora, así que no es una cifra definitiva. Protección Civil activó protocolos de revisión y monitoreo con las autoridades de Chiapas y de las entidades donde se percibió. También pidió estar cerca de zonas de menor riesgo, evitar rumores y consultar solo fuentes oficiales. Chiapas tiene alta actividad sísmica por la interacción de las placas de Cocos, Norteamérica y el Caribe.",
+    "foto": "Arriaga",
+    "foto2": "Servicio Sismológico Nacional",
+    "datos": [
+     "Magnitud 6.8",
+     "13 réplicas hasta las 11:00",
+     "Réplica mayor de 4.0"
+    ],
+    "pantalla": "Sismo de 6.8 en Chiapas suma 13 réplicas"
+   }
+  ],
+  "cierre": "Esto es El Ahorita; nos vemos en el siguiente.",
+  "gancho_pantalla": "CHIAPAS Y SUS RÉPLICAS"
+ }
+}

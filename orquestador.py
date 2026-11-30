@@ -94,7 +94,9 @@ def correr(comando, avisar=True):
     print(hecho.stdout[-2000:])
     if hecho.returncode == 0:
         return True
-    cola = ((hecho.stderr or "") + (hecho.stdout or "")).strip()[-700:]
+    # stderr al final: ahi viene el error de verdad; si va primero, el stdout lo
+    # empuja fuera del recorte y el aviso solo muestra la ultima linea normal
+    cola = ((hecho.stdout or "")[-300:] + "\n" + (hecho.stderr or "")).strip()[-700:]
     print(cola)
     if avisar:
         nombre = Path(comando[0]).name

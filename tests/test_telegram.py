@@ -1,5 +1,6 @@
 """Mesa de edicion: solo tu chat, botones con lote, HTML escapado."""
 import json
+from pathlib import Path
 
 import pytest
 
@@ -100,3 +101,25 @@ def test_boton_subir_asi(tg):
 def test_boton_subir_con_nombre_raro_se_ignora(tg):
     tg.toca("subir:../../etc")
     assert telegram.recoger(texto_libre=True) is None
+
+
+def test_video_pesado_va_al_chat_como_copia_ligera(monkeypatch, tmp_path):
+    import subprocess
+    grande = tmp_path / "nota.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=1080x1920:rate=30",
+                    "-f", "lavfi", "-i", "sine", "-t", "2", "-c:v", "libx264", "-crf", "0",
+                    "-shortest", str(grande)], check=True)
+    monkeypatch.setattr(telegram, "LIMITE_BOT", grande.stat().st_size - 1)
+    enviados = []
+    monkeypatch.setattr(telegram, "_subir", lambda m, c, ruta, mime, t="": enviados.append(Path(ruta)))
+    telegram.mandar_video(grande, "x")
+    assert enviados[0].name == "nota-chat.mp4" and enviados[0].stat().st_size < grande.stat().st_size
+
+
+def test_video_ligero_va_tal_cual(monkeypatch, tmp_path):
+    chico = tmp_path / "v.mp4"
+    chico.write_bytes(b"x" * 10)
+    enviados = []
+    monkeypatch.setattr(telegram, "_subir", lambda m, c, ruta, mime, t="": enviados.append(Path(ruta)))
+    telegram.mandar_video(chico)
+    assert enviados == [chico]

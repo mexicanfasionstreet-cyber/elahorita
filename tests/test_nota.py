@@ -198,3 +198,16 @@ def test_busqueda_con_errata_y_palabras_sueltas_prueba_variantes(monkeypatch):
     grupos = nota.buscar_tema("sheinbuan vs DEA y CIA")
     assert grupos and len(pedidas) >= 2
     assert nota.consultas("sheinbuan vs DEA y CIA")[:2] == ["sheinbuan vs DEA y CIA", "sheinbuan dea cia"]
+
+
+def test_si_telegram_rechaza_el_video_la_nota_no_falla(tg, monkeypatch, tmp_path):
+    """30 nov: subio a YouTube y luego Telegram rechazo el mp4; salia 'Fallo en nota.py'."""
+    monkeypatch.setattr(nota, "subir_a_youtube", lambda v, g: "https://youtube.com/shorts/LGXYW")
+
+    def rechaza(*a, **k):
+        raise SystemExit("Telegram: 413 Request Entity Too Large")
+    monkeypatch.setattr(nota.telegram_mod, "mandar_video", rechaza)
+    d = tmp_path / "2026-11-30-1125-nota.json"
+    d.write_text(json.dumps({"palabras": 149, "tema": "cafe", "historias": []}))
+    nota.publicar_y_avisar(d, Path("v.mp4"), "cafe")   # no debe lanzar
+    assert "youtube.com/shorts/LGXYW" in tg.mensajes()[-1]["text"]

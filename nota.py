@@ -437,7 +437,9 @@ def publicar_y_avisar(destino, video, tema, forzar=False, prueba=False):
         pie += f"\n{enlace}"
         import franjas   # para que las franjas no repitan lo que ya salio por /nota
         franjas.registrar_publicada(datos.get("historias", []), "nota", enlace)
-    telegram_mod.mandar_video(video, pie)
+    # el video ya esta en YouTube: si Telegram falla, va el enlace y la nota
+    # NO se reporta como fallo
+    telegram_mod.mandar_video_o_enlace(video, pie)
     print("enviado al chat" + (f" · {enlace}" if enlace else " · SIN subir"))
 
 

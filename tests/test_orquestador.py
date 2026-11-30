@@ -250,3 +250,9 @@ def test_telegram_caido_al_leer_no_tumba_la_corrida(monkeypatch):
         raise SystemExit("Telegram respondio 502: Bad Gateway")
     monkeypatch.setattr(orq.bot, "recoger_todas", cae)
     assert orq.atender_telegram({"franjas": {}}) is False
+
+
+def test_aviso_de_fallo_trae_el_error_real_y_no_solo_el_stdout(tg):
+    """30 nov: el aviso solo mostraba 'listo: ...' y el traceback se perdia en el recorte."""
+    orq.correr(["-c", "print('linea normal ' * 200); raise SystemExit('Telegram: 413 muy pesado')"])
+    assert "413 muy pesado" in tg.mensajes()[-1]["text"]

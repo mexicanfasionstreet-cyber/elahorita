@@ -128,9 +128,53 @@ def _subir(metodo, campo, ruta, mime, texto=""):
     return respuesta["result"]
 
 
+LIMITE_BOT = 49 * 1024 * 1024   # Telegram corta en 50 MB para bots
+
+
+def _copia_ligera(ruta):
+    """Si el mp4 no cabe en Telegram, saca una copia a 720p solo para el chat.
+
+    El de YouTube no se toca: esta copia es nada mas para verlo en el telefono.
+    """
+    import subprocess
+    ruta = Path(ruta)
+    if not ruta.exists() or ruta.stat().st_size <= LIMITE_BOT:
+        return ruta
+    ligera = ruta.with_name(ruta.stem + "-chat.mp4")
+    for crf in ("28", "33"):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ruta),
+                        "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", crf, "-c:a", "aac", "-b:a", "96k",
+                        "-movflags", "+faststart", str(ligera)], check=True)
+        if ligera.stat().st_size <= LIMITE_BOT:
+            break
+    print(f"  video de {ruta.stat().st_size / 1e6:.0f} MB: al chat va copia de "
+          f"{ligera.stat().st_size / 1e6:.0f} MB")
+    return ligera
+
+
 def mandar_video(ruta, texto=""):
-    """Sube el mp4 al chat."""
-    return _subir("sendVideo", "video", ruta, "video/mp4", texto)
+    """Sube el mp4 al chat (si pesa mas de lo que acepta Telegram, una copia ligera)."""
+    return _subir("sendVideo", "video", _copia_ligera(ruta), "video/mp4", texto)
+
+
+def mandar_video_o_enlace(ruta, texto=""):
+    """Como mandar_video, pero si Telegram lo rechaza manda el texto (con el enlace).
+
+    Se usa despues de subir a YouTube: ahi el video ya salio y un fallo del chat
+    no debe contarse como fallo de la nota.
+    """
+    try:
+        return mandar_video(ruta, texto)
+    except BaseException as e:  # noqa: BLE001  (_subir usa SystemExit)
+        if isinstance(e, KeyboardInterrupt):
+            raise
+        print(f"  aviso: Telegram no acepto el video ({type(e).__name__}: {e}); va el texto")
+        try:
+            mandar(esc(texto) + "\n(el video no se pudo mandar al chat)")
+        except BaseException:  # noqa: BLE001
+            pass
+        return None
 
 
 def mandar_audio(ruta, texto=""):

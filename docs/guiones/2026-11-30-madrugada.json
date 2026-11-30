@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 184,
+ "segundos_estimados": 68.1,
+ "historias": [
+  {
+   "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 94.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/1883%2C_Pedro_S%C3%A1nchez%2C_Jos%C3%A9_Mar%C3%ADa_de_Pereda%2C_P%C3%A1gina_de_t%C3%ADtulo.jpg/1280px-1883%2C_Pedro_S%C3%A1nchez%2C_Jos%C3%A9_Mar%C3%ADa_de_Pereda%2C_P%C3%A1gina_de_t%C3%ADtulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "José María de Pereda",
+    "pagina": "https://commons.wikimedia.org/wiki/File:1883,_Pedro_S%C3%A1nchez,_Jos%C3%A9_Mar%C3%ADa_de_Pereda,_P%C3%A1gina_de_t%C3%ADtulo.jpg",
+    "credito": "José María de Pereda (Public domain), Wikimedia Commons",
+    "archivo": "1883,_Pedro_Sánchez,_José_María_de_Pereda,_Página_de_título.jpg",
+    "termino": "Pedro Sánchez"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Faro_de_la_Moncloa_-_04.jpg/1280px-Faro_de_la_Moncloa_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Carlos Delgado",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Faro_de_la_Moncloa_-_04.jpg",
+    "credito": "Carlos Delgado (CC BY-SA 3.0), Wikimedia Commons",
+    "archivo": "Faro_de_la_Moncloa_-_04.jpg",
+    "termino": "La Moncloa"
+   }
+  },
+  {
+   "titulo": "Will Kim Jong Un's visit to China set up Trump meeting?",
+   "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 90.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/1280px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Владимир Смирнов / ТАСС",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg",
+    "credito": "Владимир Смирнов / ТАСС (CC BY 4.0), Wikimedia Commons",
+    "termino": "Kim Jong Un",
+    "archivo": "Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/1280px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Simon Dawson / No 10 Downing Street",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg",
+    "credito": "Simon Dawson / No 10 Downing Street (CC BY 4.0), Wikimedia Commons",
+    "termino": "Xi Jinping",
+    "archivo": "Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped+angle).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral",
+  "gancho": "Sánchez deja la dirección del PSOE y tampoco recogerá su acta de diputado.",
+  "gancho_pantalla": "SÁNCHEZ DEJA EL PSOE",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Sánchez dimite como secretario general del PSOE",
+    "texto": "Pedro Sánchez anunció su dimisión como secretario general del PSOE tras la derrota electoral del 29-N. Los socialistas obtuvieron 116 escaños, con el 28,87% de los votos. Sánchez tampoco recogerá su acta de diputado. Dijo que el resultado fue inequívoco: la izquierda no suma y ganó otra mayoría alternativa. Una gestora dirigirá el partido hasta después de las elecciones autonómicas y municipales previstas en mayo de 2027. El comité federal se reunirá este fin de semana para aprobar esa dirección transitoria.",
+    "foto": "Pedro Sánchez",
+    "foto2": "La Moncloa",
+    "datos": [
+     "116 escaños",
+     "28,87% de los votos",
+     "Gestora hasta mayo de 2027"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Kim Jong Un viaja a China para reunirse con Xi",
+    "texto": "Kim Jong Un visita China para reunirse con Xi Jinping. El viaje ocurre menos de dos semanas después del encuentro trilateral en Shenzhen entre Xi, Donald Trump y Vladimir Putin. La reunión se da semanas antes de que Xi viaje a la cumbre del G20 en Florida, donde se verá con Trump. Trump ha dicho varias veces que quiere reunirse otra vez con Kim. Desde su primer mandato busca la desnuclearización completa de Corea del Norte, sin éxito.",
+    "foto": "Kim Jong Un",
+    "foto2": "Xi Jinping",
+    "datos": [
+     "Reunión con Xi Jinping",
+     "G20 en Florida",
+     "Hanói 2019"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos pendientes de lo que pasa en el mundo."
+ }
+}

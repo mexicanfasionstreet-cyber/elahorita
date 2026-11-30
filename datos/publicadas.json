@@ -1,45 +1,5 @@
 [
  {
-  "cuando": "2026-11-26T20:03:46-08:00",
-  "origen": "franja-noche",
-  "titulo": "El Gobierno mexicano pide a España que aplique el tratado de extradición con Inés Gómez Mont",
-  "link": "https://elpais.com/mexico/2026-11-26/el-gobierno-mexicano-pide-a-espana-que-aplique-el-tratado-de-extradicion-con-ines-gomez-mont.html",
-  "entidades": [
-   "espana",
-   "gobierno",
-   "gomez",
-   "ines",
-   "mont"
-  ],
-  "video": "https://youtube.com/shorts/A7KSnj7B3pQ"
- },
- {
-  "cuando": "2026-11-26T20:03:46-08:00",
-  "origen": "franja-noche",
-  "titulo": "Detenido el presidente municipal de Atzitzintla, en Puebla, durante la Operación Enjambre",
-  "link": "https://elpais.com/mexico/2026-11-26/detenido-el-presidente-municipal-de-atzintzinla-en-puebla-durante-la-operacion-enjambre.html",
-  "entidades": [
-   "atzitzintla",
-   "detenido",
-   "enjambre",
-   "operacion",
-   "puebla"
-  ],
-  "video": "https://youtube.com/shorts/A7KSnj7B3pQ"
- },
- {
-  "cuando": "2026-11-27T05:02:44-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-  "link": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-  "entidades": [
-   "iran",
-   "italians",
-   "kuwait"
-  ],
-  "video": "https://youtube.com/shorts/hqFKC3Br0Nw"
- },
- {
   "cuando": "2026-11-27T12:02:46-08:00",
   "origen": "franja-manana",
   "titulo": "ICE destaca colaboración con México en captura de “El Chapo Isidro” en Guasave",
@@ -212,5 +172,29 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/SpoJJm4YKFw"
+ },
+ {
+  "cuando": "2026-11-30T05:03:06-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+  "link": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+  "entidades": [
+   "psoe",
+   "sanchez"
+  ],
+  "video": "https://youtube.com/shorts/-yxKX_---7w"
+ },
+ {
+  "cuando": "2026-11-30T05:03:06-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Will Kim Jong Un's visit to China set up Trump meeting?",
+  "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "china",
+   "jong",
+   "kim",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/-yxKX_---7w"
  }
 ]

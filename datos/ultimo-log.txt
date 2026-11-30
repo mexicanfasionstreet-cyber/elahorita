@@ -1,3 +1,73 @@
-2026-11-29 19:58 Tijuana · franja pendiente: ninguna
+2026-11-29 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (22.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 72
+
+1115 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+366 nuevas, 23099 en 30 dias)
+
+  secciones revisadas con IA: 3 cambio(s)
+  152 historias desde 29 15:00
+    94.9 peso  26.0 · "Una gran noticia": Trump reacciona a la derrota de Pedro Sánchez en E
+    77.9 peso  12.0 · North Korean Leader Kim Jong Un to Visit China
+    71.1 peso   8.5 · Watch: Questions remain as People's Party claims victory in Spain's el
+    68.2 peso   5.0 · Exconsejeros del INE y juristas piden frenar sobrerrepresentación; lla
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-noche.json --link https://www.france24.com/es/video/20261129-una-gran-noticia-trump-reacciona-a-la-derrota-de-pedro-s%C3%A1nchez-en-espa%C3%B1a --previo  --reserva https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html --reserva https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss
+  (10.6 s)
+  material nota 1: 0 palabras de https://www.france24.com/es/video/20261129-una-gran-noticia-
+aviso: la nota 1 tiene poco material (30 palabras); se quita
+  material nota 1: 0 palabras de https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-no
+  material nota 1: 36 palabras de https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RS
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 88 palabras ~ 33 s ---
+
+TITULO YOUTUBE: Trump celebra la derrota de Pedro Sánchez en España
+GANCHO: Trump reaccionó a la derrota electoral de Pedro Sánchez y la llamó una gran noticia.
+
+[MUNDO] Donald Trump, presidente estadounidense, reaccionó a la derrota electoral de Pedro Sánchez en España. Según dijo, esas son buenas noticias. La reacción llegó después de los comicios anticipados del 29 de noviembre, en los que Sánchez perdió. Trump calificó el resultado como una gran noticia. No se conocen más detalles sobre lo que dijo ni sobre lo que sigue para Sánchez tras el resultado.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: "Una gran noticia": Trump reacciona a la derrota de Pedro Sánchez en E (7 medios)
+  foto nota 1: Donald Trump -> Daniel Torok (Public domain), Wikimedia Commons
+  foto2 nota 1: Pedro Sánchez -> PSOE Extremadura (CC BY 2.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-noche.json
+  (4.5 s)
+guion 2026-11-29-noche.json · 88 palabras · proveedor elevenlabs
+
+  gancho     5.36 s  [elevenlabs]  15 palabras con tiempo  Trump reaccionó a la derrota electoral de Pe…
+  nota1     24.56 s  [elevenlabs]  64 palabras con tiempo  Donald Trump, presidente estadounidense, rea…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 33.88 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-29-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-29-noche.json
+  (50.3 s)
+  diapositiva 00-gancho.png · tomas: principal(5.6)
+  diapositiva 01-nota1.png · tomas: principal(4.2) limpia(4.2) foto2(4.2) dato(3.0) principal(4.7) limpia(4.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 80 estados · 508 cuadros · 33.9 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-29-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-noche-portada.jpg
+duracion: 33.9 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-29-noche.mp4
+  titulo: Trump celebra la derrota de Pedro Sánchez en España
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/SpoJJm4YKFw
+

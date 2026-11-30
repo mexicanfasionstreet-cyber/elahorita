@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 88,
+ "segundos_estimados": 32.6,
+ "historias": [
+  {
+   "titulo": "\"Una gran noticia\": Trump reacciona a la derrota de Pedro Sánchez en España",
+   "link": "https://www.france24.com/es/video/20261129-una-gran-noticia-trump-reacciona-a-la-derrota-de-pedro-s%C3%A1nchez-en-espa%C3%B1a",
+   "seccion": "mundo",
+   "medios": 7,
+   "score": 94.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pedro_S%C3%A1nchez_P%C3%A9rez-Castej%C3%B3n_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "PSOE Extremadura",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pedro_S%C3%A1nchez_P%C3%A9rez-Castej%C3%B3n_(cropped).jpg",
+    "credito": "PSOE Extremadura (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Pedro_Sánchez_Pérez-Castejón_(cropped).jpg",
+    "termino": "Pedro Sánchez"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Trump celebra la derrota de Pedro Sánchez en España",
+  "gancho": "Trump reaccionó a la derrota electoral de Pedro Sánchez y la llamó una gran noticia.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Donald Trump, presidente estadounidense, reaccionó a la derrota electoral de Pedro Sánchez en España. Según dijo, esas son buenas noticias. La reacción llegó después de los comicios anticipados del 29 de noviembre, en los que Sánchez perdió. Trump calificó el resultado como una gran noticia. No se conocen más detalles sobre lo que dijo ni sobre lo que sigue para Sánchez tras el resultado.",
+    "pantalla": "Trump celebra derrota de Sánchez en España",
+    "foto": "Donald Trump",
+    "foto2": "Pedro Sánchez",
+    "datos": [
+     "Comicios del 29 de noviembre",
+     "Trump: buenas noticias",
+     "Derrota de Sánchez"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "TRUMP Y LA DERROTA DE SÁNCHEZ"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 162,
+ "segundos_estimados": 60.0,
+ "historias": [
+  {
+   "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+   "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+   "seccion": "ciencia",
+   "medios": 10,
+   "score": 90.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Anderseidesvik",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "credito": "Anderseidesvik (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Capitol%2C_Washington%2C_D.C._USA12.jpg/1280px-Capitol%2C_Washington%2C_D.C._USA12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Diego Delso",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C._USA12.jpg",
+    "credito": "Diego Delso (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Capitolio de los Estados Unidos",
+    "archivo": "Capitol,_Washington,_D.C._USA12.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Jensen Huang niega ante el Congreso de EU que Alice Huang fuera espía",
+  "gancho": "El director de Nvidia vuelve al Capitolio a explicar su relación con una presunta espía china y el destino de sus chips.",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "texto": "Jensen Huang, director ejecutivo de Nvidia, declaró ante dos comités del Congreso de Estados Unidos que no cree que Alice Huang, una presunta espía china con la que mantuvo una relación extramatrimonial, fuera agente de inteligencia. En palabras preparadas, dijo que nunca le proporcionó información sensible o confidencial sobre Nvidia. La audiencia, a puerta cerrada en el Capitolio, también aborda si los chips avanzados de la empresa pudieron terminar en manos de China. Huang sostuvo que Nvidia no ha vendido chips restringidos a clientes que pudieran desviarlos, y que Megaspeed, cliente con sede en Singapur, no desvió chips a China según su conocimiento. Además reconoció graves errores en su vida personal y que sus relaciones extramatrimoniales causaron un gran revuelo en la empresa. China ha calificado las acusaciones de especulaciones infundadas.",
+    "pantalla": "Jensen Huang niega espionaje ante el Congreso de EU",
+    "foto": "Jensen Huang",
+    "foto2": "Capitolio de los Estados Unidos",
+    "datos": [
+     "Dos comités del Congreso",
+     "Audiencia a puerta cerrada",
+     "Megaspeed, cliente en Singapur"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "NVIDIA Y CHINA HOY"
+ }
+}

@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T15:02:19-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Activan Alerta Naranja por fuertes lluvias en las 16 alcaldías de la CDMX",
-  "link": "https://lopezdoriga.com/nacional/activan-alerta-naranja-por-fuertes-lluvias-en-las-16-alcaldias-de-la-cdmx/",
-  "entidades": [
-   "activan",
-   "alerta",
-   "cdmx",
-   "naranja"
-  ],
-  "video": "https://youtube.com/shorts/1tdLDv5YROk"
- },
- {
   "cuando": "2026-11-28T20:01:49-08:00",
   "origen": "franja-noche",
   "titulo": "Costa Rica niega el ingreso a la relatora especial de la ONU sobre palestinos; llega a México - AP News",
@@ -229,5 +216,17 @@
    "oscar"
   ],
   "video": "https://youtube.com/shorts/99cHimoxnFs"
+ },
+ {
+  "cuando": "2026-12-01T15:38:13-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+  "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "congreso",
+   "huang",
+   "jensen"
+  ],
+  "video": "https://youtube.com/shorts/IWUKFlC25ns"
  }
 ]

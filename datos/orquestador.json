@@ -56,50 +56,10 @@
   "2026-11-30-tarde": "automatica 15:02",
   "2026-11-30-noche": "sin respuesta 20:32",
   "2026-12-01-madrugada": "sin respuesta 05:37",
-  "2026-12-01-manana": "automatica 12:03"
+  "2026-12-01-manana": "automatica 12:03",
+  "2026-12-01-tarde": "sin respuesta 15:38"
  },
  "resumen": "2026-11-30",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-01-tarde",
-  "nombre": "tarde",
-  "lote": "12011501",
-  "motivo": "sensible",
-  "publica_a": "2026-12-01T15:30:54-08:00",
-  "opciones": [
-   {
-    "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
-    "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
-    "score": 91.1,
-    "medios": 10,
-    "peso": 40.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Las repercusiones del testimonio de Ximena Santaolalla acorralan al empresario Francisco Aguirre",
-    "link": "https://elpais.com/mexico/2026-12-01/las-repercusiones-del-testimonio-de-ximena-santaolalla-acorralan-al-empresario-francisco-aguirre.html",
-    "score": 79.9,
-    "medios": 6,
-    "peso": 20.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
-    "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
-    "score": 91.1,
-    "medios": 10,
-    "peso": 40.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

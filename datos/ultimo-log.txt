@@ -1,3 +1,20 @@
-2026-12-01 04:56 Tijuana · franja pendiente: ninguna
+2026-12-01 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (16.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 61
+  ! La Jornada: HTTPError: HTTP Error 404: Not Found
+
+1150 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+522 nuevas, 25420 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  222 historias desde 30 20:00
+    92.0 peso  27.0 · Fiscalía mexicana abre investigación por el abuso sexual a la escritor
+    87.1 peso  18.0 · China's Xi vows 'firm support' to Kim on first day of North Korean lea
+    79.3 peso  17.5 · Israeli settlers set fire to three churches in West Bank
+    75.7 peso  13.0 · Canada warns some public websites may go offline after AI cyber threat
+  tema sensible (sexual_menores): se pregunta

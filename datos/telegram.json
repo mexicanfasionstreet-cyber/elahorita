@@ -87,6 +87,38 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12010501": {
+   "n1": {
+    "titulo": "Fiscalía mexicana abre investigación por el abuso sexual a la escritora Santaolalla - AP News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSVM2S25IcTgydTJmNlNJS05vOVA0MnVqUFZSRE9rM0wyc1czUENSNk15bzlxVDBTanduSnh3N1Z0QlIxQmsxSkRCbGVpV01WSFNyVnF1b00xLVZHOTRaaDFwcmZJdnpxalg5cS0yRnZfaXV0a0RsOVdWN0FUSlAxbm96TUhjakdKaXJkaXV6QjZ6aV9fUU9TNXpSUnItb01zb1l3a0J3dzFEdjRGcFVaUnU4YmVLSjNRSW5JbjkxNA?oc=5",
+    "score": 92.0,
+    "medios": 7,
+    "peso": 27.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n2": {
+    "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "score": 87.1,
+    "medios": 4,
+    "peso": 18.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n3": {
+    "titulo": "Israeli settlers set fire to three churches in West Bank",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+    "score": 79.3,
+    "medios": 4,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
  }
 }

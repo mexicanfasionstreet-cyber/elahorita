@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 151,
+ "segundos_estimados": 55.9,
+ "historias": [
+  {
+   "titulo": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
+   "link": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 80.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Festival_Arirang_0001_06.JPG/1280px-Festival_Arirang_0001_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Poniol",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Festival_Arirang_0001_06.JPG",
+    "credito": "Poniol (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Kim Jong Un",
+    "archivo": "Festival_Arirang_0001_06.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2019-10-01_Demonstration_Hong_Kong_11.jpg/1280px-2019-10-01_Demonstration_Hong_Kong_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Studio Incendo",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2019-10-01_Demonstration_Hong_Kong_11.jpg",
+    "credito": "Studio Incendo (CC BY 2.0), Wikimedia Commons",
+    "termino": "Xi Jinping",
+    "archivo": "2019-10-01_Demonstration_Hong_Kong_11.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Kim Jong Un visita China por primera vez y se verá con Xi Jinping",
+  "gancho": "Kim Jong Un llega a China en visita de Estado y el ajedrez diplomático se mueve con Trump al fondo",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Kim Jong Un llega a China en visita de Estado",
+    "texto": "Kim Jong Un dijo que se sintió muy complacido y honrado de reunirse con el presidente Xi Jinping en el primer día de su visita de Estado a China. Lo recibieron con mucha pompa y ceremonia, incluidos una salva de 21 cañones y una banda de metales. El viaje ocurre dos semanas antes de que Xi vuele a la cumbre del G20 en Florida, donde se verá con el presidente de Estados Unidos, Donald Trump. Trump ha expresado varias veces su interés en reunirse otra vez con Kim. La corresponsal de la BBC en China, Laura Bicker, explica por qué esta visita de Estado es tan importante para Corea del Norte y qué busca China en realidad al invitar al líder norcoreano.",
+    "foto": "Kim Jong Un",
+    "foto2": "Xi Jinping",
+    "datos": [
+     "Visita de Estado a China",
+     "Salva de 21 cañones",
+     "G20 en Florida en dos semanas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en el siguiente.",
+  "gancho_pantalla": "KIM JONG UN EN CHINA"
+ }
+}

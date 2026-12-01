@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-11-27T20:01:11+00:00",
-  "archivo": "iglesia_en_guasave.jpg",
-  "termino": "Guasave"
- },
- {
   "cuando": "2026-11-27T23:01:12+00:00",
   "archivo": "francesca_albanese.jpg",
   "termino": "Francesca Albanese"
@@ -188,5 +183,15 @@
   "cuando": "2026-12-01T13:35:44+00:00",
   "archivo": "china_senate_house.jpg",
   "termino": "Gran Palacio del Pueblo"
+ },
+ {
+  "cuando": "2026-12-01T20:01:49+00:00",
+  "archivo": "festival_arirang_0001_06.jpg",
+  "termino": "Kim Jong Un"
+ },
+ {
+  "cuando": "2026-12-01T20:01:49+00:00",
+  "archivo": "2019-10-01_demonstration_hong_kong_11.jpg",
+  "termino": "Xi Jinping"
  }
 ]

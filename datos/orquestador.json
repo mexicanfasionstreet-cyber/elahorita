@@ -55,7 +55,8 @@
   "2026-11-30-manana": "automatica 12:02",
   "2026-11-30-tarde": "automatica 15:02",
   "2026-11-30-noche": "sin respuesta 20:32",
-  "2026-12-01-madrugada": "sin respuesta 05:37"
+  "2026-12-01-madrugada": "sin respuesta 05:37",
+  "2026-12-01-manana": "automatica 12:03"
  },
  "resumen": "2026-11-30",
  "comandos": 2,

@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T12:02:54-08:00",
-  "origen": "franja-manana",
-  "titulo": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
-  "link": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "albanese",
-   "costa",
-   "francesca",
-   "onu",
-   "rica"
-  ],
-  "video": "https://youtube.com/shorts/_XShZZ7iuDY"
- },
- {
   "cuando": "2026-11-28T15:02:19-08:00",
   "origen": "franja-tarde",
   "titulo": "Activan Alerta Naranja por fuertes lluvias en las 16 alcaldías de la CDMX",
@@ -215,5 +201,20 @@
    "north"
   ],
   "video": "https://youtube.com/shorts/0B9GclfVH-E"
+ },
+ {
+  "cuando": "2026-12-01T12:03:33-08:00",
+  "origen": "franja-manana",
+  "titulo": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
+  "link": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "china",
+   "jong",
+   "kim",
+   "putin",
+   "trump",
+   "watch"
+  ],
+  "video": "https://youtube.com/shorts/07w-2ZtDfzs"
  }
 ]

@@ -1,0 +1,73 @@
+{
+ "origen": "nota_manual",
+ "tema": "Michael Caine",
+ "palabras": 184,
+ "segundos_estimados": 68.1,
+ "articulos_leidos": [
+  "https://www.gq.com.mx/articulo/michael-caine-mejores-peliculas",
+  "https://www.record.com.mx/historia/cual-fue-la-ultima-pelicula-de-michael-caine-antes-de-morir-asi-se-despidio-del-cine-2026120118464398876",
+  "https://www.univision.com/noticias/mundo/muere-el-actor-britanico-michael-caine-a-los-93-anos"
+ ],
+ "historias": [
+  {
+   "titulo": "Muere a los 93 años Michael Caine, leyenda del cine ganador de dos premios Oscar",
+   "link": "https://www.gq.com.mx/articulo/michael-caine-mejores-peliculas",
+   "seccion": "cultura",
+   "sensible": "",
+   "medios": 100,
+   "score": 0,
+   "region": "mundo",
+   "horas": 3.1,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 3.0",
+    "autor": "Manfred Werner / Tsui",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_b_cropped.jpg",
+    "credito": "Manfred Werner / Tsui (CC BY 3.0), Wikimedia Commons",
+    "termino": "Michael Caine",
+    "archivo": "Michael_Caine_-_Viennale_2012_b_cropped.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/1280px-London_Skyline_%28125508655%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Ilya Grigorik",
+    "pagina": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+    "credito": "Ilya Grigorik (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Londres",
+    "archivo": "London_Skyline_(125508655).jpeg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Michael Caine a los 93 años, leyenda del cine y dos veces Oscar",
+  "gancho": "El actor que podía robarse una película con dos diálogos y una mirada por encima de sus gafas se despide a los 93 años.",
+  "gancho_pantalla": "MICHAEL CAINE 1933-2026",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "pantalla": "Muere Michael Caine a los 93 años en Londres",
+    "texto": "Murió Michael Caine a los 93 años en Londres. Su familia lo informó con un comunicado a la publicación Deadline, donde dijo que falleció de forma pacífica esta mañana. Nació el 14 de marzo de 1933 en una familia obrera de Londres y empezó en el teatro en 1953; entró al cine en 1956. Participó en más de 100 películas y ganó dos premios Oscar, con seis nominaciones en total.",
+    "foto": "Michael Caine",
+    "foto2": "Londres",
+    "datos": [
+     "93 años",
+     "Más de 100 películas",
+     "Dos premios Oscar"
+    ]
+   },
+   {
+    "kicker": "CULTURA",
+    "pantalla": "De Alfie a Alfred en Batman",
+    "texto": "Para varias generaciones su cara es la de Alfred Pennyworth, el mayordomo de Bruce Wayne en la trilogía de Batman de Christopher Nolan. Ahí compartió escena con Christian Bale, y décadas antes ya era un referente de estilo de los años sesenta y uno de los tipos más duros del cine de los setenta. También trabajó en Interestelar y El origen, otra vez con Nolan. Su filmografía abarca más de seis décadas y distintos géneros, del drama al suspenso.",
+    "foto": "Christopher Nolan",
+    "foto2": "Christian Bale",
+    "datos": [
+     "Alfred en Batman",
+     "Interestelar y El origen",
+     "Seis décadas de cine"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos contando lo que importa. Hasta la próxima."
+ }
+}

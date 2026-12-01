@@ -216,5 +216,18 @@
    "watch"
   ],
   "video": "https://youtube.com/shorts/07w-2ZtDfzs"
+ },
+ {
+  "cuando": "2026-12-01T12:37:36-08:00",
+  "origen": "nota",
+  "titulo": "Muere a los 93 años Michael Caine, leyenda del cine ganador de dos premios Oscar",
+  "link": "https://www.gq.com.mx/articulo/michael-caine-mejores-peliculas",
+  "entidades": [
+   "caine",
+   "michael",
+   "muere",
+   "oscar"
+  ],
+  "video": "https://youtube.com/shorts/99cHimoxnFs"
  }
 ]

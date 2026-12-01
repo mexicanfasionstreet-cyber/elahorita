@@ -1,3 +1,20 @@
-2026-12-01 14:58 Tijuana · franja pendiente: ninguna
+2026-12-01 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (18.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 57
+  ! La Jornada: HTTPError: HTTP Error 404: Not Found
+
+1162 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+348 nuevas, 26334 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  143 historias desde 01 12:00
+    91.1 peso  40.5 · Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante 
+    79.9 peso  20.5 · Las repercusiones del testimonio de Ximena Santaolalla acorralan al em
+    78.3 peso  12.5 · California officials vote to strip John Wayne's name from airport
+    77.6 peso  17.0 · Israeli Extremists Attack 2 Churches in West Bank
+  tema sensible (sexual_menores): se pregunta

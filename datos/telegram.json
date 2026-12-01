@@ -119,6 +119,28 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12011501": {
+   "n1": {
+    "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+    "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+    "score": 91.1,
+    "medios": 10,
+    "peso": 40.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Las repercusiones del testimonio de Ximena Santaolalla acorralan al empresario Francisco Aguirre",
+    "link": "https://elpais.com/mexico/2026-12-01/las-repercusiones-del-testimonio-de-ximena-santaolalla-acorralan-al-empresario-francisco-aguirre.html",
+    "score": 79.9,
+    "medios": 6,
+    "peso": 20.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   }
   }
  }
 }

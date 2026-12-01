@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 133,
+ "segundos_estimados": 49.3,
+ "historias": [
+  {
+   "titulo": "US judge pauses Fort Hood attacker's planned execution",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 4,
+   "score": 80.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Greeting_from_Fort_Hood%2C_Texas_-_Large_Letter_Postcard_%286873310484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Steve Shook from Moscow, Idaho, USA",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Greeting_from_Fort_Hood,_Texas_-_Large_Letter_Postcard_(6873310484).jpg",
+    "credito": "Steve Shook from Moscow, Idaho, USA (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Greeting_from_Fort_Hood,_Texas_-_Large_Letter_Postcard_(6873310484).jpg",
+    "termino": "Fort Hood"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/170120-D-PB383-016.jpg/1280px-170120-D-PB383-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released",
+    "pagina": "https://commons.wikimedia.org/wiki/File:170120-D-PB383-016.jpg",
+    "credito": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "170120-D-PB383-016.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Nidal Hasan: juez frena su ejecución en Fort Hood",
+  "gancho": "Un juez federal detuvo la ejecución del atacante de Fort Hood días antes de que lo fusilaran.",
+  "gancho_pantalla": "FORT HOOD EJECUCIÓN FRENADA",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Juez frena ejecución de Nidal Hasan",
+    "texto": "Un juez federal ordenó pausar la ejecución de Nidal Hasan, el atacante de Fort Hood, a días de que un pelotón militar lo fusilara. Hasan, ex psiquiatra del ejército estadounidense, admitió el ataque de 2009, donde mató a 13 soldados desarmados e hirió a decenas. Ahora busca presentar un recurso legal contra su condena, alegando que sus derechos constitucionales fueron violados por influencia indebida del presidente Donald Trump y del secretario de Defensa, Pete Hegseth. El juez Tony Mattivi determinó que Hasan no retrasó a propósito su solicitud y fijó como fecha límite el 1 de junio de 2027 para presentarla. El gobierno ya apeló la decisión.",
+    "foto": "Fort Hood",
+    "foto2": "Donald Trump",
+    "datos": [
+     "13 soldados asesinados",
+     "Ejecución era el 3 de diciembre",
+     "Plazo: 1 de junio de 2027"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

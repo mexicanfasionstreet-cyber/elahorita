@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-11-27T04:01:28+00:00",
-  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-11-27T04:01:29+00:00",
-  "archivo": "madrid_-_sky_bar_360º_(hotel_riu_plaza_españa),_vistas_19.jpg",
-  "termino": "Madrid"
- },
- {
-  "cuando": "2026-11-27T04:01:29+00:00",
-  "archivo": "garcía_harfuch_(cropped_3).jpg",
-  "termino": "Omar García Harfuch"
- },
- {
-  "cuando": "2026-11-27T04:01:30+00:00",
-  "archivo": "mexico-popocatepetl.jpg",
-  "termino": "Puebla"
- },
- {
   "cuando": "2026-11-27T13:01:06+00:00",
   "archivo": "minister_antonio_tajani_2025.jpg",
   "termino": "Antonio Tajani"
@@ -193,5 +173,15 @@
   "cuando": "2026-11-30T23:01:27+00:00",
   "archivo": "servicio_sismológico_nacional,_instituto_de_geofísica_unam.jpg",
   "termino": "Servicio Sismológico Nacional"
+ },
+ {
+  "cuando": "2026-12-01T04:31:02+00:00",
+  "archivo": "greeting_from_fort_hood,_texas_-_large_letter_postcard_(6873310484).jpg",
+  "termino": "Fort Hood"
+ },
+ {
+  "cuando": "2026-12-01T04:31:02+00:00",
+  "archivo": "170120-d-pb383-016.jpg",
+  "termino": "Donald Trump"
  }
 ]

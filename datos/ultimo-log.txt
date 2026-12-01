@@ -1,4 +1,55 @@
-2026-11-30 20:25 Tijuana · franja pendiente: ninguna
+2026-11-30 20:30 Tijuana · franja pendiente: ninguna
 sin novedades
-  esperando tu eleccion para noche hasta 20:30
-sin novedades
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-30-noche.json --link https://elpais.com/mexico/2026-12-01/sandra-cuevas-denuncia-el-asalto-a-tiros-de-su-hermano-comerciante-en-azcapotzalco.html --previo  --link https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss --previo 
+  (10.1 s)
+  material nota 1: 0 palabras de https://elpais.com/mexico/2026-12-01/sandra-cuevas-denuncia-
+  material nota 2: 501 palabras de https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=
+aviso: la nota 1 tiene poco material (39 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 133 palabras ~ 49 s ---
+
+TITULO YOUTUBE: Nidal Hasan: juez frena su ejecución en Fort Hood
+GANCHO: Un juez federal detuvo la ejecución del atacante de Fort Hood días antes de que lo fusilaran.
+
+[JUSTICIA] Un juez federal ordenó pausar la ejecución de Nidal Hasan, el atacante de Fort Hood, a días de que un pelotón militar lo fusilara. Hasan, ex psiquiatra del ejército estadounidense, admitió el ataque de 2009, donde mató a 13 soldados desarmados e hirió a decenas. Ahora busca presentar un recurso legal contra su condena, alegando que sus derechos constitucionales fueron violados por influencia indebida del presidente Donald Trump y del secretario de Defensa, Pete Hegseth. El juez Tony Mattivi determinó que Hasan no retrasó a propósito su solicitud y fijó como fecha límite el 1 de junio de 2027 para presentarla. El gobierno ya apeló la decisión.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: US judge pauses Fort Hood attacker's planned execution (4 medios)
+  foto nota 1: Fort Hood -> Steve Shook from Moscow, Idaho, USA (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: Donald Trump -> DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-30-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-30-noche.json
+  (6.8 s)
+guion 2026-11-30-noche.json · 133 palabras · proveedor elevenlabs
+
+  gancho     5.68 s  [elevenlabs]  17 palabras con tiempo  Un juez federal detuvo la ejecución del atac…
+  nota1     41.60 s  [elevenlabs]  107 palabras con tiempo  Un juez federal ordenó pausar la ejecución d…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 51.24 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-11-30-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-11-30-noche.json
+  (66.1 s)
+  diapositiva 00-gancho.png · tomas: principal(6.0)
+  diapositiva 01-nota1.png · tomas: principal(4.6) limpia(4.6) foto2(4.6) dato(3.0) principal(4.8) limpia(4.9) foto2(4.8) principal(4.9) dato(3.0) limpia(2.8)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 10 tomas
+  video cierre: 1 tomas
+subtitulos: 125 estados · 769 cuadros · 51.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-11-30-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-30-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-11-30-noche-portada.jpg
+duracion: 51.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-11-30-noche.mp4
+  titulo: Nidal Hasan: juez frena su ejecución en Fort Hood
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/k71u8TUczRE
+

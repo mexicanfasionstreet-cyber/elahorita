@@ -53,70 +53,10 @@
   "2026-11-29-noche": "automatica 20:02",
   "2026-11-30-madrugada": "automatica 05:03",
   "2026-11-30-manana": "automatica 12:02",
-  "2026-11-30-tarde": "automatica 15:02"
+  "2026-11-30-tarde": "automatica 15:02",
+  "2026-11-30-noche": "sin respuesta 20:32"
  },
  "resumen": "2026-11-29",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-11-30-noche",
-  "nombre": "noche",
-  "lote": "11302001",
-  "motivo": "sensible",
-  "publica_a": "2026-11-30T20:30:36-08:00",
-  "opciones": [
-   {
-    "titulo": "La Fiscalía de Ciudad de México abre una investigación de oficio por el abuso sexual a Ximena Santaolalla",
-    "link": "https://elpais.com/mexico/2026-12-01/la-fiscalia-de-ciudad-de-mexico-abre-una-investigacion-de-oficio-por-el-abuso-sexual-a-ximena-santaolalla.html",
-    "score": 96.6,
-    "medios": 6,
-    "peso": 24.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   {
-    "titulo": "Sandra Cuevas denuncia el asalto a tiros de su hermano comerciante en Azcapotzalco",
-    "link": "https://elpais.com/mexico/2026-12-01/sandra-cuevas-denuncia-el-asalto-a-tiros-de-su-hermano-comerciante-en-azcapotzalco.html",
-    "score": 81.9,
-    "medios": 6,
-    "peso": 22.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "US judge pauses Fort Hood attacker's planned execution",
-    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-    "score": 80.6,
-    "medios": 4,
-    "peso": 16.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Sandra Cuevas denuncia el asalto a tiros de su hermano comerciante en Azcapotzalco",
-    "link": "https://elpais.com/mexico/2026-12-01/sandra-cuevas-denuncia-el-asalto-a-tiros-de-su-hermano-comerciante-en-azcapotzalco.html",
-    "score": 81.9,
-    "medios": 6,
-    "peso": 22.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "US judge pauses Fort Hood attacker's planned execution",
-    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-    "score": 80.6,
-    "medios": 4,
-    "peso": 16.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-11-27T15:03:10-08:00",
-  "origen": "franja-tarde",
-  "titulo": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
-  "link": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "albanese",
-   "costa",
-   "francesca",
-   "onu",
-   "rica"
-  ],
-  "video": "https://youtube.com/shorts/b2hiWr56mnk"
- },
- {
-  "cuando": "2026-11-27T20:02:47-08:00",
-  "origen": "franja-noche",
-  "titulo": "Estados Unidos ofrece un acuerdo a Caro Quintero para que se declare culpable",
-  "link": "https://elpais.com/mexico/2026-11-27/estados-unidos-ofrece-un-acuerdo-a-caro-quintero-para-que-se-declare-culpable.html",
-  "entidades": [
-   "caro",
-   "estados",
-   "quintero",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/h143Ni_uzi8"
- },
- {
   "cuando": "2026-11-28T05:02:39-08:00",
   "origen": "franja-madrugada",
   "titulo": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
@@ -231,5 +204,17 @@
    "sismo"
   ],
   "video": "https://youtube.com/shorts/IAYV-fNxl84"
+ },
+ {
+  "cuando": "2026-11-30T20:32:17-08:00",
+  "origen": "franja-noche",
+  "titulo": "US judge pauses Fort Hood attacker's planned execution",
+  "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "fort",
+   "hood",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/k71u8TUczRE"
  }
 ]

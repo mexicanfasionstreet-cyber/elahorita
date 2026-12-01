@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-11-27T13:01:06+00:00",
-  "archivo": "minister_antonio_tajani_2025.jpg",
-  "termino": "Antonio Tajani"
- },
- {
   "cuando": "2026-11-27T20:01:11+00:00",
   "archivo": "iglesia_en_guasave.jpg",
   "termino": "Guasave"
@@ -183,5 +178,15 @@
   "cuando": "2026-12-01T04:31:02+00:00",
   "archivo": "170120-d-pb383-016.jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-01T13:35:43+00:00",
+  "archivo": "0921_-_nordkorea_2015_-_pjöngjang_-_public_viewing_am_bahnhofsplatz_(22584958809).jpg",
+  "termino": "Kim Jong Un"
+ },
+ {
+  "cuando": "2026-12-01T13:35:44+00:00",
+  "archivo": "china_senate_house.jpg",
+  "termino": "Gran Palacio del Pueblo"
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 177,
+ "segundos_estimados": 65.6,
+ "historias": [
+  {
+   "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 86.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/0921_-_Nordkorea_2015_-_Pj%C3%B6ngjang_-_Public_Viewing_am_Bahnhofsplatz_%2822584958809%29.jpg/1280px-0921_-_Nordkorea_2015_-_Pj%C3%B6ngjang_-_Public_Viewing_am_Bahnhofsplatz_%2822584958809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Uwe Brodrecht",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0921_-_Nordkorea_2015_-_Pj%C3%B6ngjang_-_Public_Viewing_am_Bahnhofsplatz_(22584958809).jpg",
+    "credito": "Uwe Brodrecht (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Kim Jong Un",
+    "archivo": "0921_-_Nordkorea_2015_-_Pjöngjang_-_Public_Viewing_am_Bahnhofsplatz_(22584958809).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/China_Senate_House.jpg/1280px-China_Senate_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Zheng Zhou",
+    "pagina": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg",
+    "credito": "Zheng Zhou (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gran Palacio del Pueblo",
+    "archivo": "China_Senate_House.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Kim Jong Un visita China y Xi le promete apoyo firme",
+  "gancho": "Kim Jong Un llega a Pekín en su primer viaje de Estado a China en 15 años.",
+  "gancho_pantalla": "KIM JONG UN EN PEKÍN",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Kim Jong Un llega a Pekín y Xi lo respalda",
+    "texto": "Kim Jong Un llegó a Pekín y fue recibido con alfombra roja en el Gran Palacio del Pueblo, junto a su esposa Ri Sol-ju. Es su primera visita de Estado a China desde que llegó al poder hace 15 años; las anteriores fueron denominadas 'visitas de trabajo' y a menudo se mantuvieron en secreto hasta que ya había regresado. Xi Jinping le dijo que el apoyo firme de China a Kim no va a cambiar, y Kim llamó a China su vecino más confiable. Es el segundo encuentro entre ambos este año, después del viaje de Xi a Pyongyang en junio. El viaje ocurre dos semanas antes de que Xi vaya a la cumbre del G20 en Florida, donde se verá con Donald Trump, quien ha dicho que quiere reunirse otra vez con Kim. Según el Servicio de Inteligencia Nacional de Corea del Sur, se espera que Kim regrese a Pyongyang el jueves.",
+    "foto": "Kim Jong Un",
+    "foto2": "Gran Palacio del Pueblo",
+    "datos": [
+     "Primera visita de Estado en 15 años",
+     "Segundo encuentro con Xi este año",
+     "G20 en Florida en dos semanas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos mañana."
+ }
+}

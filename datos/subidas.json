@@ -1,21 +1,4 @@
 {
- "2026-11-24": [
-  {
-   "hora": "05:04",
-   "id": "AxRcLcOj1ao",
-   "titulo": "El Chapo Isidro será juzgado en México, dice Godoy"
-  },
-  {
-   "hora": "12:06",
-   "id": "z4djuCewwKU",
-   "titulo": "Jensen Huang vuelve a Nvidia y el Congreso de EU lo cita a declarar"
-  },
-  {
-   "hora": "15:03",
-   "id": "TIzFWKCiey4",
-   "titulo": "Jensen Huang vuelve a Nvidia y el Congreso de EU lo cita a audiencias"
-  }
- ],
  "2026-11-25": [
   {
    "hora": "13:17",
@@ -156,6 +139,13 @@
    "hora": "20:32",
    "id": "k71u8TUczRE",
    "titulo": "Nidal Hasan: juez frena su ejecución en Fort Hood"
+  }
+ ],
+ "2026-12-01": [
+  {
+   "hora": "05:37",
+   "id": "0B9GclfVH-E",
+   "titulo": "Kim Jong Un visita China y Xi le promete apoyo firme"
   }
  ]
 }

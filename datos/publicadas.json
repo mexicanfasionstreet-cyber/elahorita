@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T05:02:39-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
-  "link": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
-  "entidades": [
-   "albanese",
-   "costa",
-   "francesca",
-   "onu",
-   "rica"
-  ],
-  "video": "https://youtube.com/shorts/e20t5Pe6F8U"
- },
- {
   "cuando": "2026-11-28T12:02:54-08:00",
   "origen": "franja-manana",
   "titulo": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
@@ -216,5 +202,18 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/k71u8TUczRE"
+ },
+ {
+  "cuando": "2026-12-01T05:37:20-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+  "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "china",
+   "kim",
+   "korean",
+   "north"
+  ],
+  "video": "https://youtube.com/shorts/0B9GclfVH-E"
  }
 ]

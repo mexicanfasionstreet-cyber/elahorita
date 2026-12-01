@@ -1,4 +1,55 @@
-2026-12-01 05:30 Tijuana · franja pendiente: ninguna
+2026-12-01 05:35 Tijuana · franja pendiente: ninguna
 sin novedades
-  esperando tu eleccion para madrugada hasta 05:30
-sin novedades
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-madrugada.json --link https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss --previo  --link https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss --previo 
+  (10.0 s)
+  material nota 1: 507 palabras de https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=
+  material nota 2: 34 palabras de https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-s
+aviso: la nota 2 tiene poco material (55 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 177 palabras ~ 66 s ---
+
+TITULO YOUTUBE: Kim Jong Un visita China y Xi le promete apoyo firme
+GANCHO: Kim Jong Un llega a Pekín en su primer viaje de Estado a China en 15 años.
+
+[MUNDO] Kim Jong Un llegó a Pekín y fue recibido con alfombra roja en el Gran Palacio del Pueblo, junto a su esposa Ri Sol-ju. Es su primera visita de Estado a China desde que llegó al poder hace 15 años; las anteriores fueron denominadas 'visitas de trabajo' y a menudo se mantuvieron en secreto hasta que ya había regresado. Xi Jinping le dijo que el apoyo firme de China a Kim no va a cambiar, y Kim llamó a China su vecino más confiable. Es el segundo encuentro entre ambos este año, después del viaje de Xi a Pyongyang en junio. El viaje ocurre dos semanas antes de que Xi vaya a la cumbre del G20 en Florida, donde se verá con Donald Trump, quien ha dicho que quiere reunirse otra vez con Kim. Según el Servicio de Inteligencia Nacional de Corea del Sur, se espera que Kim regrese a Pyongyang el jueves.
+
+CIERRE: Esto es El Ahorita, nos vemos mañana.
+
+  fuente: China's Xi vows 'firm support' to Kim on first day of North Korean lea (4 medios)
+  foto nota 1: Kim Jong Un -> Uwe Brodrecht (CC BY-SA 2.0), Wikimedia Commons
+  foto2 nota 1: Gran Palacio del Pueblo -> Zheng Zhou (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-madrugada.json
+  (8.4 s)
+guion 2026-12-01-madrugada.json · 177 palabras · proveedor elevenlabs
+
+  gancho     5.20 s  [elevenlabs]  17 palabras con tiempo  Kim Jong Un llega a Pekín en su primer viaje…
+  nota1     48.16 s  [elevenlabs]  153 palabras con tiempo  Kim Jong Un llegó a Pekín y fue recibido con…
+  cierre     2.72 s  [elevenlabs]  7 palabras con tiempo  Esto es El Ahorita, nos vemos mañana.…
+
+total voz: 56.92 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-01-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-madrugada.json
+  (85.2 s)
+  diapositiva 00-gancho.png · tomas: principal(5.5)
+  diapositiva 01-nota1.png · tomas: principal(3.5) limpia(3.5) foto2(3.5) dato(3.0) principal(4.7) limpia(4.7) foto2(4.7) dato(3.0) principal(2.8) limpia(2.8) dato(3.0) foto2(4.6) principal(4.6)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 171 estados · 854 cuadros · 56.9 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-01-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-madrugada-portada.jpg
+duracion: 56.9 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-madrugada.mp4
+  titulo: Kim Jong Un visita China y Xi le promete apoyo firme
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/0B9GclfVH-E
+

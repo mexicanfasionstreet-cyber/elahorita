@@ -1,3 +1,19 @@
-2026-11-30 19:55 Tijuana · franja pendiente: ninguna
+2026-11-30 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (24.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 67
+
+1197 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+356 nuevas, 24898 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  145 historias desde 30 15:00
+    96.6 peso  24.5 · La Fiscalía de Ciudad de México abre una investigación de oficio por e
+    81.9 peso  22.5 · Sandra Cuevas denuncia el asalto a tiros de su hermano comerciante en 
+    80.6 peso  16.5 · US judge pauses Fort Hood attacker's planned execution
+    80.4 peso  17.0 · North Korean Leader Kim Jong Un to Visit China
+  tema sensible (sexual_menores): se pregunta

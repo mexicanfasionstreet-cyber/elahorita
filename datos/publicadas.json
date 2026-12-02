@@ -1,29 +1,5 @@
 [
  {
-  "cuando": "2026-11-29T05:02:41-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
-  "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "beach",
-   "boys",
-   "love",
-   "mike"
-  ],
-  "video": "https://youtube.com/shorts/kX1ZomwhvIc"
- },
- {
-  "cuando": "2026-11-29T05:02:41-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "China advierte que la “reunificación” con Taiwán es “inevitable” tras elecciones locales",
-  "link": "https://lopezdoriga.com/internacional/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-tras-elecciones-locales/",
-  "entidades": [
-   "china",
-   "taiwan"
-  ],
-  "video": "https://youtube.com/shorts/kX1ZomwhvIc"
- },
- {
   "cuando": "2026-11-29T12:02:39-08:00",
   "origen": "franja-manana",
   "titulo": "Urge Iglesia al INE evitar sobrerrepresentación en Congreso",
@@ -238,5 +214,17 @@
    "onu"
   ],
   "video": "https://youtube.com/shorts/XzlodJsvH10"
+ },
+ {
+  "cuando": "2026-12-02T05:04:55-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+  "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "congreso",
+   "huang",
+   "jensen"
+  ],
+  "video": "https://youtube.com/shorts/8zOmbe5zVOM"
  }
 ]

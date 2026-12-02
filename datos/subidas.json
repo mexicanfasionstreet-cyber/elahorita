@@ -1,21 +1,4 @@
 {
- "2026-11-25": [
-  {
-   "hora": "13:17",
-   "id": "5b8IAlXkgQ8",
-   "titulo": "Fiscalía de Chihuahua investiga dos cuerpos hallados en la vía corta a Parral"
-  },
-  {
-   "hora": "15:02",
-   "id": "36l4ILzLua0",
-   "titulo": "México pide a China frenar precursores de fentanilo"
-  },
-  {
-   "hora": "20:03",
-   "id": "dpFpHpDufAU",
-   "titulo": "Muere Andy Taylor, guitarrista de Duran Duran, a los 65 años"
-  }
- ],
  "2026-11-26": [
   {
    "hora": "05:02",
@@ -166,6 +149,13 @@
    "hora": "20:03",
    "id": "XzlodJsvH10",
    "titulo": "Detienen a Leticia Ocampos, esposa del expresidente de Paraguay Peña"
+  }
+ ],
+ "2026-12-02": [
+  {
+   "hora": "05:04",
+   "id": "8zOmbe5zVOM",
+   "titulo": "Jensen Huang niega ante el Congreso de EU haber filtrado datos a una espía china"
   }
  ]
 }

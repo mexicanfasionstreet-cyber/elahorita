@@ -1,3 +1,71 @@
-2026-12-02 04:55 Tijuana · franja pendiente: ninguna
+2026-12-02 05:02 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (21.8 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 67
+
+1224 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+542 nuevas, 27325 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  256 historias desde 01 20:00
+    85.2 peso  19.0 · Israel comete crímenes de guerra y de lesa humanidad en Líbano: ONU
+    84.5 peso  23.5 · Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante 
+    84.2 peso  14.5 · Detienen a presunto responsable de explosión en Villanueva, Zacatecas
+    80.3 peso  14.0 · California officials vote to strip John Wayne's name from airport
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-madrugada.json --link https://www.jornada.com.mx/2026/12/02/mundo/022n1mun --previo Un informe de la ONU concluye que Israel cometió crímenes de guerra en Líbano --link https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss --previo  --reserva https://lopezdoriga.com/nacional/detienen-a-presunto-responsable-de-explosion-en-villanueva-zacatecas/ --reserva https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss
+  (9.3 s)
+  material nota 1: 0 palabras de https://www.jornada.com.mx/2026/12/02/mundo/022n1mun
+  material nota 2: 485 palabras de https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=R
+aviso: la nota 1 tiene poco material (36 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 149 palabras ~ 55 s ---
+
+TITULO YOUTUBE: Jensen Huang niega ante el Congreso de EU haber filtrado datos a una espía china
+GANCHO: Once horas de audiencia y Huang sigue diciendo que no sabía nada.
+
+[CIENCIA] El director ejecutivo de Nvidia, Jensen Huang, declaró ante comités del Congreso de Estados Unidos que nunca dio información sensible sobre su empresa a Alice Huang, una presunta espía china con la que mantenía una relación extramarital. La audiencia se extendió casi 11 horas en el Capitolio y Huang sostuvo su postura a puerta cerrada con los legisladores. El representante republicano Brian Mast, presidente del comité de Relaciones Exteriores, dijo a reporteros que ve una ceguera deliberada en los testimonios del día. Los comités preguntan si los chips avanzados de Nvidia pudieron terminar en manos de China. Huang también afirmó que, según su conocimiento, Megaspeed no desvió chips a China y que Nvidia cumplió con las leyes de control de exportaciones. China calificó las acusaciones de especulaciones infundadas.
+
+CIERRE: Esto es El Ahorita, nos vemos en el siguiente.
+
+  fuente: Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante  (6 medios)
+  foto nota 1: Jensen Huang -> Coolcaesar (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Capitolio de los Estados Unidos -> Ingfbruno (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-madrugada.json
+  (14.0 s)
+guion 2026-12-02-madrugada.json · 149 palabras · proveedor elevenlabs
+
+  gancho     4.24 s  [elevenlabs]  12 palabras con tiempo  Once horas de audiencia y Huang sigue dicien…
+  nota1     50.56 s  [elevenlabs]  128 palabras con tiempo  El director ejecutivo de Nvidia, Jensen Huan…
+  cierre     2.96 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita, nos vemos en el siguient…
+
+total voz: 58.60 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-02-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-madrugada.json
+  (65.2 s)
+  diapositiva 00-gancho.png · tomas: principal(4.5)
+  diapositiva 01-nota1.png · tomas: principal(4.0) limpia(4.0) foto2(4.0) principal(4.0) dato(3.0) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 141 estados · 879 cuadros · 58.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-02-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-madrugada-portada.jpg
+duracion: 58.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-madrugada.mp4
+  titulo: Jensen Huang niega ante el Congreso de EU haber filtrado datos a una espía china
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/8zOmbe5zVOM
+

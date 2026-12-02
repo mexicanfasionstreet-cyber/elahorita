@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 149,
+ "segundos_estimados": 55.2,
+ "historias": [
+  {
+   "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+   "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+   "seccion": "ciencia",
+   "medios": 6,
+   "score": 84.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2484_Berryessa_Road.jpg/1280px-2484_Berryessa_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Coolcaesar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2484_Berryessa_Road.jpg",
+    "credito": "Coolcaesar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "2484_Berryessa_Road.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/0642-WAS-Longworth_Canon_House_Office_Building0.jpg/1280px-0642-WAS-Longworth_Canon_House_Office_Building0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Ingfbruno",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0642-WAS-Longworth_Canon_House_Office_Building0.jpg",
+    "credito": "Ingfbruno (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Capitolio de los Estados Unidos",
+    "archivo": "0642-WAS-Longworth_Canon_House_Office_Building0.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Jensen Huang niega ante el Congreso de EU haber filtrado datos a una espía china",
+  "gancho": "Once horas de audiencia y Huang sigue diciendo que no sabía nada.",
+  "gancho_pantalla": "NVIDIA Y CHINA HOY",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "pantalla": "Jensen Huang niega filtrar datos a presunta espía china",
+    "texto": "El director ejecutivo de Nvidia, Jensen Huang, declaró ante comités del Congreso de Estados Unidos que nunca dio información sensible sobre su empresa a Alice Huang, una presunta espía china con la que mantenía una relación extramarital. La audiencia se extendió casi 11 horas en el Capitolio y Huang sostuvo su postura a puerta cerrada con los legisladores. El representante republicano Brian Mast, presidente del comité de Relaciones Exteriores, dijo a reporteros que ve una ceguera deliberada en los testimonios del día. Los comités preguntan si los chips avanzados de Nvidia pudieron terminar en manos de China. Huang también afirmó que, según su conocimiento, Megaspeed no desvió chips a China y que Nvidia cumplió con las leyes de control de exportaciones. China calificó las acusaciones de especulaciones infundadas.",
+    "foto": "Jensen Huang",
+    "foto2": "Capitolio de los Estados Unidos",
+    "datos": [
+     "Casi 11 horas de audiencia",
+     "Dos comités del Congreso",
+     "Megaspeed, cliente en Singapur"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en el siguiente."
+ }
+}

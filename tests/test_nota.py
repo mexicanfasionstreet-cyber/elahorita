@@ -55,9 +55,9 @@ def test_sin_coincidencias_ofrece_opciones_sin_gastar(tg, monkeypatch):
     llamadas = []
     monkeypatch.setattr(nota.guion, "llamar_llm", lambda *a, **k: llamadas.append(1) or "{}")
     assert nota.construir(Args) is None and not llamadas
-    botones = tg.botones()
-    assert "No encontre" in tg.mensajes()[-1]["text"] and botones[0].endswith(":n1")
-    tg.toca(botones[0])
+    texto = tg.mensajes()[-1]["text"]
+    assert "No encontre" in texto and "Contesta con el numero" in texto and not tg.botones()
+    tg.escribe("1")
     d = telegram.recoger(texto_libre=True)
     assert d["accion"] == "nota_manual" and d["texto"].startswith("g/")
 
@@ -162,7 +162,7 @@ def test_opciones_de_notavideo_siguen_sin_subir(tg, monkeypatch):
         solo_video = True
     assert nota.construir(A) is None
     assert "/notavideo" in tg.mensajes()[-1]["text"]
-    tg.toca(tg.botones()[0])
+    tg.escribe("la 1")
     assert telegram.recoger(texto_libre=True)["accion"] == "nota_video"
 
 

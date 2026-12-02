@@ -174,6 +174,23 @@ def test_caso_especial_ninguna_salta_la_franja(especial, videos, tg):
     assert not videos and "saltada" in estado["franjas"][CLAVE]
 
 
+def test_caso_especial_contestas_con_numero(especial, videos, tg):
+    """1 dic: los botones no llegaban; ahora se contesta escribiendo el numero."""
+    estado, _ = especial
+    assert "Contesta con el numero" in tg.mensajes()[-1]["text"] and not tg.botones()
+    n = 1 + [o["link"] for o in estado["pendiente"]["opciones"]].index("y/2")
+    tg.escribe(str(n))
+    orq.atender_telegram(estado)
+    assert videos[-1][0] == ["y/2"] and "elegiste" in estado["franjas"][CLAVE]
+
+
+def test_caso_especial_cero_salta_la_franja(especial, videos, tg):
+    estado, _ = especial
+    tg.escribe("0")
+    orq.atender_telegram(estado)
+    assert not videos and "saltada" in estado["franjas"][CLAVE]
+
+
 def test_reintento_y_rendicion(comandos, sin_ia, latest, reloj, tg, monkeypatch):
     ahora = reloj(2026, 11, 18, 15, 10)
     latest(normales())

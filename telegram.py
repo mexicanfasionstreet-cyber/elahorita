@@ -228,10 +228,60 @@ def guardar_lote(historias):
         extra += 1
         lote = f"{base}{chr(96 + extra)}"
     lotes[lote] = {f"n{i}": h for i, h in enumerate(historias, 1)}
-    for viejo in sorted(lotes)[:-LOTES_GUARDADOS]:
+    for viejo in list(lotes)[:-LOTES_GUARDADOS]:   # orden de llegada, no alfabetico
         del lotes[viejo]
+    # la lista a la que responde un numero escrito ("1", "2", "0")
+    estado["ultimo_lote"] = {"id": lote, "cuando": config.ahora().isoformat(timespec="seconds"),
+                             "opciones": len(historias)}
     _guardar(estado)
     return lote
+
+
+VIGENCIA_NUMERO_H = 6     # un "2" escrito despues de esto ya no publica nada
+INSTRUCCION_NUMERO = "Contesta con el numero (1, 2, 3...) o 0 para ninguna."
+_NUMERO = re.compile(r"(?:la\s*|#)?(\d{1,2})\s*[.)]?", re.I)
+_NINGUNA = re.compile(r"(?:0|ninguna|nada|ningun[ao]?)\.?", re.I)
+
+
+def _respuesta_numero(texto):
+    """'2', 'la 2', '#2', '2.' -> 2 ; '0', 'ninguna', 'nada' -> 0 ; otra cosa -> None."""
+    t = texto.strip()
+    if _NINGUNA.fullmatch(t):
+        return 0
+    m = _NUMERO.fullmatch(t)
+    return int(m.group(1)) if m else None
+
+
+def _decision_por_numero(estado, n):
+    """Convierte tu numero en la misma decision que daba el boton."""
+    from datetime import datetime, timedelta
+    ultimo = estado.get("ultimo_lote") or {}
+    lote = ultimo.get("id")
+    lotes = estado.get("lotes") or {}
+    vigente = False
+    if lote in lotes and ultimo.get("cuando"):
+        try:
+            vigente = config.ahora() - datetime.fromisoformat(ultimo["cuando"]) \
+                < timedelta(hours=VIGENCIA_NUMERO_H)
+        except (ValueError, TypeError):
+            vigente = False
+    if not vigente:
+        mandar("No tengo ninguna lista abierta para elegir. "
+               "Si querias una nota, usa /nota y el tema.")
+        return None
+    if n == 0:
+        estado.pop("ultimo_lote", None)
+        return {"accion": "ninguna", "lote": lote}
+    historia = lotes[lote].get(f"n{n}")
+    if historia is None:
+        mandar(f"Esa lista tiene {len(lotes[lote])} opciones. " + INSTRUCCION_NUMERO)
+        return None
+    estado.pop("ultimo_lote", None)          # contestada: un segundo "1" no publica otra vez
+    mandar(f"Va: <b>{esc(historia.get('titulo', '')[:120])}</b>")
+    if historia.get("tipo") in ("nota", "notavideo"):
+        accion = "nota_video" if historia["tipo"] == "notavideo" else "nota_manual"
+        return {"accion": accion, "texto": historia.get("link", "")}
+    return {"accion": "publicar", "historia": historia, "lote": lote}
 
 
 def mandar_candidatas(n=3):
@@ -270,7 +320,9 @@ COMANDOS = [
     ("ayuda", "Lista de comandos"),
 ]
 AYUDA = ("<b>El Ahorita · comandos</b>\n"
-         + "\n".join(f"/{c} — {esc(d)}" for c, d in COMANDOS))
+         + "\n".join(f"/{c} — {esc(d)}" for c, d in COMANDOS)
+         + "\n\nCuando te mando una lista para elegir, contesta con el numero "
+           "(1, 2, 3...) o 0 para ninguna.")
 
 
 def registrar_comandos():
@@ -296,7 +348,10 @@ def recoger(texto_libre=False):
 def recoger_todas(texto_libre=True):
     """Lee los mensajes y botones nuevos de tu chat y devuelve las decisiones en orden."""
     estado = _estado()
-    recibidos = _llamar("getUpdates", offset=estado.get("offset", 0), timeout=0)
+    # allowed_updates explicito: Telegram recuerda el ultimo filtro que se le dio
+    # y, sin esto, los clics en botones (callback_query) pueden no llegar nunca
+    recibidos = _llamar("getUpdates", offset=estado.get("offset", 0), timeout=0,
+                        allowed_updates=json.dumps(["message", "callback_query"]))
     decisiones = []
     lotes = estado.get("lotes") or {}
     for r in recibidos:
@@ -346,6 +401,16 @@ def recoger_todas(texto_libre=True):
         msg = r.get("message") or {}
         m = (msg.get("text") or "").strip()
         comando, argumento = _comando(m)
+        numero = None if comando else _respuesta_numero(m)
+        if texto_libre and numero is not None:
+            chat = (msg.get("chat") or {}).get("id")
+            if not es_mi_chat(chat):
+                print(f"  respuesta ignorada: chat {chat} no autorizado")
+                continue
+            d = _decision_por_numero(estado, numero)
+            if d:
+                decisiones.append(d)
+            continue
         if not texto_libre or not comando:
             continue
         chat = (msg.get("chat") or {}).get("id")

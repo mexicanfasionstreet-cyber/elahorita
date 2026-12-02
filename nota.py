@@ -251,14 +251,13 @@ def ofrecer_opciones(tema, grupos, prueba=False, solo_video=False):
         lineas.append(f"<b>{i}.</b> {html.escape(o['titulo'][:140])}\n"
                       f"   coincide {o['coincide']:.0%} · {o['medios']} medio(s)")
     if prueba or not opciones:
-        lineas.append("\n(modo prueba: sin botones)" if prueba else "")
+        lineas.append("\n(modo prueba: no se guarda la lista)" if prueba else "")
         _avisar("\n".join(lineas))
         return
-    lote = telegram_mod.guardar_lote(opciones)
-    botones = [[(f"Hacer la {i}", f"pub:{lote}:n{i}")] for i in range(1, len(opciones) + 1)]
-    botones.append([("Ninguna", f"pub:{lote}:nada")])
-    lineas.append(f"\nO manda /{comando} con otras palabras o con el enlace.")
-    _avisar("\n".join(lineas), botones)
+    telegram_mod.guardar_lote(opciones)
+    lineas.append(f"\n<b>Contesta con el numero</b> (1-{len(opciones)}) o <b>0</b> para ninguna.")
+    lineas.append(f"O manda /{comando} con otras palabras o con el enlace.")
+    _avisar("\n".join(lineas))
 
 
 # ------------------------------------------------------------------ guion

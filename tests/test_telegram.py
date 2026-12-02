@@ -123,3 +123,73 @@ def test_video_ligero_va_tal_cual(monkeypatch, tmp_path):
     monkeypatch.setattr(telegram, "_subir", lambda m, c, ruta, mime, t="": enviados.append(Path(ruta)))
     telegram.mandar_video(chico)
     assert enviados == [chico]
+# ------------------------------------------------------------------ respuesta con numero
+def _lista(reloj, n=3):
+    reloj(2026, 12, 1, 15, 0)
+    return telegram.guardar_lote([{"titulo": f"Historia {i}", "link": f"https://x/{i}"}
+                                  for i in range(1, n + 1)])
+
+
+def test_getupdates_pide_mensajes_y_clics(tg):
+    telegram.recoger_todas()
+    params = [p for m, p in tg.enviados if m == "getUpdates"][-1]
+    assert json.loads(params["allowed_updates"]) == ["message", "callback_query"]
+
+
+@pytest.mark.parametrize("texto,clave", [("2", "n2"), ("la 2", "n2"), ("#3", "n3"), ("1.", "n1")])
+def test_numero_escrito_elige_de_la_ultima_lista(tg, reloj, texto, clave):
+    lote = _lista(reloj)
+    tg.escribe(texto)
+    d = telegram.recoger(texto_libre=True)
+    assert d["accion"] == "publicar" and d["lote"] == lote
+    assert d["historia"]["link"] == f"https://x/{clave[1]}"
+    assert "Va:" in tg.mensajes()[-1]["text"]
+
+
+@pytest.mark.parametrize("texto", ["0", "ninguna", "Nada"])
+def test_cero_o_ninguna_salta(tg, reloj, texto):
+    lote = _lista(reloj)
+    tg.escribe(texto)
+    assert telegram.recoger(texto_libre=True) == {"accion": "ninguna", "lote": lote}
+
+
+def test_un_segundo_numero_no_publica_otra_vez(tg, reloj):
+    _lista(reloj)
+    tg.escribe("1")
+    tg.escribe("1")
+    decisiones = telegram.recoger_todas()
+    assert len(decisiones) == 1 and "ninguna lista abierta" in tg.mensajes()[-1]["text"]
+
+
+def test_numero_fuera_de_rango(tg, reloj):
+    _lista(reloj, 3)
+    tg.escribe("5")
+    assert telegram.recoger_todas() == [] and "3 opciones" in tg.mensajes()[-1]["text"]
+
+
+def test_lista_vieja_no_se_publica_con_un_numero_suelto(tg, reloj):
+    _lista(reloj)
+    reloj(2026, 12, 1, 23, 0)
+    tg.escribe("2")
+    assert telegram.recoger_todas() == []
+
+
+def test_numero_de_chat_ajeno_se_ignora(tg, reloj):
+    _lista(reloj)
+    tg.escribe("1", chat="999")
+    assert telegram.recoger_todas() == []
+
+
+def test_texto_normal_no_es_eleccion(tg, reloj):
+    _lista(reloj)
+    tg.escribe("hola, 2 cosas")
+    assert telegram.recoger_todas() == []
+
+
+def test_en_enero_no_se_borra_la_lista_nueva(tg, reloj):
+    for dia in range(24, 32):
+        reloj(2026, 12, dia, 12, 0)
+        telegram.guardar_lote([{"titulo": "x", "link": "y"}])
+    reloj(2027, 1, 1, 5, 0)
+    nuevo = telegram.guardar_lote([{"titulo": "nueva", "link": "z"}])
+    assert nuevo in telegram._estado()["lotes"]

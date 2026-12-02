@@ -674,9 +674,8 @@ def preguntar(estado, clave, nombre, opciones, ahora, sin_respuesta, motivo="esp
     else:
         lineas.append(f"\nSi no eliges, a las {publica_a:%H:%M} esta franja no sale "
                       "(no hay opcion sin tema sensible).")
-    botones = [[(f"Publicar {i}", f"pub:{lote}:n{i}")] for i in range(1, len(opciones) + 1)]
-    botones.append([("Ninguna (saltar franja)", f"pub:{lote}:nada")])
-    bot.mandar("\n".join(lineas), botones)
+    lineas.append(f"\n<b>Contesta con el numero</b> (1-{len(opciones)}) o <b>0</b> para saltar la franja.")
+    bot.mandar("\n".join(lineas))
     estado["pendiente"] = {"clave": clave, "nombre": nombre, "lote": lote, "motivo": motivo,
                            "publica_a": publica_a.isoformat(timespec="seconds"),
                            "opciones": opciones, "sin_respuesta": sin_respuesta}

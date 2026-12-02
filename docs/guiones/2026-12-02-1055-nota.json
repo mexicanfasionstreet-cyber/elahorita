@@ -1,0 +1,53 @@
+{
+ "origen": "nota_manual",
+ "tema": "inundaciones tijuana",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "articulos_leidos": [
+  "https://centralmunicipal.mx/municipios/2026/12/02/lluvias-dejan-un-muerto-inundaciones-y-desalojos-en-tijuana-por-frente-frio-10/",
+  "https://www.elimparcial.com/tij/tijuana/2026/12/01/lluvias-en-tijuana-inundan-la-via-rapida-la-garita-y-varias-colonias/",
+  "https://revistapuntodevista.com.mx/seccion/mexico/lluvias-en-tijuana-provocan-inundaciones-y-deslaves/916183/"
+ ],
+ "historias": [
+  {
+   "titulo": "Lluvias paralizan Tijuana con inundaciones, apagones y rescates",
+   "link": "https://centralmunicipal.mx/municipios/2026/12/02/lluvias-dejan-un-muerto-inundaciones-y-desalojos-en-tijuana-por-frente-frio-10/",
+   "seccion": "clima",
+   "sensible": "",
+   "medios": 24,
+   "score": 0,
+   "region": "mx",
+   "horas": 8.7,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Panoramica_Paseo_Del_Rio.jpg/1280px-Panoramica_Paseo_Del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Urbaner44",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panoramica_Paseo_Del_Rio.jpg",
+    "credito": "Urbaner44 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Tijuana",
+    "archivo": "Panoramica_Paseo_Del_Rio.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Tijuana: lluvias dejan inundaciones, apagones y rescates",
+  "gancho": "La lluvia paralizó Tijuana y todavía hay una persona sin localizar.",
+  "gancho_pantalla": "TIJUANA BAJO EL AGUA",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "pantalla": "Lluvias paralizan Tijuana con inundaciones y rescates",
+    "texto": "Varias horas de lluvia al norte de la península de Baja California paralizaron Tijuana. La Vía Rápida Poniente quedó sin circulación por la acumulación de agua, y también hubo encharcamientos en el acceso a la fila Sentri de la garita de San Ysidro. En la colonia Anexa Buena Vista, sobre la avenida Volcán de Toluca, las corrientes bajaron por la pendiente y arrastraron llantas, fierros y basura. Protección Civil reportó 52 milímetros de lluvia en la zona de Tijuana y Rosarito, con inundaciones, deslaves y calles encharcadas. La titular de Protección Civil, Laura Velázquez Alzúa, detalló en la mañanera que hay 231 personas afectadas, evacuadas de zonas inundadas en Tijuana, Ensenada y Playas de Rosarito. Además, 136 personas y una mascota están en siete refugios temporales, y 95 se refugiaron con familiares. En Tijuana se evacuó un albergue de migrantes, y sigue la búsqueda de una persona que cayó a un río en el Cañón del Matadero.",
+    "foto": "Tijuana",
+    "foto2": "Laura Velázquez Alzúa",
+    "datos": [
+     "52 mm de lluvia",
+     "231 personas afectadas",
+     "Albergue de migrantes evacuado"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Mantente pendiente de los avisos de Protección Civil."
+ }
+}

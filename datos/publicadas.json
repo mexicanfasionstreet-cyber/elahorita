@@ -237,5 +237,17 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/iuQWJRdFXn4"
+ },
+ {
+  "cuando": "2026-12-02T15:02:30-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Marco Rubio alerta del riesgo de que la guerra en Ucrania se extienda a otros países",
+  "link": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
+  "entidades": [
+   "marco",
+   "rubio",
+   "ucrania"
+  ],
+  "video": "https://youtube.com/shorts/LqzYP1BOlI4"
  }
 ]

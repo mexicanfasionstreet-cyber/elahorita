@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 153,
+ "segundos_estimados": 56.7,
+ "historias": [
+  {
+   "titulo": "Marco Rubio alerta del riesgo de que la guerra en Ucrania se extienda a otros países",
+   "link": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 79.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "U.S. Department of State",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio,_January_2025.jpg",
+    "credito": "U.S. Department of State (Public domain), Wikimedia Commons",
+    "termino": "Marco Rubio",
+    "archivo": "Official_portrait_of_Secretary_Marco_Rubio,_January_2025.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2025_NATO_Secretary_General_Mark_Rutte_in_2025_%28cropped%29.jpg/1280px-2025_NATO_Secretary_General_Mark_Rutte_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "U.S. Secretary of Defense",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_NATO_Secretary_General_Mark_Rutte_in_2025_(cropped).jpg",
+    "credito": "U.S. Secretary of Defense (Public domain), Wikimedia Commons",
+    "termino": "Mark Rutte",
+    "archivo": "2025_NATO_Secretary_General_Mark_Rutte_in_2025_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Marco Rubio alerta por la guerra en Ucrania y la OTAN",
+  "gancho": "Rubio llegó a la OTAN con una advertencia: la guerra en Ucrania puede saltar a otros países.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Marco Rubio, secretario de Estado de Estados Unidos, llegó este miércoles a la reunión ministerial de la OTAN en Bruselas. Ahí dijo que una guerra prolongada en Ucrania corre el riesgo de entrar en una fase de metástasis hacia otros países, incluidos miembros de la Alianza. Señaló que cada vez más misiles, drones y ataques han invadido territorio nacional de otros países, y lo calificó de muy preocupante. Mark Rutte, secretario general de la OTAN, respondió que Rusia conoce las líneas rojas de la Alianza. Explicó que mantienen cierta ambigüedad sobre el artículo 5, el de la defensa colectiva, porque no quieren que Moscú tenga todo claro. Rutte agregó que Moscú lleva a cabo acciones cada vez más peligrosas contra los aliados, como violaciones del espacio aéreo.",
+    "foto": "Marco Rubio",
+    "foto2": "Mark Rutte",
+    "datos": [
+     "Reunión ministerial de la OTAN",
+     "Riesgo de metástasis del conflicto",
+     "Artículo 5: defensa colectiva"
+    ],
+    "pantalla": "Rubio alerta que la guerra puede extenderse"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "RUBIO ADVIERTE A LA OTAN"
+ }
+}

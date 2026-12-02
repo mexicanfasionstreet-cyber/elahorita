@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-11-29T12:02:39-08:00",
-  "origen": "franja-manana",
-  "titulo": "Urge Iglesia al INE evitar sobrerrepresentación en Congreso",
-  "link": "https://www.reforma.com/urge-iglesia-al-ine-evitar-sobrerrepresentacion-en-congreso/ar3323831",
-  "entidades": [
-   "congreso",
-   "iglesia",
-   "ine",
-   "urge"
-  ],
-  "video": "https://youtube.com/shorts/9iCEx4yBYd0"
- },
- {
   "cuando": "2026-11-29T15:03:22-08:00",
   "origen": "franja-tarde",
   "titulo": "Resultados de las elecciones de España: el conservador PP gana los comicios y Feijóo podrá gobernar con el partido de extrema derecha Vox",
@@ -237,5 +224,18 @@
    "tijuana"
   ],
   "video": "https://youtube.com/shorts/tS0wvDSSD_g"
+ },
+ {
+  "cuando": "2026-12-02T12:03:32-08:00",
+  "origen": "franja-manana",
+  "titulo": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+  "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+  "entidades": [
+   "epstein",
+   "senate",
+   "trump",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/iuQWJRdFXn4"
  }
 ]

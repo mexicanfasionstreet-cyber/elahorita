@@ -1,3 +1,73 @@
-2026-12-02 11:57 Tijuana · franja pendiente: ninguna
+2026-12-02 12:01 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (12.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 63
+
+1231 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+595 nuevas, 27920 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  229 historias desde 02 05:00
+    89.0 peso  20.0 · US Senate passes new Epstein transparency bill, sending it to Trump’s 
+    86.0 peso  26.0 · Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años
+    78.8 peso  15.5 · Rubio warns Ukraine war risks spreading into other countries
+    77.7 peso  15.0 · La UCO pide al juez investigar la “relación” de Pedro Sánchez con la t
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-manana.json --link https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss --previo  --link https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html --previo  --reserva https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss --reserva https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html
+  (11.1 s)
+  material nota 1: 472 palabras de https://www.aljazeera.com/news/2026/12/2/us-senate-passes-ne
+  material nota 2: 0 palabras de https://elpais.com/us/economia/2026-12-01/warren-buffet-el-o
+aviso: la nota 2 tiene poco material (40 palabras); se quita
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 1 nota(s) · 170 palabras ~ 63 s ---
+
+TITULO YOUTUBE: El Senado de EU aprueba ley para liberar archivos de Epstein
+GANCHO: El Senado de Estados Unidos aprobó una ley que abre una nueva vía para obligar a publicar los archivos del caso Epstein, y ahora todo depende de la firma de Trump.
+
+[JUSTICIA] El Senado de Estados Unidos aprobó una ley que busca abrir una nueva vía para obligar a publicar los archivos relacionados con Jeffrey Epstein, el delincuente sexual condenado. La votación fue el miércoles, un día después de que la Cámara de Representantes la aprobara con 419 votos a favor y solo cuatro republicanos en contra. El proyecto pasa ahora al escritorio del presidente Donald Trump, y no está claro si lo va a firmar; el Departamento de Justicia ha criticado la medida. La ley permitiría a víctimas, fiscales estatales y legisladores federales demandar al Departamento de Justicia para que libere archivos que se hayan retenido de forma ilegal o que sean relevantes para una investigación. También daría a las víctimas derecho a ver registros sin censura en los que aparezcan.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: US Senate passes new Epstein transparency bill, sending it to Trump’s  (5 medios)
+  foto nota 1: Jeffrey Epstein -> Passport by US Department of State (Public domain), Wikimedia Commons
+  foto2 nota 1: Senado de los Estados Unidos -> Anonymous Unknown author (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-manana.json
+  (13.8 s)
+guion 2026-12-02-manana.json · 170 palabras · proveedor elevenlabs
+
+  gancho     9.84 s  [elevenlabs]  31 palabras con tiempo  El Senado de Estados Unidos aprobó una ley q…
+  nota1     48.48 s  [elevenlabs]  130 palabras con tiempo  El Senado de Estados Unidos aprobó una ley q…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 62.28 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-02-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-manana.json
+  (72.0 s)
+  diapositiva 00-gancho.png · tomas: principal(10.1)
+  diapositiva 01-nota1.png · tomas: principal(3.9) limpia(3.9) foto2(3.9) principal(3.9) dato(3.0) limpia(2.6) foto2(2.6) dato(3.0) principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 157 estados · 934 cuadros · 62.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-02-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-manana-portada.jpg
+duracion: 62.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-manana.mp4
+  titulo: El Senado de EU aprueba ley para liberar archivos de Epstein
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/iuQWJRdFXn4
+

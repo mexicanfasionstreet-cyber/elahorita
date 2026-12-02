@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T20:01:10+00:00",
-  "archivo": "encontro_com_relatora_especial_da_onu,_francesca_albanese_-_out.24_(54304991415)_(cropped).jpg",
-  "termino": "Francesca Albanese"
- },
- {
-  "cuando": "2026-11-28T20:01:10+00:00",
-  "archivo": "juan_santamaria_airport_sjo_12_2009_4900.jpg",
-  "termino": "Aeropuerto Internacional Juan Santamaría"
- },
- {
   "cuando": "2026-11-28T23:01:15+00:00",
   "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
   "termino": "Ciudad de México"
@@ -228,5 +218,15 @@
   "cuando": "2026-12-02T18:55:52+00:00",
   "archivo": "panoramica_paseo_del_rio.jpg",
   "termino": "Tijuana"
+ },
+ {
+  "cuando": "2026-12-02T20:02:02+00:00",
+  "archivo": "jeffrey_epstein_passport.jpg",
+  "termino": "Jeffrey Epstein"
+ },
+ {
+  "cuando": "2026-12-02T20:02:04+00:00",
+  "archivo": "biblioteca_del_senado_de_la_provincia_-_47_-_festejóse_el_171º_aniversario_de_la_independencia_de_los_estados_unidos.jpg",
+  "termino": "Senado de los Estados Unidos"
  }
 ]

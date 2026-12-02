@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 170,
+ "segundos_estimados": 63.0,
+ "historias": [
+  {
+   "titulo": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+   "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+   "seccion": "justicia",
+   "medios": 5,
+   "score": 89.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jeffrey_Epstein_passport.jpg/1280px-Jeffrey_Epstein_passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Passport by US Department of State",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jeffrey_Epstein_passport.jpg",
+    "credito": "Passport by US Department of State (Public domain), Wikimedia Commons",
+    "archivo": "Jeffrey_Epstein_passport.jpg",
+    "termino": "Jeffrey Epstein"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Biblioteca_del_Senado_de_la_Provincia_-_47_-_Festej%C3%B3se_el_171%C2%BA_aniversario_de_la_independencia_de_los_Estados_Unidos.jpg/1280px-Biblioteca_del_Senado_de_la_Provincia_-_47_-_Festej%C3%B3se_el_171%C2%BA_aniversario_de_la_independencia_de_los_Estados_Unidos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Anonymous Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Biblioteca_del_Senado_de_la_Provincia_-_47_-_Festej%C3%B3se_el_171%C2%BA_aniversario_de_la_independencia_de_los_Estados_Unidos.jpg",
+    "credito": "Anonymous Unknown author (Public domain), Wikimedia Commons",
+    "archivo": "Biblioteca_del_Senado_de_la_Provincia_-_47_-_Festejóse_el_171º_aniversario_de_la_independencia_de_los_Estados_Unidos.jpg",
+    "termino": "Senado de los Estados Unidos"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "El Senado de EU aprueba ley para liberar archivos de Epstein",
+  "gancho": "El Senado de Estados Unidos aprobó una ley que abre una nueva vía para obligar a publicar los archivos del caso Epstein, y ahora todo depende de la firma de Trump.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "El Senado de Estados Unidos aprobó una ley que busca abrir una nueva vía para obligar a publicar los archivos relacionados con Jeffrey Epstein, el delincuente sexual condenado. La votación fue el miércoles, un día después de que la Cámara de Representantes la aprobara con 419 votos a favor y solo cuatro republicanos en contra. El proyecto pasa ahora al escritorio del presidente Donald Trump, y no está claro si lo va a firmar; el Departamento de Justicia ha criticado la medida. La ley permitiría a víctimas, fiscales estatales y legisladores federales demandar al Departamento de Justicia para que libere archivos que se hayan retenido de forma ilegal o que sean relevantes para una investigación. También daría a las víctimas derecho a ver registros sin censura en los que aparezcan.",
+    "pantalla": "Senado de EU aprueba ley de archivos Epstein",
+    "foto": "Jeffrey Epstein",
+    "foto2": "Senado de los Estados Unidos",
+    "datos": [
+     "419 votos en la Cámara",
+     "Solo 4 republicanos en contra",
+     "Pasa a Trump para su firma"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ARCHIVOS DE EPSTEIN A TRUMP"
+ }
+}

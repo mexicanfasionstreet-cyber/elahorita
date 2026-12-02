@@ -1,3 +1,80 @@
-2026-12-01 19:58 Tijuana · franja pendiente: ninguna
+2026-12-01 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (19.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 61
+  ! La Jornada: HTTPError: HTTP Error 404: Not Found
+
+1174 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+449 nuevas, 26783 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  156 historias desde 01 15:00
+    80.7 peso  17.0 · Detienen a la esposa del expresidente de Paraguay Santiago Peña, inves
+    80.0 peso  19.5 · Un informe de la ONU concluye que Israel cometió crímenes de guerra en
+    79.5 peso  14.0 · California officials vote to strip John Wayne's name from airport
+    77.6 peso  12.5 · US business leaders pay tribute to legendary investor Warren Buffett
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-noche.json --link https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss --previo  --link https://elpais.com/internacional/2026-12-01/un-informe-de-la-onu-concluye-que-israel-cometio-crimenes-de-guerra-en-libano.html --previo  --reserva https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss --reserva https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss
+  (15.9 s)
+490 palabras de https://elpais.com/internacional/2026-12-01/un-informe-de-la
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 166 palabras ~ 61 s ---
+
+TITULO YOUTUBE: Detienen a Leticia Ocampos, esposa del expresidente de Paraguay Peña
+GANCHO: La esposa del expresidente paraguayo queda detenida mientras la fiscalía arma el caso por un esquema de pagos en efectivo.
+
+[JUSTICIA] La Fiscalía General de Paraguay arrestó a Leticia Ocampos, esposa del expresidente Santiago Peña. La investigan por su supuesta participación en un esquema organizado con el que la pareja habría aumentado sus ganancias más de lo que reportaron. Según la fiscalía, Ocampos tenía funciones de gestión operativa, contratación directa y control de pagos en efectivo.
+
+[MUNDO] La Oficina de Derechos Humanos de la ONU publicó una investigación que concluye que Israel cometió crímenes de guerra en Líbano durante su ofensiva iniciada en marzo contra Hezbolá. El informe acusa al ejército israelí de desplazamiento forzoso de civiles, de destruir pueblos enteros sin justificación militar y de asesinar a rescatistas y periodistas debidamente identificados. Se basa en 350 entrevistas y tiene 188 páginas. La devastación del sur de Líbano continúa pese a la tregua impulsada por Estados Unidos en junio.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Detienen a la esposa del expresidente de Paraguay Santiago Peña, inves (4 medios)
+  fuente: Un informe de la ONU concluye que Israel cometió crímenes de guerra en (5 medios)
+  foto nota 1: Santiago Peña -> Presidencia de la República del Ecuador (Public domain), Wikimedia Commons
+  foto2 nota 1: Asunción -> Robert Servin (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Benjamín Netanyahu -> State Department photo by Michael Gross (Public domain), Wikimedia Commons
+  foto2 nota 2: Líbano -> camilogaleano.com (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-noche.json
+  (13.1 s)
+guion 2026-12-01-noche.json · 166 palabras · proveedor elevenlabs
+
+  gancho     7.12 s  [elevenlabs]  20 palabras con tiempo  La esposa del expresidente paraguayo queda d…
+  nota1     21.84 s  [elevenlabs]  55 palabras con tiempo  La Fiscalía General de Paraguay arrestó a Le…
+  nota2     34.24 s  [elevenlabs]  82 palabras con tiempo  La Oficina de Derechos Humanos de la ONU pub…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 67.44 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-01-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-01-noche.json
+  (80.9 s)
+  diapositiva 00-gancho.png · tomas: principal(7.4)
+  diapositiva 01-nota1.png · tomas: principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4)
+  diapositiva 02-nota2.png · tomas: principal(4.8) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8) dato(3.0) foto2(3.7) principal(3.7)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 5 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 158 estados · 1012 cuadros · 67.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-01-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-noche-portada.jpg
+duracion: 67.4 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-01-noche.mp4
+  titulo: Detienen a Leticia Ocampos, esposa del expresidente de Paraguay Peña
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/XzlodJsvH10
+

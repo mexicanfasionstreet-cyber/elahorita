@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T20:01:49-08:00",
-  "origen": "franja-noche",
-  "titulo": "Costa Rica niega el ingreso a la relatora especial de la ONU sobre palestinos; llega a México - AP News",
-  "link": "https://apnews.com/article/albanese-costa-rica-mexico-onu-palestinos-gaza-israel-8f2c685ec7f7841bfcdb7f9fde120daf",
-  "entidades": [
-   "ap",
-   "costa",
-   "mexico",
-   "news",
-   "onu",
-   "rica"
-  ],
-  "video": "https://youtube.com/shorts/ldBBRG9h3JA"
- },
- {
   "cuando": "2026-11-29T05:02:41-08:00",
   "origen": "franja-madrugada",
   "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -228,5 +213,30 @@
    "jensen"
   ],
   "video": "https://youtube.com/shorts/IWUKFlC25ns"
+ },
+ {
+  "cuando": "2026-12-01T20:03:02-08:00",
+  "origen": "franja-noche",
+  "titulo": "Detienen a la esposa del expresidente de Paraguay Santiago Peña, investigada por presunta corrupción",
+  "link": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "detienen",
+   "paraguay",
+   "pena",
+   "santiago"
+  ],
+  "video": "https://youtube.com/shorts/XzlodJsvH10"
+ },
+ {
+  "cuando": "2026-12-01T20:03:02-08:00",
+  "origen": "franja-noche",
+  "titulo": "Un informe de la ONU concluye que Israel cometió crímenes de guerra en Líbano",
+  "link": "https://elpais.com/internacional/2026-12-01/un-informe-de-la-onu-concluye-que-israel-cometio-crimenes-de-guerra-en-libano.html",
+  "entidades": [
+   "israel",
+   "libano",
+   "onu"
+  ],
+  "video": "https://youtube.com/shorts/XzlodJsvH10"
  }
 ]

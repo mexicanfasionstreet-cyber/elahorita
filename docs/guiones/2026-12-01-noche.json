@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 166,
+ "segundos_estimados": 61.5,
+ "historias": [
+  {
+   "titulo": "Detienen a la esposa del expresidente de Paraguay Santiago Peña, investigada por presunta corrupción",
+   "link": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 4,
+   "score": 80.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Santiago_Pe%C3%B1a_junio_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Presidencia de la República del Ecuador",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santiago_Pe%C3%B1a_junio_2026.jpg",
+    "credito": "Presidencia de la República del Ecuador (Public domain), Wikimedia Commons",
+    "termino": "Santiago Peña",
+    "archivo": "Santiago_Peña_junio_2026.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Palacio_de_Gobierno2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Robert Servin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno2.jpg",
+    "credito": "Robert Servin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Asunción",
+    "archivo": "Palacio_de_Gobierno2.jpg"
+   }
+  },
+  {
+   "titulo": "Un informe de la ONU concluye que Israel cometió crímenes de guerra en Líbano",
+   "link": "https://elpais.com/internacional/2026-12-01/un-informe-de-la-onu-concluye-que-israel-cometio-crimenes-de-guerra-en-libano.html",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 80.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2009_05_18_netanyahu_clinton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "State Department photo by Michael Gross",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2009_05_18_netanyahu_clinton.jpg",
+    "credito": "State Department photo by Michael Gross (Public domain), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "2009_05_18_netanyahu_clinton.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Libano_Tolima-_camilogaleano%28.%29com.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "camilogaleano.com",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Libano_Tolima-_camilogaleano(.)com.jpg",
+    "credito": "camilogaleano.com (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Líbano",
+    "archivo": "Libano_Tolima-_camilogaleano(.)com.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen a Leticia Ocampos, esposa del expresidente de Paraguay Peña",
+  "gancho": "La esposa del expresidente paraguayo queda detenida mientras la fiscalía arma el caso por un esquema de pagos en efectivo.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Detienen a la esposa de Santiago Peña",
+    "texto": "La Fiscalía General de Paraguay arrestó a Leticia Ocampos, esposa del expresidente Santiago Peña. La investigan por su supuesta participación en un esquema organizado con el que la pareja habría aumentado sus ganancias más de lo que reportaron. Según la fiscalía, Ocampos tenía funciones de gestión operativa, contratación directa y control de pagos en efectivo.",
+    "foto": "Santiago Peña",
+    "foto2": "Asunción",
+    "datos": [
+     "Pagos en efectivo no bancarizados",
+     "Audiencia de imputación el miércoles",
+     "Casi 3 millones sin fondos"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "ONU: Israel cometió crímenes de guerra en Líbano",
+    "texto": "La Oficina de Derechos Humanos de la ONU publicó una investigación que concluye que Israel cometió crímenes de guerra en Líbano durante su ofensiva iniciada en marzo contra Hezbolá. El informe acusa al ejército israelí de desplazamiento forzoso de civiles, de destruir pueblos enteros sin justificación militar y de asesinar a rescatistas y periodistas debidamente identificados. Se basa en 350 entrevistas y tiene 188 páginas. La devastación del sur de Líbano continúa pese a la tregua impulsada por Estados Unidos en junio.",
+    "foto": "Benjamín Netanyahu",
+    "foto2": "Líbano",
+    "datos": [
+     "350 entrevistas y 188 páginas",
+     "Más de 300 mil desplazados",
+     "4 mil 390 muertos desde marzo"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "DETIENEN A LA EXPRIMERA DAMA"
+ }
+}

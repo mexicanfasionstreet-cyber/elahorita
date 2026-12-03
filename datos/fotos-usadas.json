@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-11-29T13:01:05+00:00",
-  "archivo": "mike_love_2022_(cropped).jpg",
-  "termino": "Mike Love"
- },
- {
-  "cuando": "2026-11-29T13:01:05+00:00",
-  "archivo": "beach_boys_1967_(cropped_and_restored).jpg",
-  "termino": "The Beach Boys"
- },
- {
-  "cuando": "2026-11-29T13:01:05+00:00",
-  "archivo": "賴清德中山勳章_1.jpg",
-  "termino": "Lai Ching-te"
- },
- {
-  "cuando": "2026-11-29T13:01:07+00:00",
-  "archivo": "kaohsiung_music_center_and_great_tiger_bridge_during_2022_taiwan_lantern_festival.jpg",
-  "termino": "Taiwán"
- },
- {
   "cuando": "2026-11-29T20:01:39+00:00",
   "archivo": "'mexico_city_cathedral'_(1850-1900)_by_ignacio_serrano_-_museo_soumaya_-_mexico_2024.jpg",
   "termino": "Catedral Metropolitana de la Ciudad de México"
@@ -228,5 +208,15 @@
   "cuando": "2026-12-03T04:01:54+00:00",
   "archivo": "fort_hood-darnall_hospital.jpg",
   "termino": "Fort Hood"
+ },
+ {
+  "cuando": "2026-12-03T13:01:14+00:00",
+  "archivo": "kioskvallebravo.jpg",
+  "termino": "Valle de Bravo"
+ },
+ {
+  "cuando": "2026-12-03T13:01:14+00:00",
+  "archivo": "fgjem.jpg",
+  "termino": "Fiscalía General de Justicia del Estado de México"
  }
 ]

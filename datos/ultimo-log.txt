@@ -1,3 +1,71 @@
-2026-12-03 04:55 Tijuana · franja pendiente: ninguna
+2026-12-03 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (18.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 39
+
+1235 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+609 nuevas, 29312 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  267 historias desde 02 20:00
+    89.8 peso  37.0 · Cae por extorsión Alcaldesa de Valle de Bravo
+    79.0 peso  18.5 · Sheinbaum se reúne con el magnate mexicano Carlos Slim durante casi tr
+    72.0 peso  20.5 · Toluca gana en casa, pero Cruz Azul tiene vida
+    71.0 peso  17.0 · Live: Nvidia CEO Jensen Huang to face US Senate hearing over China tie
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-madrugada.json --link https://www.reforma.com/cae-por-extorsion-alcaldesa-de-valle-de-bravo/ar3326390 --previo  --link https://elpais.com/mexico/economia/2026-12-03/sheinbaum-se-reune-con-el-magnate-mexicano-carlos-slim-durante-casi-tres-horas-en-palacio-nacional.html --previo  --reserva https://www.reforma.com/toluca-gana-en-casa-pero-cruz-azul-tiene-vida/ar3326303 --reserva https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss
+  (6.2 s)
+  material nota 1: 43 palabras de https://www.reforma.com/cae-por-extorsion-alcaldesa-de-valle
+  material nota 2: 0 palabras de https://elpais.com/mexico/economia/2026-12-03/sheinbaum-se-r
+aviso: la nota 2 tiene poco material (37 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 75 palabras ~ 28 s ---
+
+TITULO YOUTUBE: Detienen a la alcaldesa de Valle de Bravo por extorsión
+GANCHO: La alcaldesa que presumía seguridad en Valle de Bravo hoy está detenida por extorsión.
+
+[SEGURIDAD] La Fiscalía del Estado de México anunció la detención de Michelle Núñez Ponce, alcaldesa de Valle de Bravo. Está inculpada por delitos de extorsión. La detención se da en un municipio donde ya se había evidenciado el control criminal. En ese mismo contexto, la alcaldesa había presumido la seguridad en el municipio.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Cae por extorsión Alcaldesa de Valle de Bravo (10 medios)
+  foto nota 1: Valle de Bravo -> AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Fiscalía General de Justicia del Estado de México -> Dondor12 (CC BY 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-madrugada.json
+  (7.1 s)
+guion 2026-12-03-madrugada.json · 75 palabras · proveedor elevenlabs
+
+  gancho     5.20 s  [elevenlabs]  14 palabras con tiempo  La alcaldesa que presumía seguridad en Valle…
+  nota1     19.04 s  [elevenlabs]  52 palabras con tiempo  La Fiscalía del Estado de México anunció la …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 28.20 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-03-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-madrugada.json
+  (35.9 s)
+  diapositiva 00-gancho.png · tomas: principal(5.5)
+  diapositiva 01-nota1.png · tomas: principal(4.4) dato(3.0) limpia(4.0) foto2(4.0) principal(4.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 5 tomas
+  video cierre: 1 tomas
+subtitulos: 67 estados · 423 cuadros · 28.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-03-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-madrugada-portada.jpg
+duracion: 28.2 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-madrugada.mp4
+  titulo: Detienen a la alcaldesa de Valle de Bravo por extorsión
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/FLhu5dgCIbM
+

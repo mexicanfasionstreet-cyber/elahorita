@@ -1,31 +1,4 @@
 {
- "2026-11-26": [
-  {
-   "hora": "05:02",
-   "id": "zYafJ45XD8E",
-   "titulo": "Muere Andy Taylor, guitarrista original de Duran Duran, a los 65 años"
-  },
-  {
-   "hora": "11:47",
-   "id": "RpGsvZWVQps",
-   "titulo": "Sheinbaum acusa a la DEA de injerencia por línea contra el Cártel de Sinaloa"
-  },
-  {
-   "hora": "12:36",
-   "id": "DzXRJPJu-8k",
-   "titulo": "México pide a España extraditar a Inés Gómez Mont"
-  },
-  {
-   "hora": "15:02",
-   "id": "szmyteigaWs",
-   "titulo": "Dos italianos mueren en Kuwait por drones que se atribuyen a Irán"
-  },
-  {
-   "hora": "20:03",
-   "id": "A7KSnj7B3pQ",
-   "titulo": "México pide a España extraditar a Inés Gómez Mont y cae alcalde en Puebla"
-  }
- ],
  "2026-11-27": [
   {
    "hora": "05:02",
@@ -176,6 +149,13 @@
    "hora": "20:03",
    "id": "s3cpI6BWncE",
    "titulo": "Nidal Hasan apela a la Corte Suprema de EU para frenar su fusilamiento"
+  }
+ ],
+ "2026-12-03": [
+  {
+   "hora": "05:01",
+   "id": "FLhu5dgCIbM",
+   "titulo": "Detienen a la alcaldesa de Valle de Bravo por extorsión"
   }
  ]
 }

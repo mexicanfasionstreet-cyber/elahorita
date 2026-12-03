@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 75,
+ "segundos_estimados": 27.8,
+ "historias": [
+  {
+   "titulo": "Cae por extorsión Alcaldesa de Valle de Bravo",
+   "link": "https://www.reforma.com/cae-por-extorsion-alcaldesa-de-valle-de-bravo/ar3326390",
+   "seccion": "seguridad",
+   "medios": 10,
+   "score": 89.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/KioskValleBravo.JPG/1280px-KioskValleBravo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "AlejandroLinaresGarcia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:KioskValleBravo.JPG",
+    "credito": "AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "KioskValleBravo.JPG"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/FGJEM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "Dondor12",
+    "pagina": "https://commons.wikimedia.org/wiki/File:FGJEM.jpg",
+    "credito": "Dondor12 (CC BY 4.0), Wikimedia Commons",
+    "termino": "Fiscalía General de Justicia del Estado de México",
+    "archivo": "FGJEM.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen a la alcaldesa de Valle de Bravo por extorsión",
+  "gancho": "La alcaldesa que presumía seguridad en Valle de Bravo hoy está detenida por extorsión.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "La Fiscalía del Estado de México anunció la detención de Michelle Núñez Ponce, alcaldesa de Valle de Bravo. Está inculpada por delitos de extorsión. La detención se da en un municipio donde ya se había evidenciado el control criminal. En ese mismo contexto, la alcaldesa había presumido la seguridad en el municipio.",
+    "foto": "Valle de Bravo",
+    "foto2": "Fiscalía General de Justicia del Estado de México",
+    "datos": [
+     "Alcaldesa de Valle de Bravo",
+     "Inculpada por extorsión",
+     "Fiscalía del Edomex"
+    ],
+    "pantalla": "Detienen a la alcaldesa de Valle de Bravo"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ALCALDESA DETENIDA"
+ }
+}

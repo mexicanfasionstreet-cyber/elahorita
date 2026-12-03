@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 161,
+ "segundos_estimados": 59.6,
+ "historias": [
+  {
+   "titulo": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
+   "link": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
+   "seccion": "ciencia",
+   "medios": 7,
+   "score": 94.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/JensenHuangSC18.jpg/1280px-JensenHuangSC18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+    "pagina": "https://commons.wikimedia.org/wiki/File:JensenHuangSC18.jpg",
+    "credito": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine (CC0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "JensenHuangSC18.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Jensen Huang admite ante el Senado de EU contrabando de chips de Nvidia a China",
+  "gancho": "El jefe de Nvidia tuvo que admitir bajo juramento que sus chips llegan a China por contrabando, y los senadores no le creyeron.",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "pantalla": "Jensen Huang admite contrabando de chips a China",
+    "texto": "Jensen Huang, consejero delegado de Nvidia, reconoció por primera vez y bajo juramento que se están contrabandeando computadoras con chips de su compañía hacia China. Lo dijo este jueves ante el Comité de Banca del Senado de Estados Unidos, frente a legisladores de los dos partidos. Huang insistió en que desconocía que Alice Huang, su amante y directora de la empresa de centros de datos Megaspeed en Singapur, pudiera ser una espía china, como sospechan las autoridades estadounidenses. Dijo que no cree que Megaspeed haya desviado chips, pero que quieren llegar al fondo del asunto por su cuenta y compartir lo que descubran con el gobierno. Las respuestas no convencieron: los senadores lo llamaron mentiroso y cuestionaron su credibilidad. Tim Scott y Elizabeth Warren encabezaron las preguntas.",
+    "foto": "Jensen Huang",
+    "foto2": "Senado de los Estados Unidos",
+    "datos": [
+     "Bajo juramento ante el Senado",
+     "Comité de Banca del Senado",
+     "Megaspeed, en Singapur"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos con la lupa puesta. Nos vemos mañana.",
+  "gancho_pantalla": "NVIDIA Y CHINA HOY"
+ }
+}

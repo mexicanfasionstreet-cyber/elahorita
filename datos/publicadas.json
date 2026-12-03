@@ -1,67 +1,5 @@
 [
  {
-  "cuando": "2026-11-30T05:03:06-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
-  "link": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
-  "entidades": [
-   "psoe",
-   "sanchez"
-  ],
-  "video": "https://youtube.com/shorts/-yxKX_---7w"
- },
- {
-  "cuando": "2026-11-30T05:03:06-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Will Kim Jong Un's visit to China set up Trump meeting?",
-  "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "china",
-   "jong",
-   "kim",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/-yxKX_---7w"
- },
- {
-  "cuando": "2026-11-30T09:15:11-08:00",
-  "origen": "nota",
-  "titulo": "Talibanes en Afganistán: qué son, cuál es su origen y qué les prohíben hoy a las mujeres",
-  "link": "https://grupoanimal.mx/internacional/que-son-talibanes-origen-prohibiciones-mujeres-afganistan",
-  "entidades": [
-   "afganistan",
-   "talibanes"
-  ],
-  "video": "https://youtube.com/shorts/XVwGqAI5YW0"
- },
- {
-  "cuando": "2026-11-30T11:27:33-08:00",
-  "origen": "nota",
-  "titulo": "Precio del café en México: el conflicto entre Nestlé y los caficultores que pone en debate a la industria",
-  "link": "https://ahoratabasco.com/sheinbaum-busca-garantizar-precio-justo-para-caficultores-de-chiapas-ante-conflicto-con-nestle/",
-  "entidades": [
-   "mexico",
-   "nestle",
-   "precio"
-  ],
-  "video": "https://youtube.com/shorts/LGXYW-AViIo"
- },
- {
-  "cuando": "2026-11-30T12:02:49-08:00",
-  "origen": "franja-manana",
-  "titulo": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
-  "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-  "entidades": [
-   "board",
-   "force",
-   "gaza",
-   "peace",
-   "stabilization",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/r47QyKsY7MY"
- },
- {
   "cuando": "2026-11-30T15:02:47-08:00",
   "origen": "franja-tarde",
   "titulo": "Sismo de magnitud 6.8 en Chiapas suma 13 réplicas, la mayor fue de 4.0",
@@ -236,5 +174,18 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/FLhu5dgCIbM"
+ },
+ {
+  "cuando": "2026-12-03T12:03:26-08:00",
+  "origen": "franja-manana",
+  "titulo": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
+  "link": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
+  "entidades": [
+   "china",
+   "huang",
+   "jensen",
+   "nvidia"
+  ],
+  "video": "https://youtube.com/shorts/tgpeq7Tfktg"
  }
 ]

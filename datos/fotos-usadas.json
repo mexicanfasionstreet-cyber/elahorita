@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-11-28T23:01:15+00:00",
-  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
-  "termino": "Ciudad de México"
- },
- {
-  "cuando": "2026-11-29T04:01:12+00:00",
-  "archivo": "francesca_albanese_-_berlin_-_2025.jpg",
-  "termino": "Francesca Albanese"
- },
- {
-  "cuando": "2026-11-29T04:01:13+00:00",
-  "archivo": "costa_rica,_limón,_veragua_rainforest_(trichonephila_clavipes).jpg",
-  "termino": "Costa Rica"
- },
- {
   "cuando": "2026-11-29T13:01:05+00:00",
   "archivo": "mike_love_2022_(cropped).jpg",
   "termino": "Mike Love"
@@ -238,5 +223,10 @@
   "cuando": "2026-12-02T23:01:08+00:00",
   "archivo": "2025_nato_secretary_general_mark_rutte_in_2025_(cropped).jpg",
   "termino": "Mark Rutte"
+ },
+ {
+  "cuando": "2026-12-03T04:01:54+00:00",
+  "archivo": "fort_hood-darnall_hospital.jpg",
+  "termino": "Fort Hood"
  }
 ]

@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 171,
+ "segundos_estimados": 63.3,
+ "historias": [
+  {
+   "titulo": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+   "link": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 4,
+   "score": 84.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Fort_Hood-Darnall_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Michael Heckman, III Corps PAO",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fort_Hood-Darnall_Hospital.jpg",
+    "credito": "Michael Heckman, III Corps PAO (Public domain), Wikimedia Commons",
+    "archivo": "Fort_Hood-Darnall_Hospital.jpg",
+    "termino": "Fort Hood"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Nidal Hasan apela a la Corte Suprema de EU para frenar su fusilamiento",
+  "gancho": "El autor del tiroteo de Fort Hood quiere que la Corte Suprema de Estados Unidos frene su ejecución por fusilamiento.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Los abogados de Nidal Hasan anunciaron que llevarán su caso a la Corte Suprema de Estados Unidos. Lo hacen después de que la Corte de Apelaciones del Décimo Circuito levantara el miércoles la pausa que había frenado su ejecución. Hasan, ex psiquiatra del Ejército, admitió el tiroteo de 2009 en la base de Fort Hood, Texas, donde murieron 13 soldados desarmados y unos 30 resultaron heridos. Su ejecución estaba programada para el jueves en esa misma base. En su apelación argumentó que las tropas estadounidenses eran objetivos legítimos y que hubo influencia indebida de miembros del gobierno de Trump. El panel calificó ese argumento de frívolo y sostuvo que los comentarios de Trump y del secretario de Defensa, Pete Hegseth, no muestran una influencia indebida. No se sabe si la Corte Suprema aceptará revisar el caso o si la ejecución seguirá adelante.",
+    "foto": "Fort Hood",
+    "foto2": "Corte Suprema de los Estados Unidos",
+    "datos": [
+     "13 soldados muertos en 2009",
+     "Ejecución prevista para el jueves",
+     "Apelación ante la Corte Suprema"
+    ],
+    "pantalla": "Nidal Hasan apela su fusilamiento ante la Corte Suprema"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "FORT HOOD LLEGA A LA CORTE"
+ }
+}

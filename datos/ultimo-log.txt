@@ -1,3 +1,71 @@
-2026-12-02 19:55 Tijuana · franja pendiente: ninguna
+2026-12-02 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (56.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 34
+
+1212 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+436 nuevas, 28703 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  176 historias desde 02 15:00
+    85.0 peso  21.0 · México y Estados Unidos ultiman un acuerdo comercial provisional previ
+    84.3 peso  18.0 · Fort Hood attacker to appeal firing squad execution to US Supreme Cour
+    80.8 peso  15.0 · Sheinbaum se reúne con el magnate mexicano Carlos Slim durante casi tr
+    79.1 peso  19.5 · Rubio warns Ukraine war risks spreading into other countries
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-noche.json --link https://elpais.com/mexico/economia/2026-12-02/mexico-y-estados-unidos-ultiman-un-acuerdo-comercial-provisional-previo-a-la-cumbre-del-g20.html --previo  --link https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss --previo  --reserva https://elpais.com/mexico/economia/2026-12-03/sheinbaum-se-reune-con-el-magnate-mexicano-carlos-slim-durante-casi-tres-horas-en-palacio-nacional.html --reserva https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss
+  (12.0 s)
+  material nota 1: 0 palabras de https://elpais.com/mexico/economia/2026-12-02/mexico-y-estad
+  material nota 2: 491 palabras de https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=
+aviso: la nota 1 tiene poco material (37 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 171 palabras ~ 63 s ---
+
+TITULO YOUTUBE: Nidal Hasan apela a la Corte Suprema de EU para frenar su fusilamiento
+GANCHO: El autor del tiroteo de Fort Hood quiere que la Corte Suprema de Estados Unidos frene su ejecución por fusilamiento.
+
+[JUSTICIA] Los abogados de Nidal Hasan anunciaron que llevarán su caso a la Corte Suprema de Estados Unidos. Lo hacen después de que la Corte de Apelaciones del Décimo Circuito levantara el miércoles la pausa que había frenado su ejecución. Hasan, ex psiquiatra del Ejército, admitió el tiroteo de 2009 en la base de Fort Hood, Texas, donde murieron 13 soldados desarmados y unos 30 resultaron heridos. Su ejecución estaba programada para el jueves en esa misma base. En su apelación argumentó que las tropas estadounidenses eran objetivos legítimos y que hubo influencia indebida de miembros del gobierno de Trump. El panel calificó ese argumento de frívolo y sostuvo que los comentarios de Trump y del secretario de Defensa, Pete Hegseth, no muestran una influencia indebida. No se sabe si la Corte Suprema aceptará revisar el caso o si la ejecución seguirá adelante.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Fort Hood attacker to appeal firing squad execution to US Supreme Cour (4 medios)
+  foto nota 1: Fort Hood -> Michael Heckman, III Corps PAO (Public domain), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Corte Suprema de los Estados Unidos'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-noche.json
+  (12.3 s)
+guion 2026-12-02-noche.json · 171 palabras · proveedor elevenlabs
+
+  gancho     6.56 s  [elevenlabs]  20 palabras con tiempo  El autor del tiroteo de Fort Hood quiere que…
+  nota1     52.56 s  [elevenlabs]  142 palabras con tiempo  Los abogados de Nidal Hasan anunciaron que l…
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 63.16 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-02-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-02-noche.json
+  (82.9 s)
+  diapositiva 00-gancho.png · tomas: principal(6.8)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) principal(4.1) limpia(4.1) principal(4.1) dato(4.2) dato(3.0) principal(4.2) limpia(4.2) principal(4.2) limpia(4.2) principal(4.2) limpia(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 163 estados · 947 cuadros · 63.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-02-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-noche-portada.jpg
+duracion: 63.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-02-noche.mp4
+  titulo: Nidal Hasan apela a la Corte Suprema de EU para frenar su fusilamiento
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/s3cpI6BWncE
+

@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-11-30T15:02:47-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Sismo de magnitud 6.8 en Chiapas suma 13 réplicas, la mayor fue de 4.0",
-  "link": "https://lopezdoriga.com/nacional/sismo-de-magnitud-6-8-en-chiapas-suma-13-replicas-la-mayor-fue-de-4-0/",
-  "entidades": [
-   "chiapas",
-   "sismo"
-  ],
-  "video": "https://youtube.com/shorts/IAYV-fNxl84"
- },
- {
   "cuando": "2026-11-30T20:32:17-08:00",
   "origen": "franja-noche",
   "titulo": "US judge pauses Fort Hood attacker's planned execution",
@@ -187,5 +176,17 @@
    "nvidia"
   ],
   "video": "https://youtube.com/shorts/tgpeq7Tfktg"
+ },
+ {
+  "cuando": "2026-12-03T15:02:53-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Morena expulsará a alcaldesa de Valle de Bravo tras detención por extorsión",
+  "link": "https://lopezdoriga.com/nacional/morena-expulsara-alcaldesa-valle-de-bravo-detencion-extorsion/",
+  "entidades": [
+   "bravo",
+   "morena",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/9UqQBnNI7Ow"
  }
 ]

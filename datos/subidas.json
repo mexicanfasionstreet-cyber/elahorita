@@ -1,26 +1,4 @@
 {
- "2026-11-27": [
-  {
-   "hora": "05:02",
-   "id": "hqFKC3Br0Nw",
-   "titulo": "Drones matan a dos italianos en Kuwait y Teherán lo niega"
-  },
-  {
-   "hora": "12:02",
-   "id": "2jVTzPvJqgk",
-   "titulo": "Detienen a \"El Chapo Isidro\" en Guasave; ICE destaca apoyo de México"
-  },
-  {
-   "hora": "15:03",
-   "id": "b2hiWr56mnk",
-   "titulo": "Costa Rica le niega la entrada a la relatora de la ONU Francesca Albanese"
-  },
-  {
-   "hora": "20:02",
-   "id": "h143Ni_uzi8",
-   "titulo": "Caro Quintero recibe oferta de acuerdo en EU para declararse culpable"
-  }
- ],
  "2026-11-28": [
   {
    "hora": "05:02",
@@ -171,6 +149,13 @@
    "hora": "20:02",
    "id": "nDXk7tRODLc",
    "titulo": "Jensen Huang declara ante el Senado de EU por chips de Nvidia"
+  }
+ ],
+ "2026-12-04": [
+  {
+   "hora": "05:02",
+   "id": "OubCm5fKN5w",
+   "titulo": "Valle de Bravo: extorsiones se agravan con Michelle Núñez en el poder"
   }
  ]
 }

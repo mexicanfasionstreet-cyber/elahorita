@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-11-30T04:01:13+00:00",
-  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
-  "termino": "Donald Trump"
- },
- {
-  "cuando": "2026-11-30T04:01:14+00:00",
-  "archivo": "pedro_sánchez_pérez-castejón_(cropped).jpg",
-  "termino": "Pedro Sánchez"
- },
- {
   "cuando": "2026-11-30T13:01:26+00:00",
   "archivo": "1883,_pedro_sánchez,_josé_maría_de_pereda,_página_de_título.jpg",
   "termino": "Pedro Sánchez"
@@ -208,5 +198,15 @@
   "cuando": "2026-12-04T04:01:07+00:00",
   "archivo": "jensen_huang_at_computex_taipei_20160531a.jpg",
   "termino": "Jensen Huang"
+ },
+ {
+  "cuando": "2026-12-04T13:01:24+00:00",
+  "archivo": "casa_de_oración_y_centro_de_espiritualidad_carmel_maranathá,_valle_de_bravo,_estado_de_méxico,_méxico04.jpg",
+  "termino": "Valle de Bravo"
+ },
+ {
+  "cuando": "2026-12-04T13:01:24+00:00",
+  "archivo": "vista_del_nevado_de_toluca.jpg",
+  "termino": "Estado de México"
  }
 ]

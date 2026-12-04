@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 96,
+ "segundos_estimados": 35.6,
+ "historias": [
+  {
+   "titulo": "Agrava con Morena extorsión en Valle de Bravo",
+   "link": "https://www.reforma.com/agrava-con-morena-extorsion-en-valle-de-bravo/ar3327085",
+   "seccion": "seguridad",
+   "medios": 9,
+   "score": 99.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Casa_de_Oraci%C3%B3n_y_Centro_de_Espiritualidad_Carmel_Maranath%C3%A1%2C_Valle_de_Bravo%2C_Estado_de_M%C3%A9xico%2C_M%C3%A9xico04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Enrique López-Tamayo Biosca",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Casa_de_Oraci%C3%B3n_y_Centro_de_Espiritualidad_Carmel_Maranath%C3%A1,_Valle_de_Bravo,_Estado_de_M%C3%A9xico,_M%C3%A9xico04.jpg",
+    "credito": "Enrique López-Tamayo Biosca (CC BY 2.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "Casa_de_Oración_y_Centro_de_Espiritualidad_Carmel_Maranathá,_Valle_de_Bravo,_Estado_de_México,_México04.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vista_del_Nevado_de_Toluca.jpg/1280px-Vista_del_Nevado_de_Toluca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "México en Fotos, A.C.",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vista_del_Nevado_de_Toluca.jpg",
+    "credito": "México en Fotos, A.C. (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Estado de México",
+    "archivo": "Vista_del_Nevado_de_Toluca.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Valle de Bravo: extorsiones se agravan con Michelle Núñez en el poder",
+  "gancho": "En Valle de Bravo, las extorsiones se agravaron con la llegada al poder de la morenista Michelle Núñez.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "Las extorsiones en Valle de Bravo se agravaron con la llegada al poder de la morenista Michelle Núñez, quien inició su gestión en 2022. Así lo reporta el seguimiento al fenómeno. La presidenta municipal llegó al cargo con Morena. Lo que sigue es ver cómo responde la autoridad municipal ante un delito que golpea directamente a comerciantes de uno de los destinos turísticos más visitados del Estado de México.",
+    "foto": "Valle de Bravo",
+    "foto2": "Estado de México",
+    "datos": [
+     "Michelle Núñez, alcaldesa",
+     "Gestión iniciada en 2022",
+     "Cobro de piso a negocios"
+    ],
+    "pantalla": "Extorsiones se agravan en Valle de Bravo con Morena"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "VALLE DE BRAVO BAJO PRESION"
+ }
+}

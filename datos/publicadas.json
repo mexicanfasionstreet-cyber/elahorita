@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T05:37:20-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-  "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "china",
-   "kim",
-   "korean",
-   "north"
-  ],
-  "video": "https://youtube.com/shorts/0B9GclfVH-E"
- },
- {
   "cuando": "2026-12-01T12:03:33-08:00",
   "origen": "franja-manana",
   "titulo": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
@@ -204,5 +191,17 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/OubCm5fKN5w"
+ },
+ {
+  "cuando": "2026-12-04T12:02:59-08:00",
+  "origen": "franja-manana",
+  "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+  "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "bolton",
+   "john",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/k9_pd1AlWEg"
  }
 ]

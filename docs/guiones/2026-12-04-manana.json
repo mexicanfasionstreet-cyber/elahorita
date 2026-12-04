@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 138,
+ "segundos_estimados": 51.1,
+ "historias": [
+  {
+   "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 5,
+   "score": 91.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/1280px-John_R._Bolton_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "White House",
+    "pagina": "https://commons.wikimedia.org/wiki/File:John_R._Bolton_official_photo.jpg",
+    "credito": "White House (Public domain), Wikimedia Commons",
+    "termino": "John Bolton",
+    "archivo": "John_R._Bolton_official_photo.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "(top) Cezary p (bottom) MattWade",
+    "pagina": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+    "credito": "(top) Cezary p (bottom) MattWade (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Casa Blanca",
+    "archivo": "White_House_north_and_south_sides.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "John Bolton es sentenciado a seis meses de prisión en EU",
+  "gancho": "El exasesor de seguridad nacional de Trump aceptó que se equivocó y ahora pagará con cárcel.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "John Bolton, exasesor de seguridad nacional de Donald Trump, fue sentenciado a seis meses de prisión por retener documentos clasificados. Bolton, de 78 años, se declaró culpable en junio como parte de un acuerdo con la fiscalía. Además de la cárcel, deberá pagar una multa de 2.25 millones de dólares. Según la acusación, envió a sus familiares reflexiones tipo diario sobre reuniones en la Casa Blanca con información ultrasecreta, usando cuentas que no eran del gobierno. El juez Theodore Chuang dijo que Bolton debió saber que no podía manejar así esa información y señaló que la usó en un libro tras dejar el cargo. Bolton dijo tener remordimiento profundo y aceptó su responsabilidad.",
+    "foto": "John Bolton",
+    "foto2": "Casa Blanca",
+    "datos": [
+     "Seis meses de prisión",
+     "Multa de 2.25 millones de dólares",
+     "Se declaró culpable en junio"
+    ],
+    "pantalla": "John Bolton, seis meses de prisión por documentos clasificados"
+   }
+  ],
+  "cierre": "Esto es El Ahorita, la noticia en un minuto.",
+  "gancho_pantalla": "BOLTON SENTENCIADO EN EU"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 177,
+ "segundos_estimados": 65.6,
+ "historias": [
+  {
+   "titulo": "Dictan prisión preventiva a Michelle Núñez, alcaldesa de Valle de Bravo",
+   "link": "https://lopezdoriga.com/nacional/dictan-prision-preventiva-a-michelle-nunez-alcaldesa-de-valle-de-bravo/",
+   "seccion": "justicia",
+   "medios": 5,
+   "score": 86.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cascada_Velo_de_Novia%2C_Valle_de_Bravo%2C_M%C3%A9xico.jpg/1280px-Cascada_Velo_de_Novia%2C_Valle_de_Bravo%2C_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Contribucion",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cascada_Velo_de_Novia,_Valle_de_Bravo,_M%C3%A9xico.jpg",
+    "credito": "Contribucion (CC BY 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "Cascada_Velo_de_Novia,_Valle_de_Bravo,_México.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Michelle Núñez, alcaldesa de Valle de Bravo, va a prisión preventiva",
+  "gancho": "La alcaldesa de Valle de Bravo ya está tras las rejas, y el lunes el juez decide si el caso sigue.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Un juez de control dictó prisión preventiva oficiosa contra Michelle Núñez Ponce, alcaldesa de Valle de Bravo, en el Estado de México. La investigación apunta a su posible participación en una red de extorsión contra comerciantes del municipio. También se indagan presuntas irregularidades en el manejo de recursos municipales y posibles vínculos con estructuras criminales de la región. La detención ocurrió la noche del miércoles 2 de diciembre, en un despliegue de corporaciones federales y estatales. La mañana del jueves ingresó a Santiaguito, donde quedó a disposición judicial. El lunes, el juez José Luis López Reyes definirá si la vincula o no a proceso. La captura fue parte de una intervención con 13 servidores y exservidores públicos detenidos en municipios mexiquenses, entre ellos cuatro alcaldes en funciones y un expresidente municipal. Al momento de los reportes, la audiencia seguía y no había resolución sobre su situación jurídica.",
+    "pantalla": "Prisión preventiva para la alcaldesa Michelle Núñez",
+    "foto": "Valle de Bravo",
+    "foto2": "Fiscalía General de Justicia del Estado de México",
+    "datos": [
+     "Prisión preventiva oficiosa",
+     "13 detenidos en el operativo",
+     "Cuatro alcaldes en funciones"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "VALLE DE BRAVO BAJO PROCESO"
+ }
+}

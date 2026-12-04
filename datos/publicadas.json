@@ -1,33 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T12:03:33-08:00",
-  "origen": "franja-manana",
-  "titulo": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
-  "link": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "china",
-   "jong",
-   "kim",
-   "putin",
-   "trump",
-   "watch"
-  ],
-  "video": "https://youtube.com/shorts/07w-2ZtDfzs"
- },
- {
-  "cuando": "2026-12-01T12:37:36-08:00",
-  "origen": "nota",
-  "titulo": "Muere a los 93 años Michael Caine, leyenda del cine ganador de dos premios Oscar",
-  "link": "https://www.gq.com.mx/articulo/michael-caine-mejores-peliculas",
-  "entidades": [
-   "caine",
-   "michael",
-   "muere",
-   "oscar"
-  ],
-  "video": "https://youtube.com/shorts/99cHimoxnFs"
- },
- {
   "cuando": "2026-12-01T15:38:13-08:00",
   "origen": "franja-tarde",
   "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
@@ -203,5 +175,19 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/k9_pd1AlWEg"
+ },
+ {
+  "cuando": "2026-12-04T15:02:33-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Dictan prisión preventiva a Michelle Núñez, alcaldesa de Valle de Bravo",
+  "link": "https://lopezdoriga.com/nacional/dictan-prision-preventiva-a-michelle-nunez-alcaldesa-de-valle-de-bravo/",
+  "entidades": [
+   "bravo",
+   "dictan",
+   "michelle",
+   "nunez",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/pEiquYiG0z4"
  }
 ]

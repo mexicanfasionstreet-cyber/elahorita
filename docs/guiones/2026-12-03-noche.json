@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 155,
+ "segundos_estimados": 57.4,
+ "historias": [
+  {
+   "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+   "link": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+   "seccion": "ciencia",
+   "medios": 6,
+   "score": 90.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jensen_Huang_at_Computex_Taipei_20160531a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "NVIDIA Taiwan",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_Computex_Taipei_20160531a.jpg",
+    "credito": "NVIDIA Taiwan (CC BY 2.0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "Jensen_Huang_at_Computex_Taipei_20160531a.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Jensen Huang declara ante el Senado de EU por chips de Nvidia",
+  "gancho": "Huang culpa a la cadena de suministro del desvío de chips a China, no a Nvidia.",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "texto": "Jensen Huang compareció más de tres horas ante el Comité Bancario del Senado de Estados Unidos, en Washington DC. Ahí reconoció que probablemente se introdujeron de contrabando en China chips de inteligencia artificial de Nvidia, pero lo atribuyó a la complejidad de la cadena de suministro global. Dijo que los desvíos no ocurrieron porque Nvidia enviara sus chips, sino más adelante, a través de los clientes de sus clientes. Legisladores republicanos y demócratas lo interrogaron sobre su relación con Alice Huang, acusada por las autoridades estadounidenses de tener vínculos con la inteligencia china, y sobre el presunto contrabando. Huang aseguró no tener pruebas de que Megaspeed, empresa vinculada a ella, haya participado. La investigación seguirá con la comparecencia del secretario de Comercio, Howard Lutnick, prevista para el 17 de diciembre.",
+    "foto": "Jensen Huang",
+    "foto2": "Senado de los Estados Unidos",
+    "datos": [
+     "Más de tres horas ante el Senado",
+     "Comité Bancario del Senado",
+     "Lutnick comparece el 17 de diciembre"
+    ],
+    "pantalla": "Huang comparece ante el Senado de EU"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "NVIDIA Y CHINA HOY"
+ }
+}

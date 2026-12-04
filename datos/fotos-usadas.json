@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-11-29T23:01:21+00:00",
-  "archivo": "alberto_núñez_feijóo.jpg",
-  "termino": "Alberto Núñez Feijóo"
- },
- {
-  "cuando": "2026-11-29T23:01:21+00:00",
-  "archivo": "plaza_de_colón,_panorama,_madrid,_españa,_2015.jpg",
-  "termino": "Calle de Génova"
- },
- {
-  "cuando": "2026-11-29T23:01:21+00:00",
-  "archivo": "benjamin_netanyahu,_february_2023.jpg",
-  "termino": "Benjamín Netanyahu"
- },
- {
-  "cuando": "2026-11-29T23:01:22+00:00",
-  "archivo": "gadi_eisenkot_2_(cropped).jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
   "cuando": "2026-11-30T04:01:13+00:00",
   "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
   "termino": "Donald Trump"
@@ -223,5 +203,10 @@
   "cuando": "2026-12-03T23:01:15+00:00",
   "archivo": "ariadna_montiel_reyes_(cropped).jpg",
   "termino": "Ariadna Montiel"
+ },
+ {
+  "cuando": "2026-12-04T04:01:07+00:00",
+  "archivo": "jensen_huang_at_computex_taipei_20160531a.jpg",
+  "termino": "Jensen Huang"
  }
 ]

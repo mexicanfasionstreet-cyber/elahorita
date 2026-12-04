@@ -188,5 +188,20 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/9UqQBnNI7Ow"
+ },
+ {
+  "cuando": "2026-12-03T20:02:15-08:00",
+  "origen": "franja-noche",
+  "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+  "link": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "china",
+   "huang",
+   "ia",
+   "jensen",
+   "nvidia",
+   "senado"
+  ],
+  "video": "https://youtube.com/shorts/nDXk7tRODLc"
  }
 ]

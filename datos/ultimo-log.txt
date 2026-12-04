@@ -1,3 +1,71 @@
-2026-12-03 19:55 Tijuana · franja pendiente: ninguna
+2026-12-03 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (23.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 56
+
+1243 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+417 nuevas, 30636 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  155 historias desde 03 15:00
+    90.8 peso  21.0 · Edmundo González Urrutia vuelve a Venezuela desde su exilio en España
+    90.8 peso  25.0 · Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvid
+    73.0 peso   9.5 · Embajada de EU celebra detenciones de alcaldes en Operación Enjambre: 
+    70.7 peso  17.5 · Sheinbaum reconoce que hay reclutamiento de Rusia a jóvenes mexicanos
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-noche.json --link https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html --previo  --link https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss --previo Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China --reserva https://24-horas.mx/todas/embajada-de-eu-celebra-detenciones-de-alcaldes-en-operacion-enjambre-nadie-esta-por-encima-de-la-ley/ --reserva https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVV90UkxTMmNOSE55UG83cTVYSEJmdEE1XzBQMzhVTmdKMjNpUWxnYkVrOVpuN2s1ekNuaEhpcDF3TlIyT0ZVZHNjVnBrX0ZpRkNZRzk5Vy1KeWlnbG9pLUhUZjVZYVJ6SFlHWERkM2llVlkyS3c4SDBYX0RIRk1pWklQSlY0eFBCVEh6Um80TVI4VlVFcDk2YzR6SlBWbHlrMExWd1hkSXVhUWh0X2tvR1hodlprdWtTbjlycWdIbUN6RVl1MkttM09FSXdPUWJLWFcySjM1c2c3aFF6QTdVblh30gH2AUFVX3lxTFAwbFhjOG00bms1bDZTUmFxRVVZLVk3UTI1b2plaEhuaE1uRWVMTnk4cDRzS0xjWUcwRlAwenhqaWI4WEY0a0ZaU1BJVmdQVVc3ZGdxLXZUeWsxbEpkSDRCWF9yVWU1cVhkanZpX19YUnJJZmozMloxTGlIS282dUl6SDBrZG1Ic1RzR29SS05TaTRUN0JKZ1ZueG9jODZDcXVEYUtEMXJ3RVRSZGQzLVRQOExWVEJtRjFKYU5xOXcxcFlfUjZ5eFRVaTFxclZMdlFxUVVlcGdQYWdwUVV3MXQ3VUFZNXJfWUt4U1FLWXZ5bWZHZWhNUQ?oc=5
+  (8.5 s)
+  material nota 1: 0 palabras de https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrut
+  material nota 2: 465 palabras de https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=R
+aviso: la nota 1 tiene poco material (35 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 155 palabras ~ 57 s ---
+
+TITULO YOUTUBE: Jensen Huang declara ante el Senado de EU por chips de Nvidia
+GANCHO: Huang culpa a la cadena de suministro del desvío de chips a China, no a Nvidia.
+
+[CIENCIA] Jensen Huang compareció más de tres horas ante el Comité Bancario del Senado de Estados Unidos, en Washington DC. Ahí reconoció que probablemente se introdujeron de contrabando en China chips de inteligencia artificial de Nvidia, pero lo atribuyó a la complejidad de la cadena de suministro global. Dijo que los desvíos no ocurrieron porque Nvidia enviara sus chips, sino más adelante, a través de los clientes de sus clientes. Legisladores republicanos y demócratas lo interrogaron sobre su relación con Alice Huang, acusada por las autoridades estadounidenses de tener vínculos con la inteligencia china, y sobre el presunto contrabando. Huang aseguró no tener pruebas de que Megaspeed, empresa vinculada a ella, haya participado. La investigación seguirá con la comparecencia del secretario de Comercio, Howard Lutnick, prevista para el 17 de diciembre.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvid (6 medios)
+  foto nota 1: Jensen Huang -> NVIDIA Taiwan (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Senado de los Estados Unidos'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-noche.json
+  (11.1 s)
+guion 2026-12-03-noche.json · 155 palabras · proveedor elevenlabs
+
+  gancho     5.36 s  [elevenlabs]  16 palabras con tiempo  Huang culpa a la cadena de suministro del de…
+  nota1     50.72 s  [elevenlabs]  130 palabras con tiempo  Jensen Huang compareció más de tres horas an…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 60.04 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-03-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-03-noche.json
+  (54.1 s)
+  diapositiva 00-gancho.png · tomas: principal(5.6)
+  diapositiva 01-nota1.png · tomas: principal(3.6) dato(3.0) limpia(4.7) principal(4.7) limpia(4.7) principal(4.7) limpia(4.7) principal(4.7) limpia(4.7) principal(4.7) limpia(4.7) dato(2.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 147 estados · 901 cuadros · 60.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-03-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-noche-portada.jpg
+duracion: 60.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-03-noche.mp4
+  titulo: Jensen Huang declara ante el Senado de EU por chips de Nvidia
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/nDXk7tRODLc
+

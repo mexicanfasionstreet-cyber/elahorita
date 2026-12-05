@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T04:31:02+00:00",
-  "archivo": "greeting_from_fort_hood,_texas_-_large_letter_postcard_(6873310484).jpg",
-  "termino": "Fort Hood"
- },
- {
-  "cuando": "2026-12-01T04:31:02+00:00",
-  "archivo": "170120-d-pb383-016.jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-01T13:35:43+00:00",
   "archivo": "0921_-_nordkorea_2015_-_pjöngjang_-_public_viewing_am_bahnhofsplatz_(22584958809).jpg",
   "termino": "Kim Jong Un"
@@ -173,5 +163,10 @@
   "cuando": "2026-12-05T04:01:10+00:00",
   "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
   "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-05T13:01:31+00:00",
+  "archivo": "cathedral_facade_-_valle_de_bravo_-_mexico_(16489247945).jpg",
+  "termino": "Valle de Bravo"
  }
 ]

@@ -1,26 +1,4 @@
 {
- "2026-11-28": [
-  {
-   "hora": "05:02",
-   "id": "e20t5Pe6F8U",
-   "titulo": "Costa Rica le niega la entrada a la relatora de la ONU Francesca Albanese"
-  },
-  {
-   "hora": "12:02",
-   "id": "_XShZZ7iuDY",
-   "titulo": "Francesca Albanese sale de Costa Rica y llega a México"
-  },
-  {
-   "hora": "15:02",
-   "id": "1tdLDv5YROk",
-   "titulo": "CDMX activa Alerta Naranja por lluvias fuertes en las 16 alcaldías"
-  },
-  {
-   "hora": "20:01",
-   "id": "ldBBRG9h3JA",
-   "titulo": "Francesca Albanese llega a México tras prohibición de Costa Rica"
-  }
- ],
  "2026-11-29": [
   {
    "hora": "05:02",
@@ -171,6 +149,13 @@
    "hora": "20:03",
    "id": "cD9ttnLb07Q",
    "titulo": "Valle de México suspende la contingencia ambiental y Hoy No Circula sigue normal"
+  }
+ ],
+ "2026-12-05": [
+  {
+   "hora": "05:03",
+   "id": "X7GUCVLnpP8",
+   "titulo": "Michelle Núñez, alcaldesa de Valle de Bravo, recibe prisión preventiva"
   }
  ]
 }

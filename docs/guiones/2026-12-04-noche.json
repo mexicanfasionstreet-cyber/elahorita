@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 165,
+ "segundos_estimados": 61.1,
+ "historias": [
+  {
+   "titulo": "¿Habrá Doble Hoy No Circula en sábado? Suspenden contingencia ambiental en el Valle de México HOY 4 de diciemb",
+   "link": "https://www.milenio.com/comunidad/suspenden-contingenc-ambiental-hoy-4-diciembre-2026",
+   "seccion": "clima",
+   "medios": 9,
+   "score": 100.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mexico_relief_location_map.jpg/1280px-Mexico_relief_location_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "Carport",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mexico_relief_location_map.jpg",
+    "credito": "Carport (CC BY 3.0), Wikimedia Commons",
+    "termino": "Valle de México",
+    "archivo": "Mexico_relief_location_map.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/1280px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "Catedral_Metropolitana_de_la_Ciudad_de_México_1.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Valle de México suspende la contingencia ambiental y Hoy No Circula sigue normal",
+  "gancho": "El aire del Valle de México mejoró y la contingencia ambiental ya se suspendió, así que no hay doble Hoy No Circula.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "La Comisión Ambiental de la Megalópolis suspendió la contingencia ambiental en el Valle de México. Al corte de las 20:00 horas, el Sistema de Monitoreo Atmosférico de la Ciudad de México reportó que el ozono bajó de forma progresiva desde el final de la tarde. La razón fue el aumento en la velocidad del viento y el debilitamiento de las condiciones de estabilidad atmosférica, que ayudaron a dispersar la contaminación. Con eso, el programa Hoy No Circula se aplica de forma normal y no habrá doble medida. Para levantar una contingencia se necesita una mejora sostenida en los índices de calidad del aire y condiciones climáticas que permitan dispersar los contaminantes. Las autoridades seguirán atentas a la evolución del aire y pidieron consultar el Índice AIRE Y SALUD en la página aire.cdmx.gob.mx y en la aplicación AIRE_CDMX.",
+    "pantalla": "Suspenden contingencia ambiental en el Valle de México",
+    "foto": "Valle de México",
+    "foto2": "Ciudad de México",
+    "datos": [
+     "Corte de las 20:00 horas",
+     "Hoy No Circula normal",
+     "Sin doble Hoy No Circula"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, mantente informado.",
+  "gancho_pantalla": "CONTINGENCIA SUSPENDIDA HOY"
+ }
+}

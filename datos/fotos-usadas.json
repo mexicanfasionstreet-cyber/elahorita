@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-11-30T23:01:26+00:00",
-  "archivo": "monumento_al_centenario_de_arriaga.jpg",
-  "termino": "Arriaga"
- },
- {
-  "cuando": "2026-11-30T23:01:27+00:00",
-  "archivo": "servicio_sismológico_nacional,_instituto_de_geofísica_unam.jpg",
-  "termino": "Servicio Sismológico Nacional"
- },
- {
   "cuando": "2026-12-01T04:31:02+00:00",
   "archivo": "greeting_from_fort_hood,_texas_-_large_letter_postcard_(6873310484).jpg",
   "termino": "Fort Hood"
@@ -173,5 +163,15 @@
   "cuando": "2026-12-04T23:01:12+00:00",
   "archivo": "cascada_velo_de_novia,_valle_de_bravo,_méxico.jpg",
   "termino": "Valle de Bravo"
+ },
+ {
+  "cuando": "2026-12-05T04:01:10+00:00",
+  "archivo": "mexico_relief_location_map.jpg",
+  "termino": "Valle de México"
+ },
+ {
+  "cuando": "2026-12-05T04:01:10+00:00",
+  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
+  "termino": "Ciudad de México"
  }
 ]

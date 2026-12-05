@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T15:38:13-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
-  "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "congreso",
-   "huang",
-   "jensen"
-  ],
-  "video": "https://youtube.com/shorts/IWUKFlC25ns"
- },
- {
   "cuando": "2026-12-01T20:03:02-08:00",
   "origen": "franja-noche",
   "titulo": "Detienen a la esposa del expresidente de Paraguay Santiago Peña, investigada por presunta corrupción",
@@ -189,5 +177,21 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/pEiquYiG0z4"
+ },
+ {
+  "cuando": "2026-12-04T20:03:00-08:00",
+  "origen": "franja-noche",
+  "titulo": "¿Habrá Doble Hoy No Circula en sábado? Suspenden contingencia ambiental en el Valle de México HOY 4 de diciemb",
+  "link": "https://www.milenio.com/comunidad/suspenden-contingenc-ambiental-hoy-4-diciembre-2026",
+  "entidades": [
+   "circula",
+   "doble",
+   "habra",
+   "hoy",
+   "mexico",
+   "suspenden",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/cD9ttnLb07Q"
  }
 ]

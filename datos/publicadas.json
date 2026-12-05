@@ -1,30 +1,5 @@
 [
  {
-  "cuando": "2026-12-02T12:03:32-08:00",
-  "origen": "franja-manana",
-  "titulo": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-  "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
-  "entidades": [
-   "epstein",
-   "senate",
-   "trump",
-   "us"
-  ],
-  "video": "https://youtube.com/shorts/iuQWJRdFXn4"
- },
- {
-  "cuando": "2026-12-02T15:02:30-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Marco Rubio alerta del riesgo de que la guerra en Ucrania se extienda a otros países",
-  "link": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-  "entidades": [
-   "marco",
-   "rubio",
-   "ucrania"
-  ],
-  "video": "https://youtube.com/shorts/LqzYP1BOlI4"
- },
- {
   "cuando": "2026-12-02T20:03:35-08:00",
   "origen": "franja-noche",
   "titulo": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
@@ -171,5 +146,16 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/VjMPeGf0TKc"
+ },
+ {
+  "cuando": "2026-12-05T15:02:49-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
+  "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "pakistan",
+   "three"
+  ],
+  "video": "https://youtube.com/shorts/7fxtlHvhQKM"
  }
 ]

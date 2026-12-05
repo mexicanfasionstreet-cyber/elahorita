@@ -1,3 +1,75 @@
-2026-12-05 14:55 Tijuana · franja pendiente: ninguna
+2026-12-05 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (22.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 53
+
+1139 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+492 nuevas, 33577 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  101 historias desde 05 12:00
+    93.1 peso  34.5 · Suma Operación Enjambre 28 funcionarios detenidos en Edomex
+    82.3 peso  15.0 · Marina desmantela dos laboratorios clandestinos en Sinaloa y Durango
+    82.2 peso  20.0 · Trump nombra al embajador ante la ONU Mike Waltz como secretario de pr
+    73.0 peso   9.5 · Three foreigners among eight killed in militant attack on Pakistan min
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-tarde.json --link https://www.reforma.com/suma-operacion-enjambre-28-funcionarios-detenidos-en-edomex/ar3327794 --previo  --link https://24-horas.mx/estados/marina-desmantela-dos-laboratorios-clandestinos-en-sinaloa-y-durango/ --previo  --reserva https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-trump-nombra-al-embajador-ante-la-onu-mike-waltz-como-secretario-de-prensa-de-la-casa-blanca --reserva https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss
+  (12.3 s)
+cion-enjambre-28-funcionar
+  material nota 2: 0 palabras de https://24-horas.mx/estados/marina-desmantela-dos-laboratori
+aviso: la nota 1 tiene poco material (55 palabras); se quita
+aviso: la nota 2 tiene poco material (34 palabras); se quita
+  material nota 1: 0 palabras de https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-tru
+  material nota 1: 472 palabras de https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=
+aviso: se usa la historia de reserva: Three foreigners among eight killed in militant attack on Pa
+--- GUION (ia) · 1 nota(s) · 154 palabras ~ 57 s ---
+
+TITULO YOUTUBE: Ataque armado en mina de Pakistán deja ocho muertos y rehenes
+GANCHO: Un grupo separatista atacó una de las minas de cobre más grandes del mundo y tomó rehenes.
+
+[MUNDO] Un ataque armado contra el proyecto minero Reko Diq, en la región de Balochistán, Pakistán, dejó ocho muertos: tres extranjeros y cinco paquistaníes. Entre los fallecidos hay un australiano y dos sudafricanos, según la cancillería paquistaní. Los atacantes también tomaron rehenes y catorce personas resultaron heridas. El gobierno informó que siete atacantes murieron durante una operación de rescate y que más de mil empleados fueron evacuados. El Frente de Liberación de Balochistán reivindicó el ataque y dijo haber tomado 46 rehenes. La mina, una de las mayores reservas de cobre y oro sin desarrollar, está a 500 kilómetros de Quetta, cerca de las fronteras con Irán y Afganistán. La empresa Barrick, copropietaria del proyecto, confirmó la muerte de cuatro empleados y cuatro contratistas, y suspendió todas sus operaciones.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Three foreigners among eight killed in militant attack on Pakistan min (2 medios)
+  foto nota 1: Balochistán -> Muhammad Mehdi Hussain (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Pakistán -> Muhammad Ashar (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-tarde.json
+  (8.0 s)
+guion 2026-12-05-tarde.json · 154 palabras · proveedor elevenlabs
+
+  gancho     5.76 s  [elevenlabs]  17 palabras con tiempo  Un grupo separatista atacó una de las minas …
+  nota1     53.36 s  [elevenlabs]  128 palabras con tiempo  Un ataque armado contra el proyecto minero R…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 63.08 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-05-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-tarde.json
+  (82.0 s)
+  diapositiva 00-gancho.png · tomas: principal(6.0)
+  diapositiva 01-nota1.png · tomas: principal(3.7) limpia(3.7) dato(3.0) foto2(4.1) principal(4.1) limpia(4.1) foto2(4.1) dato(3.0) principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) dato(1.3)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 146 estados · 946 cuadros · 63.1 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-05-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-tarde-portada.jpg
+duracion: 63.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-tarde.mp4
+  titulo: Ataque armado en mina de Pakistán deja ocho muertos y rehenes
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/7fxtlHvhQKM
+

@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T20:35:47+00:00",
-  "archivo": "michael_caine_-_viennale_2012_b_cropped.jpg",
-  "termino": "Michael Caine"
- },
- {
-  "cuando": "2026-12-01T20:35:47+00:00",
-  "archivo": "london_skyline_(125508655).jpeg",
-  "termino": "Londres"
- },
- {
   "cuando": "2026-12-01T23:36:37+00:00",
   "archivo": "jensen_huang_stanford_2026-04-30_010_(cropped).jpg",
   "termino": "Jensen Huang"
@@ -158,5 +148,15 @@
   "cuando": "2026-12-05T20:01:53+00:00",
   "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-05T23:01:15+00:00",
+  "archivo": "mount_mehdi_mud_volcano_in_balochistan_province_of_pakistan.jpg",
+  "termino": "Balochistán"
+ },
+ {
+  "cuando": "2026-12-05T23:01:17+00:00",
+  "archivo": "blue_hour_at_pakistan_monument.jpg",
+  "termino": "Pakistán"
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 154,
+ "segundos_estimados": 57.0,
+ "historias": [
+  {
+   "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 2,
+   "score": 73.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mount_Mehdi_Mud_Volcano_in_Balochistan_Province_of_Pakistan.jpg/1280px-Mount_Mehdi_Mud_Volcano_in_Balochistan_Province_of_Pakistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Muhammad Mehdi Hussain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Mehdi_Mud_Volcano_in_Balochistan_Province_of_Pakistan.jpg",
+    "credito": "Muhammad Mehdi Hussain (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Mount_Mehdi_Mud_Volcano_in_Balochistan_Province_of_Pakistan.jpg",
+    "termino": "Balochistán"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Blue_Hour_at_Pakistan_Monument.jpg/1280px-Blue_Hour_at_Pakistan_Monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Muhammad Ashar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Blue_Hour_at_Pakistan_Monument.jpg",
+    "credito": "Muhammad Ashar (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Blue_Hour_at_Pakistan_Monument.jpg",
+    "termino": "Pakistán"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ataque armado en mina de Pakistán deja ocho muertos y rehenes",
+  "gancho": "Un grupo separatista atacó una de las minas de cobre más grandes del mundo y tomó rehenes.",
+  "gancho_pantalla": "ATAQUE A MINA EN PAKISTÁN",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Ocho muertos en ataque a mina de Pakistán",
+    "texto": "Un ataque armado contra el proyecto minero Reko Diq, en la región de Balochistán, Pakistán, dejó ocho muertos: tres extranjeros y cinco paquistaníes. Entre los fallecidos hay un australiano y dos sudafricanos, según la cancillería paquistaní. Los atacantes también tomaron rehenes y catorce personas resultaron heridas. El gobierno informó que siete atacantes murieron durante una operación de rescate y que más de mil empleados fueron evacuados. El Frente de Liberación de Balochistán reivindicó el ataque y dijo haber tomado 46 rehenes. La mina, una de las mayores reservas de cobre y oro sin desarrollar, está a 500 kilómetros de Quetta, cerca de las fronteras con Irán y Afganistán. La empresa Barrick, copropietaria del proyecto, confirmó la muerte de cuatro empleados y cuatro contratistas, y suspendió todas sus operaciones.",
+    "foto": "Balochistán",
+    "foto2": "Pakistán",
+    "datos": [
+     "Tres extranjeros muertos",
+     "Más de mil evacuados",
+     "Operaciones suspendidas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

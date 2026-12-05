@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 160,
+ "segundos_estimados": 59.3,
+ "historias": [
+  {
+   "titulo": "US military executes Fort Hood attacker by firing squad",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 71.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Greeting_from_Fort_Hood%2C_Texas_-_Large_Letter_Postcard_%286873310484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Steve Shook from Moscow, Idaho, USA",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Greeting_from_Fort_Hood,_Texas_-_Large_Letter_Postcard_(6873310484).jpg",
+    "credito": "Steve Shook from Moscow, Idaho, USA (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Greeting_from_Fort_Hood,_Texas_-_Large_Letter_Postcard_(6873310484).jpg",
+    "termino": "Fort Hood"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Nidal Hasan es ejecutado por el Ejército de EU en Fort Hood",
+  "gancho": "El Ejército de Estados Unidos ejecutó al autor del tiroteo de Fort Hood, la primera ejecución militar en más de sesenta años.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El Ejército de Estados Unidos ejecutó por fusilamiento a Nidal Hasan, el expsiquiatra militar que en 2009 mató a 13 soldados desarmados en la base de Fort Hood, en Texas, e hirió a más de 30 personas. Es la primera ejecución del Ejército estadounidense desde 1961. El caso pasó por años de batalla legal que esta semana casi llegó a la Corte Suprema, donde sus abogados pidieron sin éxito posponerla. El gobierno de Trump había anunciado que transmitiría la ejecución en vivo, pero el presidente canceló el plan tras las críticas. El Ejército informó que Hasan fue declarado muerto el sábado a las 13:17 hora local. El pelotón tuvo 14 soldados, incluida una mujer, y la ejecución fue presenciada por 55 víctimas y familiares, personal militar y dos periodistas.",
+    "pantalla": "Nidal Hasan ejecutado por fusilamiento en EU",
+    "foto": "Fort Hood",
+    "foto2": "Donald Trump",
+    "datos": [
+     "13 soldados muertos en 2009",
+     "Primera desde 1961",
+     "55 testigos en la ejecución"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "EJECUCIÓN MILITAR EN FORT HOOD"
+ }
+}

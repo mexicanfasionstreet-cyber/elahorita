@@ -1,3 +1,95 @@
-2026-12-05 11:55 Tijuana · franja pendiente: ninguna
+2026-12-05 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (60.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 0
+  ! El Universal: HTTPError: HTTP Error 503: Service Unavailable
+  ! Gob.mx: HTTPError: HTTP Error 503: Service Unavailable
+  ! Milenio: HTTPError: HTTP Error 503: Service Unavailable
+  ! Reuters: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sismologico: HTTPError: HTTP Error 503: Service Unavailable
+  ! AP: HTTPError: HTTP Error 503: Service Unavailable
+  ! AP: HTTPError: HTTP Error 503: Service Unavailable
+  ! CNN es: HTTPError: HTTP Error 503: Service Unavailable
+  ! EFE: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Financiero: HTTPError: HTTP Error 503: Service Unavailable
+  ! Proceso: HTTPError: HTTP Error 503: Service Unavailable
+  ! Aristegui: HTTPError: HTTP Error 429: Too Many Requests
+  ! DW es: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Economista: HTTPError: HTTP Error 503: Service Unavailable
+  ! Expansion: HTTPError: HTTP Error 503: Service Unavailable
+  ! N+: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sin Embargo: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Debate: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Imparcial: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Informador: HTTPError: HTTP Error 503: Service Unavailable
+  ! Forbes MX: HTTPError: HTTP Error 429: Too Many Requests
+  ! Diario de Juarez: HTTPError: HTTP Error 503: Service Unavailable
+  ! La Silla Rota: HTTPError: HTTP Error 503: Service Unavailable
+  ! SDP: HTTPError: HTTP Error 503: Service Unavailable
+
+402 noticias · 18/42 fuentes · 24 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+131 nuevas, 33085 en 30 dias)
+
+  secciones revisadas con IA: 11 cambio(s)
+  85 historias desde 05 05:00
+    71.6 peso  12.0 · US military executes Fort Hood attacker by firing squad
+    68.3 peso  10.5 · Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, e
+    62.5 peso   8.5 · Three foreigners among eight killed in militant attack on Pakistan min
+    60.5 peso   3.5 · Anthropic and OpenAI say they are speeding up implementation of AI saf
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-manana.json --link https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss --previo  --link https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html --previo  --reserva https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss --reserva https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards
+  (7.8 s)
+  material nota 1: 492 palabras de https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=
+  material nota 2: 0 palabras de https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-
+aviso: la nota 2 tiene poco material (36 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 160 palabras ~ 59 s ---
+
+TITULO YOUTUBE: Nidal Hasan es ejecutado por el Ejército de EU en Fort Hood
+GANCHO: El Ejército de Estados Unidos ejecutó al autor del tiroteo de Fort Hood, la primera ejecución militar en más de sesenta años.
+
+[MUNDO] El Ejército de Estados Unidos ejecutó por fusilamiento a Nidal Hasan, el expsiquiatra militar que en 2009 mató a 13 soldados desarmados en la base de Fort Hood, en Texas, e hirió a más de 30 personas. Es la primera ejecución del Ejército estadounidense desde 1961. El caso pasó por años de batalla legal que esta semana casi llegó a la Corte Suprema, donde sus abogados pidieron sin éxito posponerla. El gobierno de Trump había anunciado que transmitiría la ejecución en vivo, pero el presidente canceló el plan tras las críticas. El Ejército informó que Hasan fue declarado muerto el sábado a las 13:17 hora local. El pelotón tuvo 14 soldados, incluida una mujer, y la ejecución fue presenciada por 55 víctimas y familiares, personal militar y dos periodistas.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: US military executes Fort Hood attacker by firing squad (3 medios)
+  foto nota 1: Fort Hood -> Steve Shook from Moscow, Idaho, USA (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: Donald Trump -> Daniel Torok (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-manana.json
+  (8.0 s)
+guion 2026-12-05-manana.json · 160 palabras · proveedor elevenlabs
+
+  gancho     8.16 s  [elevenlabs]  22 palabras con tiempo  El Ejército de Estados Unidos ejecutó al aut…
+  nota1     52.16 s  [elevenlabs]  129 palabras con tiempo  El Ejército de Estados Unidos ejecutó por fu…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 64.28 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-05-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-manana.json
+  (82.3 s)
+  diapositiva 00-gancho.png · tomas: principal(8.4)
+  diapositiva 01-nota1.png · tomas: principal(3.7) limpia(3.7) dato(3.0) foto2(3.4) principal(3.4) dato(3.0) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) dato(3.0) limpia(2.3)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 147 estados · 964 cuadros · 64.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-05-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-manana-portada.jpg
+duracion: 64.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-manana.mp4
+  titulo: Nidal Hasan es ejecutado por el Ejército de EU en Fort Hood
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/VjMPeGf0TKc
+

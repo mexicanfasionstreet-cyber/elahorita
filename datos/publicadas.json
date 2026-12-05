@@ -1,28 +1,5 @@
 [
  {
-  "cuando": "2026-12-02T05:04:55-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
-  "link": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "congreso",
-   "huang",
-   "jensen"
-  ],
-  "video": "https://youtube.com/shorts/8zOmbe5zVOM"
- },
- {
-  "cuando": "2026-12-02T10:57:27-08:00",
-  "origen": "nota",
-  "titulo": "Lluvias paralizan Tijuana con inundaciones, apagones y rescates",
-  "link": "https://centralmunicipal.mx/municipios/2026/12/02/lluvias-dejan-un-muerto-inundaciones-y-desalojos-en-tijuana-por-frente-frio-10/",
-  "entidades": [
-   "lluvias",
-   "tijuana"
-  ],
-  "video": "https://youtube.com/shorts/tS0wvDSSD_g"
- },
- {
   "cuando": "2026-12-02T12:03:32-08:00",
   "origen": "franja-manana",
   "titulo": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
@@ -182,5 +159,17 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/X7GUCVLnpP8"
+ },
+ {
+  "cuando": "2026-12-05T12:03:26-08:00",
+  "origen": "franja-manana",
+  "titulo": "US military executes Fort Hood attacker by firing squad",
+  "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "fort",
+   "hood",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/VjMPeGf0TKc"
  }
 ]

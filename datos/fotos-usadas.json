@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-02T20:02:02+00:00",
-  "archivo": "jeffrey_epstein_passport.jpg",
-  "termino": "Jeffrey Epstein"
- },
- {
-  "cuando": "2026-12-02T20:02:04+00:00",
-  "archivo": "biblioteca_del_senado_de_la_provincia_-_47_-_festejóse_el_171º_aniversario_de_la_independencia_de_los_estados_unidos.jpg",
-  "termino": "Senado de los Estados Unidos"
- },
- {
-  "cuando": "2026-12-02T23:01:08+00:00",
-  "archivo": "official_portrait_of_secretary_marco_rubio,_january_2025.jpg",
-  "termino": "Marco Rubio"
- },
- {
-  "cuando": "2026-12-02T23:01:08+00:00",
-  "archivo": "2025_nato_secretary_general_mark_rutte_in_2025_(cropped).jpg",
-  "termino": "Mark Rutte"
- },
- {
   "cuando": "2026-12-03T04:01:54+00:00",
   "archivo": "fort_hood-darnall_hospital.jpg",
   "termino": "Fort Hood"
@@ -143,5 +123,15 @@
   "cuando": "2026-12-06T20:01:10+00:00",
   "archivo": "chuck_schumer_official_photo.jpg",
   "termino": "Chuck Schumer"
+ },
+ {
+  "cuando": "2026-12-06T23:01:15+00:00",
+  "archivo": "mazatlánpanorámica.jpg",
+  "termino": "Mazatlán"
+ },
+ {
+  "cuando": "2026-12-06T23:01:17+00:00",
+  "archivo": "secretaría_de_seguridad_y_protección_ciudadana_(sspc)_san_luis_potosi_dodge_charger.jpg",
+  "termino": "Secretaría de Seguridad y Protección Ciudadana"
  }
 ]

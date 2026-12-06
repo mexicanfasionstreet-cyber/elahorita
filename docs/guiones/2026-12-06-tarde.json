@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 124,
+ "segundos_estimados": 45.9,
+ "historias": [
+  {
+   "titulo": "Detienen en Mazatlán a ‘el General’, operador logístico de estructura delictiva",
+   "link": "https://lopezdoriga.com/nacional/detienen-mazatlan-el-general-operador-logistico-estructura-delictiva/",
+   "seccion": "seguridad",
+   "medios": 5,
+   "score": 76.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mazatl%C3%A1nPanor%C3%A1mica.jpg/1280px-Mazatl%C3%A1nPanor%C3%A1mica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Dennis Sylvester Hurd",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1nPanor%C3%A1mica.jpg",
+    "credito": "Dennis Sylvester Hurd (CC0), Wikimedia Commons",
+    "termino": "Mazatlán",
+    "archivo": "MazatlánPanorámica.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Secretar%C3%ADa_de_Seguridad_y_Protecci%C3%B3n_Ciudadana_%28SSPC%29_San_Luis_Potosi_Dodge_Charger.jpg/1280px-Secretar%C3%ADa_de_Seguridad_y_Protecci%C3%B3n_Ciudadana_%28SSPC%29_San_Luis_Potosi_Dodge_Charger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "JLaw45",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Secretar%C3%ADa_de_Seguridad_y_Protecci%C3%B3n_Ciudadana_(SSPC)_San_Luis_Potosi_Dodge_Charger.jpg",
+    "credito": "JLaw45 (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Secretaría_de_Seguridad_y_Protección_Ciudadana_(SSPC)_San_Luis_Potosi_Dodge_Charger.jpg",
+    "termino": "Secretaría de Seguridad y Protección Ciudadana"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen a 'el General' en Mazatlán, operador de una red delictiva",
+  "gancho": "Lo agarraron con droga, arma y hasta moto en una colonia de Mazatlán.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "Autoridades federales detuvieron en Mazatlán, Sinaloa, a José Alberto N., alias 'el General'. El aseguramiento se llevó a cabo en la colonia Francisco I. Madero. Al momento de la detención traía un arma de fuego, 18 dosis de presunta cocaína, 11 dosis de aparente metanfetamina y una motocicleta. La Secretaría de Seguridad y Protección Ciudadana lo identifica como integrante de tercer nivel de una estructura delictiva. Según la dependencia, presuntamente desempeñaba funciones de intermediación logística, por lo que es considerado generador de violencia en el puerto de Mazatlán. Ya quedó a disposición del agente del Ministerio Público, que definirá su situación jurídica.",
+    "foto": "Mazatlán",
+    "foto2": "Secretaría de Seguridad y Protección Ciudadana",
+    "datos": [
+     "Detenido en Mazatlán",
+     "18 dosis de cocaína",
+     "Tercer nivel en la estructura"
+    ],
+    "pantalla": "Detienen a 'el General' en Mazatlán"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "CAE EL GENERAL EN MAZATLÁN"
+ }
+}

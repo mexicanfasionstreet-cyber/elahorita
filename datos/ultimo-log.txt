@@ -1,3 +1,72 @@
-2026-12-05 19:55 Tijuana · franja pendiente: ninguna
+2026-12-05 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (23.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 54
+
+1140 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+356 nuevas, 33933 en 30 dias)
+
+  secciones revisadas con IA: 13 cambio(s)
+  138 historias desde 05 15:00
+    94.7 peso  28.5 · El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanz
+    84.3 peso  16.5 · EU alerta por posibles ataques de pandillas en bares y sitios turístic
+    77.7 peso  12.0 · Militantes separatistas del Baluchistán reivindican ataque con toma de
+    75.2 peso  11.5 · Incendio en Santa María Insurgentes afecta tres bodegas y obliga a eva
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-noche.json --link https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html --previo US military executes Fort Hood attacker by firing squad --link https://amp.milenio.com/internacional/embajada-eu-alerta-ataques-pandillas-guatemala --previo  --reserva https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n --reserva https://24-horas.mx/cdmx/incendio-en-santa-maria-insurgentes-afecta-tres-bodegas-y-obliga-a-evacuar-a-120-personas/
+  (8.6 s)
+  material nota 1: 0 palabras de https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unid
+  material nota 2: 346 palabras de https://amp.milenio.com/internacional/embajada-eu-alerta-ata
+aviso: la nota 1 tiene poco material (38 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 187 palabras ~ 69 s ---
+
+TITULO YOUTUBE: EU alerta por ataques de la MS-13 en bares de Guatemala
+GANCHO: La embajada de Estados Unidos dice tener información creíble de que la MS-13 planea atacar bares y zonas turísticas de Guatemala.
+
+[SEGURIDAD] La embajada de Estados Unidos en Guatemala alertó este sábado 5 de diciembre sobre información que considera creíble: la Mara Salvatrucha, la MS-13, estaría planeando ataques contra bares y clubes nocturnos en cuatro zonas de la capital. La alerta también menciona zonas turísticas populares del país, aunque no detalla de dónde salió esa información. La MS-13 y el Barrio 18 están considerados como terroristas por Washington y por Guatemala. El aviso llega en medio de una escalada violenta: el 1 de diciembre siete personas fueron asesinadas a balazos afuera de un club nocturno de Ciudad de Guatemala, entre ellas dos policías fuera de servicio, y el 20 de noviembre otro ataque similar dejó cinco muertos afuera de una discoteca. El gobierno de Bernardo Arévalo ya declaró estado de sitio en Zacapa e Izabal, dos regiones orientales con fuerte presencia de cárteles. La tasa de homicidios cerró 2025 en 16.1 por cada 100 mil habitantes, más del doble del promedio mundial.
+
+CIERRE: Esto es El Ahorita. Mantente informado.
+
+  fuente: EU alerta por posibles ataques de pandillas en bares y sitios turístic (4 medios)
+  foto nota 1: sin foto libre nueva para 'Embajada de los Estados Unidos en Guatemala'
+  foto2 nota 1: Ciudad de Guatemala -> Rene Hernandez (CC BY-SA 2.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-noche.json
+  (9.7 s)
+guion 2026-12-05-noche.json · 187 palabras · proveedor elevenlabs
+
+  gancho     8.56 s  [elevenlabs]  21 palabras con tiempo  La embajada de Estados Unidos dice tener inf…
+  nota1     65.92 s  [elevenlabs]  160 palabras con tiempo  La embajada de Estados Unidos en Guatemala a…
+  cierre     3.04 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita. Mantente informado.…
+
+total voz: 78.36 s (3 segmentos)
+aviso: pasa de 78 s; conviene recortar el guion
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-05-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-05-noche.json
+  (67.8 s)
+  diapositiva 00-gancho.png · tomas: principal(8.8)
+  diapositiva 01-nota1.png · tomas: principal(4.8) foto2(4.8) principal(4.8) dato(3.0) foto2(3.9) principal(3.9) foto2(3.9) principal(3.9) dato(3.0) foto2(4.8) principal(4.8) foto2(4.8) principal(4.8) foto2(4.8) dato(3.0) principal(3.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 16 tomas
+  video cierre: 1 tomas
+subtitulos: 177 estados · 1175 cuadros · 78.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-05-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-noche-portada.jpg
+duracion: 78.4 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-05-noche.mp4
+  titulo: EU alerta por ataques de la MS-13 en bares de Guatemala
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/pZUkxi8gNfE
+

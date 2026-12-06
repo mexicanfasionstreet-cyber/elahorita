@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-01T23:36:37+00:00",
-  "archivo": "jensen_huang_stanford_2026-04-30_010_(cropped).jpg",
-  "termino": "Jensen Huang"
- },
- {
-  "cuando": "2026-12-01T23:36:37+00:00",
-  "archivo": "capitol,_washington,_d.c._usa12.jpg",
-  "termino": "Capitolio de los Estados Unidos"
- },
- {
   "cuando": "2026-12-02T04:01:25+00:00",
   "archivo": "santiago_peña_junio_2026.jpg",
   "termino": "Santiago Peña"
@@ -158,5 +148,10 @@
   "cuando": "2026-12-05T23:01:17+00:00",
   "archivo": "blue_hour_at_pakistan_monument.jpg",
   "termino": "Pakistán"
+ },
+ {
+  "cuando": "2026-12-06T04:01:07+00:00",
+  "archivo": "ciudad_de_guatemala,_ca.jpg",
+  "termino": "Ciudad de Guatemala"
  }
 ]

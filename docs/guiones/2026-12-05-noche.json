@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "EU alerta por posibles ataques de pandillas en bares y sitios turísticos de Guatemala",
+   "link": "https://amp.milenio.com/internacional/embajada-eu-alerta-ataques-pandillas-guatemala",
+   "seccion": "seguridad",
+   "medios": 4,
+   "score": 84.3,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ciudad_de_Guatemala%2C_CA.jpg/1280px-Ciudad_de_Guatemala%2C_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Rene Hernandez",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Guatemala,_CA.jpg",
+    "credito": "Rene Hernandez (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Ciudad de Guatemala",
+    "archivo": "Ciudad_de_Guatemala,_CA.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "EU alerta por ataques de la MS-13 en bares de Guatemala",
+  "gancho": "La embajada de Estados Unidos dice tener información creíble de que la MS-13 planea atacar bares y zonas turísticas de Guatemala.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "La embajada de Estados Unidos en Guatemala alertó este sábado 5 de diciembre sobre información que considera creíble: la Mara Salvatrucha, la MS-13, estaría planeando ataques contra bares y clubes nocturnos en cuatro zonas de la capital. La alerta también menciona zonas turísticas populares del país, aunque no detalla de dónde salió esa información. La MS-13 y el Barrio 18 están considerados como terroristas por Washington y por Guatemala. El aviso llega en medio de una escalada violenta: el 1 de diciembre siete personas fueron asesinadas a balazos afuera de un club nocturno de Ciudad de Guatemala, entre ellas dos policías fuera de servicio, y el 20 de noviembre otro ataque similar dejó cinco muertos afuera de una discoteca. El gobierno de Bernardo Arévalo ya declaró estado de sitio en Zacapa e Izabal, dos regiones orientales con fuerte presencia de cárteles. La tasa de homicidios cerró 2025 en 16.1 por cada 100 mil habitantes, más del doble del promedio mundial.",
+    "foto": "Embajada de los Estados Unidos en Guatemala",
+    "foto2": "Ciudad de Guatemala",
+    "datos": [
+     "Cuatro zonas de la capital",
+     "Siete muertos el 1 de diciembre",
+     "16.1 homicidios por 100 mil"
+    ],
+    "pantalla": "EU alerta por ataques de la MS-13 en Guatemala"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Mantente informado.",
+  "gancho_pantalla": "ALERTA DE EU EN GUATEMALA"
+ }
+}

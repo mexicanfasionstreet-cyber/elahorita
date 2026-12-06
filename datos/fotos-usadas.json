@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-02T13:03:33+00:00",
-  "archivo": "2484_berryessa_road.jpg",
-  "termino": "Jensen Huang"
- },
- {
-  "cuando": "2026-12-02T13:03:34+00:00",
-  "archivo": "0642-was-longworth_canon_house_office_building0.jpg",
-  "termino": "Capitolio de los Estados Unidos"
- },
- {
-  "cuando": "2026-12-02T18:55:52+00:00",
-  "archivo": "panoramica_paseo_del_rio.jpg",
-  "termino": "Tijuana"
- },
- {
   "cuando": "2026-12-02T20:02:02+00:00",
   "archivo": "jeffrey_epstein_passport.jpg",
   "termino": "Jeffrey Epstein"
@@ -143,5 +128,20 @@
   "cuando": "2026-12-06T13:01:12+00:00",
   "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-06T20:01:10+00:00",
+  "archivo": "xóchitl_gálvez_mayo_2024_(cropped).jpg",
+  "termino": "Xóchitl Gálvez"
+ },
+ {
+  "cuando": "2026-12-06T20:01:10+00:00",
+  "archivo": "instituto_politecnico_nacional_-_panoramio.jpg",
+  "termino": "Instituto Politécnico Nacional"
+ },
+ {
+  "cuando": "2026-12-06T20:01:10+00:00",
+  "archivo": "chuck_schumer_official_photo.jpg",
+  "termino": "Chuck Schumer"
  }
 ]

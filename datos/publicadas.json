@@ -153,5 +153,32 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/jjaaw9fzo2Q"
+ },
+ {
+  "cuando": "2026-12-06T12:03:01-08:00",
+  "origen": "franja-manana",
+  "titulo": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+  "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "chuck",
+   "democratic",
+   "schumer",
+   "senate"
+  ],
+  "video": "https://youtube.com/shorts/ejBp694Tmxo"
+ },
+ {
+  "cuando": "2026-12-06T12:03:01-08:00",
+  "origen": "franja-manana",
+  "titulo": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
+  "link": "https://lopezdoriga.com/nacional/murio-ruben-sanchez-esposo-xochitl-galvez/",
+  "entidades": [
+   "galvez",
+   "murio",
+   "ruben",
+   "sanchez",
+   "xochitl"
+  ],
+  "video": "https://youtube.com/shorts/ejBp694Tmxo"
  }
 ]

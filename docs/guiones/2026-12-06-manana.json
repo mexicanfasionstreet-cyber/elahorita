@@ -1,0 +1,82 @@
+{
+ "origen": "ia",
+ "palabras": 182,
+ "segundos_estimados": 67.4,
+ "historias": [
+  {
+   "titulo": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 92.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/X%C3%B3chitl_G%C3%A1lvez_mayo_2024_%28cropped%29.jpg/1280px-X%C3%B3chitl_G%C3%A1lvez_mayo_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "EneasMx",
+    "pagina": "https://commons.wikimedia.org/wiki/File:X%C3%B3chitl_G%C3%A1lvez_mayo_2024_(cropped).jpg",
+    "credito": "EneasMx (CC BY 4.0), Wikimedia Commons",
+    "termino": "Xóchitl Gálvez",
+    "archivo": "Xóchitl_Gálvez_mayo_2024_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Instituto_Politecnico_Nacional_-_panoramio.jpg/1280px-Instituto_Politecnico_Nacional_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "ArCaRa",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Instituto_Politecnico_Nacional_-_panoramio.jpg",
+    "credito": "ArCaRa (CC BY 3.0), Wikimedia Commons",
+    "termino": "Instituto Politécnico Nacional",
+    "archivo": "Instituto_Politecnico_Nacional_-_panoramio.jpg"
+   }
+  },
+  {
+   "titulo": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
+   "link": "https://lopezdoriga.com/nacional/murio-ruben-sanchez-esposo-xochitl-galvez/",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 90.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "U.S. Senate Photographic Studio/Jeff McEvoy",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+    "credito": "U.S. Senate Photographic Studio/Jeff McEvoy (Public domain), Wikimedia Commons",
+    "termino": "Chuck Schumer",
+    "archivo": "Chuck_Schumer_official_photo.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez, a los 74 años",
+  "gancho": "El PAN dio a conocer la muerte del esposo de Xóchitl Gálvez, y también se mueve el liderazgo demócrata en el Senado de EU.",
+  "gancho_pantalla": "DOS ADIOSES POLÍTICOS",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
+    "texto": "Rubén Sánchez Manzo, esposo de Xóchitl Gálvez, murió a los 74 años. La noticia la dio a conocer el PAN, el partido al que pertenece la empresaria, con condolencias para ella, sus hijos y su familia. Sánchez era ingeniero químico egresado del Instituto Politécnico Nacional. Gálvez contó en entrevistas que nunca se casó con él, aunque lo describía como su pareja unida por usos y costumbres.",
+    "foto": "Xóchitl Gálvez",
+    "foto2": "Instituto Politécnico Nacional",
+    "datos": [
+     "74 años de edad",
+     "Ingeniero químico del IPN"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Schumer no buscará la reelección en 2028",
+    "texto": "En Estados Unidos, el senador demócrata Chuck Schumer anunció que no buscará la reelección en 2028. Lleva casi una década como líder de los demócratas en el Senado y ganó la votación interna para ser líder de la mayoría, con 38 votos contra 12. Dijo que quiere retirarse para disfrutar a su familia, pero que esperará a que Donald Trump salga de la presidencia. También dijo que su nueva obsesión será preparar el camino para que un demócrata llegue a la Casa Blanca.",
+    "foto": "Chuck Schumer",
+    "foto2": "Senado de los Estados Unidos",
+    "datos": [
+     "No buscará la reelección en 2028",
+     "38 votos contra 12",
+     "Casi una década como líder"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

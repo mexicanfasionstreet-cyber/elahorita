@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 158,
+ "segundos_estimados": 58.5,
+ "historias": [
+  {
+   "titulo": "US military executes Fort Hood attacker by firing squad",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 84.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fort_Hood_Exchange_%2824374999350%29.jpg/1280px-Fort_Hood_Exchange_%2824374999350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Exchange Associate",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fort_Hood_Exchange_(24374999350).jpg",
+    "credito": "Exchange Associate (CC BY 2.0), Wikimedia Commons",
+    "archivo": "Fort_Hood_Exchange_(24374999350).jpg",
+    "termino": "Fort Hood"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22TOP_SECRET_SCI%22_%28Top_Secret_Sensitive_Compartmented_Information%29_cover_sheets_-_from%2C_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "United States Department of Justice",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%22TOP_SECRET_SCI%22_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg",
+    "credito": "United States Department of Justice (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "\"TOP_SECRET_SCI\"_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Nidal Hasan es ejecutado por el ejército de EU tras el ataque en Fort Hood",
+  "gancho": "El ejército de Estados Unidos ejecutó a Nidal Hasan, el autor del tiroteo en Fort Hood, en la primera ejecución militar desde 1961.",
+  "gancho_pantalla": "PRIMERA EJECUCIÓN MILITAR DESDE 1961",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Nidal Hasan es ejecutado por el ejército de EU",
+    "texto": "El ejército de Estados Unidos ejecutó a Nidal Hasan, el expsiquiatra del ejército que en 2009 mató a 13 militares desarmados en la base de Fort Hood, en Texas, e hirió a más de 30 personas. Es la primera persona ejecutada por el ejército estadounidense desde 1961. La ejecución ocurrió el sábado y fue confirmada en un comunicado del ejército. El caso estuvo años en batalla legal, hasta que el viernes la Corte Suprema rechazó la petición de sus abogados para posponerla. El gobierno de Trump había dicho que transmitiría la ejecución en vivo, pero el presidente canceló el plan tras las críticas. Hasan, de 56 años, murió a las 13:17 hora local. El pelotón de fusilamiento lo formaron 14 soldados, todos voluntarios, y 55 víctimas y familiares fueron testigos.",
+    "foto": "Fort Hood",
+    "foto2": "Donald Trump",
+    "datos": [
+     "13 militares muertos en 2009",
+     "Primera desde 1961",
+     "55 testigos en la ejecución"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos informando."
+ }
+}

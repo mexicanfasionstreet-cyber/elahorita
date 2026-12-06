@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-02T04:01:25+00:00",
-  "archivo": "santiago_peña_junio_2026.jpg",
-  "termino": "Santiago Peña"
- },
- {
-  "cuando": "2026-12-02T04:01:25+00:00",
-  "archivo": "palacio_de_gobierno2.jpg",
-  "termino": "Asunción"
- },
- {
-  "cuando": "2026-12-02T04:01:25+00:00",
-  "archivo": "2009_05_18_netanyahu_clinton.jpg",
-  "termino": "Benjamín Netanyahu"
- },
- {
-  "cuando": "2026-12-02T04:01:26+00:00",
-  "archivo": "libano_tolima-_camilogaleano(.)com.jpg",
-  "termino": "Líbano"
- },
- {
   "cuando": "2026-12-02T13:03:33+00:00",
   "archivo": "2484_berryessa_road.jpg",
   "termino": "Jensen Huang"
@@ -153,5 +133,15 @@
   "cuando": "2026-12-06T04:01:07+00:00",
   "archivo": "ciudad_de_guatemala,_ca.jpg",
   "termino": "Ciudad de Guatemala"
+ },
+ {
+  "cuando": "2026-12-06T13:01:12+00:00",
+  "archivo": "fort_hood_exchange_(24374999350).jpg",
+  "termino": "Fort Hood"
+ },
+ {
+  "cuando": "2026-12-06T13:01:12+00:00",
+  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
+  "termino": "Donald Trump"
  }
 ]

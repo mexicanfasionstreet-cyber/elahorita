@@ -1,26 +1,4 @@
 {
- "2026-11-29": [
-  {
-   "hora": "05:02",
-   "id": "kX1ZomwhvIc",
-   "titulo": "Muere Mike Love, cofundador de The Beach Boys, a los 85 años"
-  },
-  {
-   "hora": "12:02",
-   "id": "9iCEx4yBYd0",
-   "titulo": "La Iglesia Católica pide al INE cambiar la repartición de diputados"
-  },
-  {
-   "hora": "15:03",
-   "id": "cvsV2wlXYRE",
-   "titulo": "España: el PP gana las elecciones y Feijóo podrá gobernar con Vox"
-  },
-  {
-   "hora": "20:02",
-   "id": "SpoJJm4YKFw",
-   "titulo": "Trump celebra la derrota de Pedro Sánchez en España"
-  }
- ],
  "2026-11-30": [
   {
    "hora": "05:03",
@@ -171,6 +149,13 @@
    "hora": "20:02",
    "id": "pZUkxi8gNfE",
    "titulo": "EU alerta por ataques de la MS-13 en bares de Guatemala"
+  }
+ ],
+ "2026-12-06": [
+  {
+   "hora": "05:03",
+   "id": "jjaaw9fzo2Q",
+   "titulo": "Nidal Hasan es ejecutado por el ejército de EU tras el ataque en Fort Hood"
   }
  ]
 }

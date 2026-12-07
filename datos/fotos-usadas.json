@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-03T23:01:14+00:00",
-  "archivo": "breadvbravo.jpg",
-  "termino": "Valle de Bravo"
- },
- {
-  "cuando": "2026-12-03T23:01:15+00:00",
-  "archivo": "ariadna_montiel_reyes_(cropped).jpg",
-  "termino": "Ariadna Montiel"
- },
- {
   "cuando": "2026-12-04T04:01:07+00:00",
   "archivo": "jensen_huang_at_computex_taipei_20160531a.jpg",
   "termino": "Jensen Huang"
@@ -153,5 +143,15 @@
   "cuando": "2026-12-07T20:03:39+00:00",
   "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_08.jpg",
   "termino": "Palacio Nacional"
+ },
+ {
+  "cuando": "2026-12-07T23:01:47+00:00",
+  "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
+  "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-07T23:01:47+00:00",
+  "archivo": "mexico_city_reforma_street.jpg",
+  "termino": "Comisión Ambiental de la Megalópolis"
  }
 ]

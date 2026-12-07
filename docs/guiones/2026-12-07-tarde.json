@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 169,
+ "segundos_estimados": 62.6,
+ "historias": [
+  {
+   "titulo": "Activan contingencia ambiental por ozono en el Valle de México",
+   "link": "https://lopezdoriga.com/nacional/activan-contingencia-ambiental-por-ozono-en-el-valle-de-mexico-07-12-2026/",
+   "seccion": "clima",
+   "medios": 4,
+   "score": 82.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg/1280px-5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Pedro Villegas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg",
+    "credito": "Pedro Villegas (Public domain), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mexico_City_Reforma_Street.jpg/1280px-Mexico_City_Reforma_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Nan Palmero",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mexico_City_Reforma_Street.jpg",
+    "credito": "Nan Palmero (CC BY 2.0), Wikimedia Commons",
+    "termino": "Comisión Ambiental de la Megalópolis",
+    "archivo": "Mexico_City_Reforma_Street.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Contingencia ambiental por ozono en el Valle de México: restricciones vehiculares",
+  "gancho": "El aire del Valle de México registró ozono de más y la CAMe ya activó la contingencia.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "La Comisión Ambiental de la Megalópolis activó la Fase 1 de contingencia ambiental por ozono en la Zona Metropolitana del Valle de México. El detonante fue una concentración máxima de 161 partes por billón en la estación Benito Juárez, en la alcaldía del mismo nombre. ¿Por qué se acumuló tanto ozono? Un sistema anticiclónico sobre el centro del país dejó estabilidad atmosférica, viento débil, poca humedad y radiación solar intensa. A eso se sumó una inversión térmica cerca de la superficie que se disipó hasta el mediodía. La calidad del aire quedó Muy Mala, sobre todo en el suroeste del Valle de México. Con la contingencia vienen restricciones vehiculares de 5:00 a 22:00 horas, y el transporte de carga local o federal suspende actividades de 6:00 a 10:00. Los eléctricos, híbridos y los holograma 0 y 00 vigentes podrán circular, salvo los de engomado rosa.",
+    "pantalla": "Activan Fase 1 de contingencia por ozono en el Valle de México",
+    "foto": "Ciudad de México",
+    "foto2": "Comisión Ambiental de la Megalópolis",
+    "datos": [
+     "161 partes por billón",
+     "Calidad del aire Muy Mala",
+     "Restricción de 5:00 a 22:00"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Mantente al tanto.",
+  "gancho_pantalla": "CONTINGENCIA POR OZONO"
+ }
+}

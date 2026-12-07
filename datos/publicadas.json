@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-04T15:02:33-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Dictan prisión preventiva a Michelle Núñez, alcaldesa de Valle de Bravo",
-  "link": "https://lopezdoriga.com/nacional/dictan-prision-preventiva-a-michelle-nunez-alcaldesa-de-valle-de-bravo/",
-  "entidades": [
-   "bravo",
-   "dictan",
-   "michelle",
-   "nunez",
-   "valle"
-  ],
-  "video": "https://youtube.com/shorts/pEiquYiG0z4"
- },
- {
   "cuando": "2026-12-04T20:03:00-08:00",
   "origen": "franja-noche",
   "titulo": "¿Habrá Doble Hoy No Circula en sábado? Suspenden contingencia ambiental en el Valle de México HOY 4 de diciemb",
@@ -180,5 +166,17 @@
    "sheinbaum"
   ],
   "video": "https://youtube.com/shorts/uR35tlRx3q0"
+ },
+ {
+  "cuando": "2026-12-07T15:03:21-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Activan contingencia ambiental por ozono en el Valle de México",
+  "link": "https://lopezdoriga.com/nacional/activan-contingencia-ambiental-por-ozono-en-el-valle-de-mexico-07-12-2026/",
+  "entidades": [
+   "activan",
+   "mexico",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/8DRD0dw_xzI"
  }
 ]

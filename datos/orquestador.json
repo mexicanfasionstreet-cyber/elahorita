@@ -80,7 +80,8 @@
   "2026-12-06-tarde": "automatica 15:02",
   "2026-12-06-noche": "automatica 20:02",
   "2026-12-07-madrugada": "automatica 05:02",
-  "2026-12-07-manana": "automatica 12:05"
+  "2026-12-07-manana": "automatica 12:05",
+  "2026-12-07-tarde": "automatica 15:03"
  },
  "resumen": "2026-12-06",
  "comandos": 2,

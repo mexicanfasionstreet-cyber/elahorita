@@ -1,3 +1,80 @@
-2026-12-07 11:55 Tijuana · franja pendiente: ninguna
+2026-12-07 12:03 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (17.5 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 63
+
+1206 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+625 nuevas, 36645 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  248 historias desde 07 05:00
+    87.8 peso  33.0 · Liga MX: Definidos los horarios para la final del Apertura 2026 entre 
+    86.6 peso  21.0 · El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general
+    85.9 peso  25.0 · La lista completa de nominados a los Globos de Oro 2027
+    73.4 peso  12.5 · Video: Jorge Romero del PAN protesta contra la sobrerrepresentación en
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-manana.json --link https://lopezdoriga.com/deportes/liga-mx-definidos-los-horarios-para-la-final-del-apertura-2026-entre-chivas-y-cruz-azul/ --previo Chivas a la final del Apertura 2026; enfrentará a Cruz Azul --link https://elpais.com/mexico/2026-12-07/el-gobierno-anuncia-un-aumento-del-salario-minimo-del-105-para-2027.html --previo  --reserva https://elpais.com/us/entretenimiento/2026-12-07/la-lista-completa-de-nominados-a-los-globos-de-oro-2027.html --reserva https://lopezdoriga.com/nacional/video-jorge-romero-pan-protesta-sobrerrepresentacion-informe-tepjf/
+  (10.7 s)
+  material nota 1: 211 palabras de https://lopezdoriga.com/deportes/liga-mx-definidos-los-horar
+  material nota 2: 499 palabras de https://elpais.com/mexico/2026-12-07/el-gobierno-anuncia-un-
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 180 palabras ~ 67 s ---
+
+TITULO YOUTUBE: Chivas y Cruz Azul ya tienen fechas para la final y sube el salario mínimo
+GANCHO: La final del Apertura ya tiene días y horas, y el salario mínimo arranca 2027 con otro aumento.
+
+[DEPORTES] La Liga MX ya puso día y hora a la final del Apertura 2026 entre Chivas y Cruz Azul. La ida se juega el jueves 10 de diciembre a las 20:00 en el Estadio Banorte, casa del Cruz Azul. La vuelta es el domingo 13 de diciembre a las 20:07 en el Estadio Akron, porque el Guadalajara cerró la fase regular como líder general.
+
+[ECONOMIA] El Gobierno de Claudia Sheinbaum anunció un aumento del 10,5% al salario mínimo general para 2027. En la frontera norte el alza será del 5%. El sueldo base general queda en 10 mil 588 pesos mensuales, y en la frontera en 14 mil 080 pesos. La medida beneficia a 7,4 millones de personas y se acordó por consenso con empresarios, trabajadores y sindicatos. Sheinbaum dijo que esto representa un aumento de 173% en términos reales desde 2018. Los empresarios proponían poco más del 6% y los sindicatos pedían 15%.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Liga MX: Definidos los horarios para la final del Apertura 2026 entre  (9 medios)
+  fuente: El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general (5 medios)
+  foto nota 1: Estadio Akron -> Alextorrej (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Cruz Azul -> Josué de la Orta (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Claudia Sheinbaum -> Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: Palacio Nacional -> Diego Delso (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-manana.json
+  (12.3 s)
+guion 2026-12-07-manana.json · 180 palabras · proveedor elevenlabs
+
+  gancho     7.04 s  [elevenlabs]  18 palabras con tiempo  La final del Apertura ya tiene días y horas,…
+  nota1     22.48 s  [elevenlabs]  64 palabras con tiempo  La Liga MX ya puso día y hora a la final del…
+  nota2     40.40 s  [elevenlabs]  89 palabras con tiempo  El Gobierno de Claudia Sheinbaum anunció un …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 74.16 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-07-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-manana.json
+  (89.8 s)
+  diapositiva 00-gancho.png · tomas: principal(7.3)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) dato(3.0) foto2(3.6) dato(3.0) principal(5.0)
+  diapositiva 02-nota2.png · tomas: principal(2.7) dato(3.0) limpia(3.7) dato(3.0) foto2(3.8) principal(3.8) dato(3.0) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 6 tomas
+  video nota2: 11 tomas
+  video cierre: 1 tomas
+subtitulos: 172 estados · 1112 cuadros · 74.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-07-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-manana-portada.jpg
+duracion: 74.2 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-manana.mp4
+  titulo: Chivas y Cruz Azul ya tienen fechas para la final y sube el salario mínimo
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/uR35tlRx3q0
+

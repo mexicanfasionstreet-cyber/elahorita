@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-04T12:02:59-08:00",
-  "origen": "franja-manana",
-  "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-  "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "bolton",
-   "john",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/k9_pd1AlWEg"
- },
- {
   "cuando": "2026-12-04T15:02:33-08:00",
   "origen": "franja-tarde",
   "titulo": "Dictan prisión preventiva a Michelle Núñez, alcaldesa de Valle de Bravo",
@@ -165,5 +153,32 @@
    "cruz"
   ],
   "video": "https://youtube.com/shorts/IAnR_HDAKHY"
+ },
+ {
+  "cuando": "2026-12-07T12:05:23-08:00",
+  "origen": "franja-manana",
+  "titulo": "Liga MX: Definidos los horarios para la final del Apertura 2026 entre Chivas y Cruz Azul",
+  "link": "https://lopezdoriga.com/deportes/liga-mx-definidos-los-horarios-para-la-final-del-apertura-2026-entre-chivas-y-cruz-azul/",
+  "entidades": [
+   "apertura",
+   "azul",
+   "chivas",
+   "cruz",
+   "definidos",
+   "liga",
+   "mx"
+  ],
+  "video": "https://youtube.com/shorts/uR35tlRx3q0"
+ },
+ {
+  "cuando": "2026-12-07T12:05:23-08:00",
+  "origen": "franja-manana",
+  "titulo": "El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general del 10,5% para 2027",
+  "link": "https://elpais.com/mexico/2026-12-07/el-gobierno-anuncia-un-aumento-del-salario-minimo-del-105-para-2027.html",
+  "entidades": [
+   "gobierno",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/uR35tlRx3q0"
  }
 ]

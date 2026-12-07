@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "historias": [
+  {
+   "titulo": "Liga MX: Definidos los horarios para la final del Apertura 2026 entre Chivas y Cruz Azul",
+   "link": "https://lopezdoriga.com/deportes/liga-mx-definidos-los-horarios-para-la-final-del-apertura-2026-entre-chivas-y-cruz-azul/",
+   "seccion": "deportes",
+   "medios": 9,
+   "score": 87.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Estadio_Omnilife.jpg/1280px-Estadio_Omnilife.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Alextorrej",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_Omnilife.jpg",
+    "credito": "Alextorrej (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Estadio Akron",
+    "archivo": "Estadio_Omnilife.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cruz_azul_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Josué de la Orta",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cruz_azul_1997.jpg",
+    "credito": "Josué de la Orta (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Cruz_azul_1997.jpg",
+    "termino": "Cruz Azul"
+   }
+  },
+  {
+   "titulo": "El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general del 10,5% para 2027",
+   "link": "https://elpais.com/mexico/2026-12-07/el-gobierno-anuncia-un-aumento-del-salario-minimo-del-105-para-2027.html",
+   "seccion": "economia",
+   "medios": 5,
+   "score": 86.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg/1280px-Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_08.jpg/1280px-Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_08.jpg",
+    "credito": "Diego Delso (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_08.jpg",
+    "termino": "Palacio Nacional"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Chivas y Cruz Azul ya tienen fechas para la final y sube el salario mínimo",
+  "gancho": "La final del Apertura ya tiene días y horas, y el salario mínimo arranca 2027 con otro aumento.",
+  "notas": [
+   {
+    "kicker": "DEPORTES",
+    "texto": "La Liga MX ya puso día y hora a la final del Apertura 2026 entre Chivas y Cruz Azul. La ida se juega el jueves 10 de diciembre a las 20:00 en el Estadio Banorte, casa del Cruz Azul. La vuelta es el domingo 13 de diciembre a las 20:07 en el Estadio Akron, porque el Guadalajara cerró la fase regular como líder general.",
+    "foto": "Estadio Akron",
+    "foto2": "Cruz Azul",
+    "datos": [
+     "Ida: 10 de diciembre, 20:00",
+     "Vuelta: 13 de diciembre, 20:07",
+     "Empate global: penales"
+    ],
+    "pantalla": "Chivas y Cruz Azul ya tienen fechas para la final"
+   },
+   {
+    "kicker": "ECONOMIA",
+    "texto": "El Gobierno de Claudia Sheinbaum anunció un aumento del 10,5% al salario mínimo general para 2027. En la frontera norte el alza será del 5%. El sueldo base general queda en 10 mil 588 pesos mensuales, y en la frontera en 14 mil 080 pesos. La medida beneficia a 7,4 millones de personas y se acordó por consenso con empresarios, trabajadores y sindicatos. Sheinbaum dijo que esto representa un aumento de 173% en términos reales desde 2018. Los empresarios proponían poco más del 6% y los sindicatos pedían 15%.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "10,5% general para 2027",
+     "5% en la frontera norte",
+     "7,4 millones de beneficiados"
+    ],
+    "pantalla": "Salario mínimo sube 10,5% para 2027"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "FINAL Y SALARIO 2027"
+ }
+}

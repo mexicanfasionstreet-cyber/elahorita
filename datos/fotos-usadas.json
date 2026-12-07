@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-03T20:02:05+00:00",
-  "archivo": "jensenhuangsc18.jpg",
-  "termino": "Jensen Huang"
- },
- {
   "cuando": "2026-12-03T23:01:14+00:00",
   "archivo": "breadvbravo.jpg",
   "termino": "Valle de Bravo"
@@ -138,5 +133,25 @@
   "cuando": "2026-12-07T13:01:19+00:00",
   "archivo": "estadio_akron_02-07-2022_cabecera_sur_lado_derecho.jpg",
   "termino": "Estadio Akron"
+ },
+ {
+  "cuando": "2026-12-07T20:03:37+00:00",
+  "archivo": "estadio_omnilife.jpg",
+  "termino": "Estadio Akron"
+ },
+ {
+  "cuando": "2026-12-07T20:03:38+00:00",
+  "archivo": "cruz_azul_1997.jpg",
+  "termino": "Cruz Azul"
+ },
+ {
+  "cuando": "2026-12-07T20:03:38+00:00",
+  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-07T20:03:39+00:00",
+  "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_08.jpg",
+  "termino": "Palacio Nacional"
  }
 ]

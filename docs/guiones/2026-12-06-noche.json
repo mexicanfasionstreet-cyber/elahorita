@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 173,
+ "segundos_estimados": 64.1,
+ "historias": [
+  {
+   "titulo": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+   "link": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 91.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "credito": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Eisenkot_2_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Avi Ohayon",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "credito": "Avi Ohayon (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "Benjamin_Netanyahu,_February_2023.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Eisenkot forma gobierno en Israel para reemplazar a Netanyahu",
+  "gancho": "A tres horas de que venciera el plazo, Eisenkot le dijo al presidente que ya tiene gobierno.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Gadi Eisenkot le comunicó al presidente Isaac Herzog que ya tiene un gobierno para reemplazar a Benjamín Netanyahu. Lo hizo este domingo, a tres horas de que venciera el plazo de 28 días. Eisenkot, exjefe del Estado Mayor, prefirió arrancar con un Ejecutivo en minoría en vez de pedir dos semanas extra. Dijo en un mensaje a la nación que no tuvieron más elección que formar primero un gobierno de emergencia y luego seguir negociando para ampliarlo desde una posición de estabilidad y fuerza. El nuevo gobierno incluye inicialmente a cuatro partidos judíos que suman 47 de los 120 diputados del Parlamento. Cuenta con el sí de la lista árabe Ra’am, con ocho diputados, y con la abstención o el voto favorable de la Conjunta, con 11 escaños. Salvo sorpresa, jurará en los próximos días como decimoquinto primer ministro de Israel y Netanyahu pasará a la oposición.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Benjamín Netanyahu",
+    "datos": [
+     "Plazo de 28 días",
+     "47 de 120 diputados",
+     "Ra’am aporta 8 escaños"
+    ],
+    "pantalla": "Eisenkot anuncia gobierno en minoría en Israel"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ISRAEL CAMBIA DE GOBIERNO"
+ }
+}

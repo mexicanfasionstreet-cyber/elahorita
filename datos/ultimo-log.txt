@@ -1,3 +1,72 @@
-2026-12-07 04:55 Tijuana · franja pendiente: ninguna
+2026-12-07 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (22.8 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 60
+  ! Sismologico: feed vacio
+
+1158 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+559 nuevas, 36020 en 30 dias)
+
+  secciones revisadas con IA: 2 cambio(s)
+  310 historias desde 06 20:00
+    82.8 peso  15.5 · Eisenkot Faces Battle to Get Israel’s New Government Over the Line
+    73.5 peso  17.5 · Chivas a la final del Apertura 2026; enfrentará a Cruz Azul
+    72.8 peso  14.0 · Frente frío 11 amenaza con lluvias y temperaturas bajo cero para hoy l
+    69.1 peso  30.0 · Muere Rubén Sánchez Manzo, esposo de Xóchitl Gálvez; políticos del PAN
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-madrugada.json --link https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html --previo Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu --link https://lopezdoriga.com/deportes/chivas-a-la-final-del-apertura-2026-enfrentara-a-cruz-azul/ --previo  --reserva https://lopezdoriga.com/nacional/frente-frio-11-amenaza-con-lluvias-y-temperaturas-bajo-cero-para-hoy-lunes-7-de-diciembre/ --reserva https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTI4VjhrV2c1SEZJMVBBQlRwU0dCME1DOXdvNkhDWkVOLVk4QmtUVmZnZzBrS09yeFJYQzRvQTFsX3JuTDBaYlpYZWNsNzdpeFYxTlNnZE91a292eUE4WkhMalJjMURJNi1mUWY5OHpWVzd5Um9vdXlKb0xnaWVHN0tpajc0NEHSAYcBQVVfeXFMTW9Gb1R6M01Jb05MS3liRVV1bGdUTWVvTGZ6UXlOdENZMUxla3dIMFgtQmpEWlJPS0s5TzE2MXRpQzZtLTNHc2paWmE5aHpRbnZHNTNFS19GbkpRX2lGeVJfeHBESGV5ZnhmRGNzM2Q5bWZrNW9qYjAtd3BoVktUb0hKWkxlUHJJ?oc=5
+  (10.4 s)
+  material nota 1: 0 palabras de https://www.nytimes.com/2026/12/07/world/middleeast/israel-e
+  material nota 2: 316 palabras de https://lopezdoriga.com/deportes/chivas-a-la-final-del-apert
+aviso: la nota 1 tiene poco material (22 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 136 palabras ~ 50 s ---
+
+TITULO YOUTUBE: Chivas empata con Monterrey y jugará la final del Apertura 2026
+GANCHO: Chivas jugó 84 minutos con un hombre más y empató con Monterrey para meterse a la final.
+
+[DEPORTES] Las Chivas de Guadalajara, dirigidas por Gabriel Milito, empataron 1-1 con Monterrey y se clasificaron a la final del torneo Apertura mexicano. La serie quedó igualada tras el empate sin goles de la ida, y Guadalajara avanzó por haber terminado mejor que los regios en la fase regular. José Castillo anotó el gol del empate al 45+5, después de que Stefan Medina había puesto arriba a Monterrey al 17. El partido dio un giro al minuto 6 con una expulsión a Fidel Ambriz, que dejó a los Rayados con un hombre menos durante 84 minutos. Ahora las Chivas buscarán su decimotercer título ante Cruz Azul, que buscará su undécimo cetro.
+
+CIERRE: Esto es El Ahorita, nos vemos en la siguiente.
+
+  fuente: Chivas a la final del Apertura 2026; enfrentará a Cruz Azul (5 medios)
+  foto nota 1: Chivas de Guadalajara -> Rodrigo Pérez M (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Estadio Akron -> Alejan98 (CC0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-madrugada.json
+  (8.0 s)
+guion 2026-12-07-madrugada.json · 136 palabras · proveedor elevenlabs
+
+  gancho     5.84 s  [elevenlabs]  17 palabras con tiempo  Chivas jugó 84 minutos con un hombre más y e…
+  nota1     40.80 s  [elevenlabs]  110 palabras con tiempo  Las Chivas de Guadalajara, dirigidas por Gab…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita, nos vemos en la siguient…
+
+total voz: 50.60 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-07-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-07-madrugada.json
+  (54.2 s)
+  diapositiva 00-gancho.png · tomas: principal(6.1)
+  diapositiva 01-nota1.png · tomas: principal(4.7) limpia(4.7) foto2(4.7) principal(4.7) limpia(4.7) foto2(4.7) principal(4.7) dato(3.0) limpia(3.8) dato(1.6)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 10 tomas
+  video cierre: 1 tomas
+subtitulos: 128 estados · 759 cuadros · 50.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-07-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-madrugada-portada.jpg
+duracion: 50.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-07-madrugada.mp4
+  titulo: Chivas empata con Monterrey y jugará la final del Apertura 2026
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/IAnR_HDAKHY
+

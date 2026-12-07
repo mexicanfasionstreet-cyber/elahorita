@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 136,
+ "segundos_estimados": 50.4,
+ "historias": [
+  {
+   "titulo": "Chivas a la final del Apertura 2026; enfrentará a Cruz Azul",
+   "link": "https://lopezdoriga.com/deportes/chivas-a-la-final-del-apertura-2026-enfrentara-a-cruz-azul/",
+   "seccion": "deportes",
+   "medios": 5,
+   "score": 73.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Santiago_Wanderers-_Chivas_de_Guadalajara_Copa_UC_sub_17.JPG/1280px-Santiago_Wanderers-_Chivas_de_Guadalajara_Copa_UC_sub_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Rodrigo Pérez M",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Santiago_Wanderers-_Chivas_de_Guadalajara_Copa_UC_sub_17.JPG",
+    "credito": "Rodrigo Pérez M (CC BY-SA 3.0), Wikimedia Commons",
+    "archivo": "Santiago_Wanderers-_Chivas_de_Guadalajara_Copa_UC_sub_17.JPG",
+    "termino": "Chivas de Guadalajara"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho.jpg/1280px-Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Alejan98",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho.jpg",
+    "credito": "Alejan98 (CC0), Wikimedia Commons",
+    "termino": "Estadio Akron",
+    "archivo": "Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Chivas empata con Monterrey y jugará la final del Apertura 2026",
+  "gancho": "Chivas jugó 84 minutos con un hombre más y empató con Monterrey para meterse a la final.",
+  "gancho_pantalla": "CHIVAS A LA FINAL",
+  "notas": [
+   {
+    "kicker": "DEPORTES",
+    "pantalla": "Chivas empata con Monterrey y va a la final",
+    "texto": "Las Chivas de Guadalajara, dirigidas por Gabriel Milito, empataron 1-1 con Monterrey y se clasificaron a la final del torneo Apertura mexicano. La serie quedó igualada tras el empate sin goles de la ida, y Guadalajara avanzó por haber terminado mejor que los regios en la fase regular. José Castillo anotó el gol del empate al 45+5, después de que Stefan Medina había puesto arriba a Monterrey al 17. El partido dio un giro al minuto 6 con una expulsión a Fidel Ambriz, que dejó a los Rayados con un hombre menos durante 84 minutos. Ahora las Chivas buscarán su decimotercer título ante Cruz Azul, que buscará su undécimo cetro.",
+    "foto": "Chivas de Guadalajara",
+    "foto2": "Estadio Akron",
+    "datos": [
+     "84 minutos con un hombre más",
+     "Decimotercer título en juego",
+     "Cruz Azul busca su undécimo cetro"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en la siguiente."
+ }
+}

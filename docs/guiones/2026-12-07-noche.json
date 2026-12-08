@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 181,
+ "segundos_estimados": 67.0,
+ "historias": [
+  {
+   "titulo": "Claudia Sheinbaum, la cuarta mujer más poderosa del mundo en la revista ‘Forbes’",
+   "link": "https://elpais.com/mexico/2026-12-08/claudia-sheinbaum-la-cuarta-mujer-mas-poderosa-del-mundo-en-la-revista-forbes.html",
+   "seccion": "politica",
+   "medios": 4,
+   "score": 82.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg/1280px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Lula Oficial",
+    "pagina": "https://commons.wikimedia.org/wiki/File:01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_(54035839016).jpg",
+    "credito": "Lula Oficial (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "01.10.2024_-_Cerimônia_de_transmissão_do_Poder_Executivo_Federal_(54035839016).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Forbes_building_in_NYC.jpg/1280px-Forbes_building_in_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "No machine-readable author provided. Leifern assumed (based on copyright claims).",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Forbes_building_in_NYC.jpg",
+    "credito": "No machine-readable author provided. Leifern assumed (based on copyright claims). (CC BY-SA 2.5), Wikimedia Commons",
+    "termino": "Forbes",
+    "archivo": "Forbes_building_in_NYC.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum, cuarta mujer más poderosa del mundo según Forbes",
+  "gancho": "Forbes la vuelve a poner entre las mujeres con más peso del planeta, y su aprobación en México sigue firme.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "La revista Forbes nombró a Claudia Sheinbaum como la cuarta mujer más poderosa del mundo, y es el segundo año consecutivo que aparece en ese lugar. La publicación resalta su llegada al poder en 2024 como la primera presidenta de México. También señala que es la primera presidenta del país con ascendencia judía, nacida en una familia judía en Ciudad de México. Solo tres mujeres quedan por delante: la primera ministra japonesa Sanae Takaichi, la presidenta de la Comisión Europea Ursula von der Leyen y la italiana Giorgia Meloni. Forbes también menciona el Cablebús, el sistema de transporte por teleférico que impulsó como jefa de Gobierno de la Ciudad de México, y que mejoró la movilidad en distintos puntos de la ciudad. La ratificación llega mientras una encuesta de Enkoll para EL PAÍS y W Radio le da 68 por ciento de aprobación, apenas una décima menos que la consulta de otoño.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Forbes",
+    "datos": [
+     "Cuarta mujer más poderosa",
+     "Segundo año consecutivo",
+     "68% de aprobación"
+    ],
+    "pantalla": "Sheinbaum repite en el cuarto lugar de Forbes"
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en el siguiente.",
+  "gancho_pantalla": "SHEINBAUM EN FORBES"
+ }
+}

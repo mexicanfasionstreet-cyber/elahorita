@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-04T04:01:07+00:00",
-  "archivo": "jensen_huang_at_computex_taipei_20160531a.jpg",
-  "termino": "Jensen Huang"
- },
- {
   "cuando": "2026-12-04T13:01:24+00:00",
   "archivo": "casa_de_oración_y_centro_de_espiritualidad_carmel_maranathá,_valle_de_bravo,_estado_de_méxico,_méxico04.jpg",
   "termino": "Valle de Bravo"
@@ -153,5 +148,15 @@
   "cuando": "2026-12-07T23:01:47+00:00",
   "archivo": "mexico_city_reforma_street.jpg",
   "termino": "Comisión Ambiental de la Megalópolis"
+ },
+ {
+  "cuando": "2026-12-08T04:01:11+00:00",
+  "archivo": "01.10.2024_-_cerimônia_de_transmissão_do_poder_executivo_federal_(54035839016).jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-08T04:01:11+00:00",
+  "archivo": "forbes_building_in_nyc.jpg",
+  "termino": "Forbes"
  }
 ]

@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-04T23:01:12+00:00",
-  "archivo": "cascada_velo_de_novia,_valle_de_bravo,_méxico.jpg",
-  "termino": "Valle de Bravo"
- },
- {
   "cuando": "2026-12-05T04:01:10+00:00",
   "archivo": "mexico_relief_location_map.jpg",
   "termino": "Valle de México"
@@ -163,5 +158,15 @@
   "cuando": "2026-12-08T20:01:38+00:00",
   "archivo": "view_of_empire_state_building_from_rockefeller_center_new_york_city_dllu_(cropped).jpg",
   "termino": "Nueva York"
+ },
+ {
+  "cuando": "2026-12-08T23:01:14+00:00",
+  "archivo": "raphinha_brazil_v_morocco_13_june_2026-133_(cropped).jpg",
+  "termino": "Raphinha"
+ },
+ {
+  "cuando": "2026-12-08T23:01:15+00:00",
+  "archivo": "manchester_city_dressing_room_2022.jpg",
+  "termino": "Manchester City"
  }
 ]

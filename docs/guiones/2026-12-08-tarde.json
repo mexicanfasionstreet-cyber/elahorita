@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 113,
+ "segundos_estimados": 41.9,
+ "historias": [
+  {
+   "titulo": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions",
+   "link": "https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html",
+   "seccion": "deportes",
+   "medios": 5,
+   "score": 82.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Raphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg/1280px-Raphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Raphinha",
+    "archivo": "Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/1280px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Christian David",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Manchester_City_dressing_room_2022.jpg",
+    "credito": "Christian David (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Manchester_City_dressing_room_2022.jpg",
+    "termino": "Manchester City"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "El Barcelona le gana al Manchester City y ya luce ritmo de Champions",
+  "gancho": "El Barça ya compite en Europa con el mismo ritmo que le sobra en la Liga.",
+  "notas": [
+   {
+    "kicker": "DEPORTES",
+    "pantalla": "Barcelona supera al Manchester City en Champions",
+    "texto": "El Barcelona le ganó al Manchester City y dejó claro que ya tiene ritmo de Champions. El mismo ritmo que en la Liga le alcanza para descolgar a sus rivales, y ahora también le funciona en Europa ante equipos fieros como el City. Raphinha aparece como el goleador de un equipo azulgrana que se ve imparable al ataque. A eso se suma una defensa que ha ganado consistencia. Con ese ritmo y esa solidez, el Barça se impone en la Champions ante equipos fieros como el Manchester City.",
+    "foto": "Raphinha",
+    "foto2": "Manchester City",
+    "datos": [
+     "Ritmo de Champions",
+     "Raphinha, el goleador",
+     "Defensa más consistente"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "BARÇA CON RITMO EUROPEO"
+ }
+}

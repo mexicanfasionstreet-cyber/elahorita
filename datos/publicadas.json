@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-05T12:03:26-08:00",
-  "origen": "franja-manana",
-  "titulo": "US military executes Fort Hood attacker by firing squad",
-  "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "fort",
-   "hood",
-   "us"
-  ],
-  "video": "https://youtube.com/shorts/VjMPeGf0TKc"
- },
- {
   "cuando": "2026-12-05T15:02:49-08:00",
   "origen": "franja-tarde",
   "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -200,5 +188,18 @@
    "sin"
   ],
   "video": "https://youtube.com/shorts/jcYc4rqAI5U"
+ },
+ {
+  "cuando": "2026-12-08T15:02:13-08:00",
+  "origen": "franja-tarde",
+  "titulo": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions",
+  "link": "https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html",
+  "entidades": [
+   "barcelona",
+   "champions",
+   "city",
+   "manchester"
+  ],
+  "video": "https://youtube.com/shorts/bYBNmVLxJ6w"
  }
 ]

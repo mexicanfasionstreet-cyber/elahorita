@@ -1,3 +1,76 @@
-2026-12-08 14:55 Tijuana · franja pendiente: ninguna
+2026-12-08 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (18.8 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 51
+
+1202 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+390 nuevas, 38823 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  160 historias desde 08 12:00
+    82.8 peso  20.0 · El Barcelona supera al Manchester City y demuestra que ya tiene ritmo 
+    81.8 peso  17.0 · U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to C
+    79.9 peso  14.0 · Imputan a Alcaldesa de Valle de Bravo por secuestro
+    75.7 peso  25.0 · Hay Doble Hoy No Circula este martes 8 de diciembre de 2026 por contin
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-tarde.json --link https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html --previo  --link https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html --previo  --reserva https://www.reforma.com/imputan-a-alcaldesa-de-valle-de-bravo-por-secuestro/ar3329357 --reserva https://news.google.com/rss/articles/CBMilwFBVV95cUxNajdVamZvQ0U3TGt6Nng2U0FSc09VWDZZbmc4aGxMd2FjbXRCbFE3NnUzYjZ1SjFjMmVXYW1tWE9kYVUyQjd4V0N6SlUzajNLQWdHWk55WXdyb184SVhQRkR6aFBsNngtVldkWk9iQTdwdmJBRTcxNHlIem5nNW0weWFmdExVdm5ydWV4ZGdNd1U2SFNDLXU00gGXAUFVX3lxTE44RWU5TzNkR2JRZy1DZFhHejlRVWZ3dGN1MVZHUl9SdUhtekl2eFJwdUR6d3Z5U3FPdGpqcTc2aVh5bkFKbU9SVkhVcWRvUm1ndG5LSW85Y1JSWFVBVklMbXE2UVNCbmxTWGxJOTNTYXpNeXB1MWRWbmxQYlpUUHR0Wkl1cHNCTEQ3M3hyZDc5cmE2ZGswSmc?oc=5
+  (12.6 s)
+  material nota 1: 0 palabras de https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-s
+  material nota 2: 0 palabras de https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvi
+aviso: la nota 1 tiene poco material (38 palabras); se quita
+aviso: la nota 2 tiene poco material (31 palabras); se quita
+  material nota 1: 10 palabras de https://www.reforma.com/imputan-a-alcaldesa-de-valle-de-brav
+  aviso: sin foto para https://www.milenio.com/comunidad/anuncian-doble-hoy-no-circ
+  material nota 1: 0 palabras de https://www.milenio.com/comunidad/anuncian-doble-hoy-no-circ
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 113 palabras ~ 42 s ---
+
+TITULO YOUTUBE: El Barcelona le gana al Manchester City y ya luce ritmo de Champions
+GANCHO: El Barça ya compite en Europa con el mismo ritmo que le sobra en la Liga.
+
+[DEPORTES] El Barcelona le ganó al Manchester City y dejó claro que ya tiene ritmo de Champions. El mismo ritmo que en la Liga le alcanza para descolgar a sus rivales, y ahora también le funciona en Europa ante equipos fieros como el City. Raphinha aparece como el goleador de un equipo azulgrana que se ve imparable al ataque. A eso se suma una defensa que ha ganado consistencia. Con ese ritmo y esa solidez, el Barça se impone en la Champions ante equipos fieros como el Manchester City.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: El Barcelona supera al Manchester City y demuestra que ya tiene ritmo  (5 medios)
+  foto nota 1: Raphinha -> Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Manchester City -> Christian David (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-tarde.json
+  (6.4 s)
+guion 2026-12-08-tarde.json · 113 palabras · proveedor elevenlabs
+
+  gancho     4.16 s  [elevenlabs]  16 palabras con tiempo  El Barça ya compite en Europa con el mismo r…
+  nota1     29.12 s  [elevenlabs]  88 palabras con tiempo  El Barcelona le ganó al Manchester City y de…
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 37.32 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-08-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-tarde.json
+  (48.8 s)
+  diapositiva 00-gancho.png · tomas: principal(4.4)
+  diapositiva 01-nota1.png · tomas: principal(4.0) dato(3.0) limpia(3.4) foto2(3.4) dato(3.0) principal(4.2) limpia(4.2) foto2(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 105 estados · 560 cuadros · 37.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-08-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-tarde-portada.jpg
+duracion: 37.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-tarde.mp4
+  titulo: El Barcelona le gana al Manchester City y ya luce ritmo de Champions
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/bYBNmVLxJ6w
+

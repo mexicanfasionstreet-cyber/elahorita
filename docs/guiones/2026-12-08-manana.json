@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+   "link": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 92.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_Magdeburg.jpg/1280px-Aerial_view_of_Magdeburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Olivier Cleynen",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Magdeburg.jpg",
+    "credito": "Olivier Cleynen (CC BY 4.0), Wikimedia Commons",
+    "termino": "Magdeburgo",
+    "archivo": "Aerial_view_of_Magdeburg.jpg"
+   },
+   "foto2": {}
+  },
+  {
+   "titulo": "Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batman: el regreso del caballero oscuro’, ‘Sin City’ o ‘300’",
+   "link": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+   "seccion": "cultura",
+   "medios": 6,
+   "score": 87.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG/1280px-Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Ferran Cornellà",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Frank_Miller._Barcelona_Internacional_Comics_Convention,_2016.JPG",
+    "credito": "Ferran Cornellà (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Frank Miller",
+    "archivo": "Frank_Miller._Barcelona_Internacional_Comics_Convention,_2016.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/1280px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Dllu",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "credito": "Dllu (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nueva York",
+    "archivo": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Frank Miller muere a los 69 años y la AfD gobernará Sajonia-Anhalt",
+  "gancho": "El creador de Sin City y 300 falleció en Nueva York, y en Alemania la extrema derecha llega al poder por primera vez desde la Segunda Guerra Mundial.",
+  "gancho_pantalla": "FRANK MILLER Y LA AfD",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "La AfD gobernará Sajonia-Anhalt por primera vez",
+    "texto": "En el estado alemán de Sajonia-Anhalt, los legisladores votaron a favor de que Ulrich Siegmund, líder de la AfD, sea primer ministro estatal. Es la primera vez que la extrema derecha controla un gobierno regional desde la Segunda Guerra Mundial. Siegmund obtuvo 44 votos, con el apoyo de cinco diputados ajenos a su partido, después de no lograr la mayoría en una primera votación. En Magdeburgo, capital del estado, cientos de simpatizantes anti-AfD protestaron mientras se votaba.",
+    "foto": "Magdeburgo",
+    "foto2": "Sajonia-Anhalt",
+    "datos": [
+     "Primer gobierno regional de la AfD",
+     "44 votos para Siegmund",
+     "Casi 44% en septiembre"
+    ]
+   },
+   {
+    "kicker": "CULTURA",
+    "pantalla": "Muere Frank Miller, creador de Sin City",
+    "texto": "El guionista y dibujante Frank Miller murió el domingo en Nueva York a los 69 años, por una enfermedad aterosclerótica cardiovascular, según informó su hermano Steve. Miller cambió para siempre la historia de Daredevil y Batman, y creó obras como Ronin, Sin City y 300. Su estilo, maduro y visceral, marcó una escuela en el cómic y también influyó en el cine. Hace poco contaba que preparaba una nueva entrega de Sin City.",
+    "foto": "Frank Miller",
+    "foto2": "Nueva York",
+    "datos": [
+     "69 años",
+     "Sin City, 300 y Ronin",
+     "Murió en Nueva York"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

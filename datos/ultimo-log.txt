@@ -1,3 +1,82 @@
-2026-12-08 11:59 Tijuana · franja pendiente: ninguna
+2026-12-08 12:01 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (14.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 26
+  ! Gob.mx: feed vacio
+  ! SDP: HTTPError: HTTP Error 429: Too Many Requests
+
+1119 noticias · 40/42 fuentes · 2 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+568 nuevas, 38433 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  225 historias desde 08 05:00
+    92.7 peso  26.0 · La extrema derecha llega al poder en un estado de Alemania por primera
+    87.0 peso  24.5 · Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batma
+    85.3 peso  17.5 · Mantienen Contingencia en Valle de México
+    81.6 peso  17.0 · U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to C
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-manana.json --link https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss --previo  --link https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html --previo  --reserva https://www.reforma.com/mantienen-contingencia-en-valle-de-mexico/ar3329252 --reserva https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+  (8.2 s)
+/cm4gn07gwwpzo?at_medium=R
+  material nota 2: 489 palabras de https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 187 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Frank Miller muere a los 69 años y la AfD gobernará Sajonia-Anhalt
+GANCHO: El creador de Sin City y 300 falleció en Nueva York, y en Alemania la extrema derecha llega al poder por primera vez desde la Segunda Guerra Mundial.
+
+[MUNDO] En el estado alemán de Sajonia-Anhalt, los legisladores votaron a favor de que Ulrich Siegmund, líder de la AfD, sea primer ministro estatal. Es la primera vez que la extrema derecha controla un gobierno regional desde la Segunda Guerra Mundial. Siegmund obtuvo 44 votos, con el apoyo de cinco diputados ajenos a su partido, después de no lograr la mayoría en una primera votación. En Magdeburgo, capital del estado, cientos de simpatizantes anti-AfD protestaron mientras se votaba.
+
+[CULTURA] El guionista y dibujante Frank Miller murió el domingo en Nueva York a los 69 años, por una enfermedad aterosclerótica cardiovascular, según informó su hermano Steve. Miller cambió para siempre la historia de Daredevil y Batman, y creó obras como Ronin, Sin City y 300. Su estilo, maduro y visceral, marcó una escuela en el cómic y también influyó en el cine. Hace poco contaba que preparaba una nueva entrega de Sin City.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: La extrema derecha llega al poder en un estado de Alemania por primera (6 medios)
+  fuente: Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batma (6 medios)
+  foto nota 1: Magdeburgo -> Olivier Cleynen (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Sajonia-Anhalt'
+  foto nota 2: Frank Miller -> Ferran Cornellà (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: Nueva York -> Dllu (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-manana.json
+  (11.1 s)
+guion 2026-12-08-manana.json · 187 palabras · proveedor elevenlabs
+
+  gancho     9.28 s  [elevenlabs]  28 palabras con tiempo  El creador de Sin City y 300 falleció en Nue…
+  nota1     31.44 s  [elevenlabs]  77 palabras con tiempo  En el estado alemán de Sajonia-Anhalt, los l…
+  nota2     27.92 s  [elevenlabs]  73 palabras con tiempo  El guionista y dibujante Frank Miller murió …
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 72.96 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-08-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-manana.json
+  (85.3 s)
+  diapositiva 00-gancho.png · tomas: principal(9.6)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) principal(4.1) dato(4.4) dato(3.0) principal(4.1) limpia(4.1) principal(4.1)
+  diapositiva 02-nota2.png · tomas: principal(3.8) dato(3.0) limpia(3.4) foto2(3.4) principal(3.4) dato(3.0) limpia(4.1) foto2(4.1)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 179 estados · 1094 cuadros · 73.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-08-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-manana-portada.jpg
+duracion: 73.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-manana.mp4
+  titulo: Frank Miller muere a los 69 años y la AfD gobernará Sajonia-Anhalt
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/jcYc4rqAI5U
+

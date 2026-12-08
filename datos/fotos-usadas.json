@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-04T13:01:24+00:00",
-  "archivo": "casa_de_oración_y_centro_de_espiritualidad_carmel_maranathá,_valle_de_bravo,_estado_de_méxico,_méxico04.jpg",
-  "termino": "Valle de Bravo"
- },
- {
-  "cuando": "2026-12-04T13:01:24+00:00",
-  "archivo": "vista_del_nevado_de_toluca.jpg",
-  "termino": "Estado de México"
- },
- {
-  "cuando": "2026-12-04T20:01:21+00:00",
-  "archivo": "john_r._bolton_official_photo.jpg",
-  "termino": "John Bolton"
- },
- {
-  "cuando": "2026-12-04T20:01:21+00:00",
-  "archivo": "white_house_north_and_south_sides.jpg",
-  "termino": "Casa Blanca"
- },
- {
   "cuando": "2026-12-04T23:01:12+00:00",
   "archivo": "cascada_velo_de_novia,_valle_de_bravo,_méxico.jpg",
   "termino": "Valle de Bravo"
@@ -168,5 +148,20 @@
   "cuando": "2026-12-08T13:01:23+00:00",
   "archivo": "pope_francis_korea_haemi_castle_19_(4x5_cropped).jpg",
   "termino": "Papa Francisco"
+ },
+ {
+  "cuando": "2026-12-08T20:01:36+00:00",
+  "archivo": "aerial_view_of_magdeburg.jpg",
+  "termino": "Magdeburgo"
+ },
+ {
+  "cuando": "2026-12-08T20:01:38+00:00",
+  "archivo": "frank_miller._barcelona_internacional_comics_convention,_2016.jpg",
+  "termino": "Frank Miller"
+ },
+ {
+  "cuando": "2026-12-08T20:01:38+00:00",
+  "archivo": "view_of_empire_state_building_from_rockefeller_center_new_york_city_dllu_(cropped).jpg",
+  "termino": "Nueva York"
  }
 ]

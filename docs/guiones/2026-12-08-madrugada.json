@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 156,
+ "segundos_estimados": 57.8,
+ "historias": [
+  {
+   "titulo": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
+   "link": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 70.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/170120-D-PB383-016.jpg/1280px-170120-D-PB383-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released",
+    "pagina": "https://commons.wikimedia.org/wiki/File:170120-D-PB383-016.jpg",
+    "credito": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "170120-D-PB383-016.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg/1280px-Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg",
+    "credito": "Korea.net / Korean Culture and Information Service (Jeon Han) (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Papa Francisco",
+    "archivo": "Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Trump amenaza con retirar tropas de Europa y Asia si hay cierre de gobierno",
+  "gancho": "Trump pone sobre la mesa las tropas estadounidenses en el mundo para presionar al Congreso por el presupuesto de defensa.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Donald Trump dijo que retirará tropas de Europa, África y Asia, y que cortará la ayuda exterior, incluida la de Ucrania, si los demócratas no aprueban un aumento al presupuesto de defensa. Lo escribió en Truth Social, y advirtió que eso llevaría a un cierre parcial del gobierno federal. La administración quiere subir el gasto del Pentágono de 350 mil millones a un billón y medio de dólares, y los demócratas se oponen a esa parte. Hoy Estados Unidos mantiene unos 85 mil soldados en Europa, con 31 bases en Alemania, Italia, Reino Unido y España, donde están Rota y Morón con cerca de 4 mil militares. El plazo para acordar una extensión presupuestal vence el viernes 11 de diciembre; sin acuerdo, decenas de agencias federales cerrarían.",
+    "foto": "Donald Trump",
+    "datos": [
+     "350 mil a 1.5 billones",
+     "85 mil soldados en Europa",
+     "Plazo: 11 de diciembre"
+    ],
+    "pantalla": "Trump amenaza con retirar tropas si no hay acuerdo",
+    "foto2": "Papa Francisco"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "TROPAS EN JUEGO"
+ }
+}

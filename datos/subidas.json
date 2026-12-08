@@ -1,31 +1,4 @@
 {
- "2026-12-01": [
-  {
-   "hora": "05:37",
-   "id": "0B9GclfVH-E",
-   "titulo": "Kim Jong Un visita China y Xi le promete apoyo firme"
-  },
-  {
-   "hora": "12:03",
-   "id": "07w-2ZtDfzs",
-   "titulo": "Kim Jong Un visita China por primera vez y se verá con Xi Jinping"
-  },
-  {
-   "hora": "12:37",
-   "id": "99cHimoxnFs",
-   "titulo": "Muere Michael Caine a los 93 años, leyenda del cine y dos veces Oscar"
-  },
-  {
-   "hora": "15:38",
-   "id": "IWUKFlC25ns",
-   "titulo": "Jensen Huang niega ante el Congreso de EU que Alice Huang fuera espía"
-  },
-  {
-   "hora": "20:03",
-   "id": "XzlodJsvH10",
-   "titulo": "Detienen a Leticia Ocampos, esposa del expresidente de Paraguay Peña"
-  }
- ],
  "2026-12-02": [
   {
    "hora": "05:04",
@@ -161,6 +134,13 @@
    "hora": "20:02",
    "id": "yuUfnifRgyk",
    "titulo": "Sheinbaum, cuarta mujer más poderosa del mundo según Forbes"
+  }
+ ],
+ "2026-12-08": [
+  {
+   "hora": "05:03",
+   "id": "DXubPmYqsao",
+   "titulo": "Trump amenaza con retirar tropas de Europa y Asia si hay cierre de gobierno"
   }
  ]
 }

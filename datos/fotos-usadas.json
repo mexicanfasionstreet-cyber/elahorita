@@ -158,5 +158,15 @@
   "cuando": "2026-12-08T04:01:11+00:00",
   "archivo": "forbes_building_in_nyc.jpg",
   "termino": "Forbes"
+ },
+ {
+  "cuando": "2026-12-08T13:01:23+00:00",
+  "archivo": "170120-d-pb383-016.jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-08T13:01:23+00:00",
+  "archivo": "pope_francis_korea_haemi_castle_19_(4x5_cropped).jpg",
+  "termino": "Papa Francisco"
  }
 ]

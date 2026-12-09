@@ -1,27 +1,5 @@
 [
  {
-  "cuando": "2026-12-05T15:02:49-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
-  "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "pakistan",
-   "three"
-  ],
-  "video": "https://youtube.com/shorts/7fxtlHvhQKM"
- },
- {
-  "cuando": "2026-12-05T20:02:27-08:00",
-  "origen": "franja-noche",
-  "titulo": "EU alerta por posibles ataques de pandillas en bares y sitios turísticos de Guatemala",
-  "link": "https://amp.milenio.com/internacional/embajada-eu-alerta-ataques-pandillas-guatemala",
-  "entidades": [
-   "eu",
-   "guatemala"
-  ],
-  "video": "https://youtube.com/shorts/pZUkxi8gNfE"
- },
- {
   "cuando": "2026-12-06T05:03:04-08:00",
   "origen": "franja-madrugada",
   "titulo": "US military executes Fort Hood attacker by firing squad",
@@ -201,5 +179,19 @@
    "manchester"
   ],
   "video": "https://youtube.com/shorts/bYBNmVLxJ6w"
+ },
+ {
+  "cuando": "2026-12-08T20:06:46-08:00",
+  "origen": "franja-noche",
+  "titulo": "Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra de Luis de Llano",
+  "link": "https://lopezdoriga.com/nacional/defensa-de-sasha-sokol-denuncia-incumplimiento-de-sentencia-en-contra-de-luis-de-llano/",
+  "entidades": [
+   "defensa",
+   "llano",
+   "luis",
+   "sasha",
+   "sokol"
+  ],
+  "video": "https://youtube.com/shorts/wetzcxfUXiE"
  }
 ]

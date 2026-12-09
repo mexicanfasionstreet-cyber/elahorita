@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 175,
+ "segundos_estimados": 64.8,
+ "historias": [
+  {
+   "titulo": "Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra de Luis de Llano",
+   "link": "https://lopezdoriga.com/nacional/defensa-de-sasha-sokol-denuncia-incumplimiento-de-sentencia-en-contra-de-luis-de-llano/",
+   "seccion": "justicia",
+   "medios": 5,
+   "score": 84.9,
+   "sensible": "sexual_menores",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Sasha Sokol acusa a Luis de Llano de incumplir sentencia otra vez",
+  "gancho": "La defensa de Sasha Sokol dice que Luis de Llano volvió a cambiar el texto que un juez le ordenó publicar.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "El equipo legal de Sasha Sokol denunció que Luis de Llano incumplió otra vez la sentencia que un juez dictó en su contra. Según la defensa, el video de disculpas que el productor publicó el 7 de diciembre en X e Instagram no tiene el texto autorizado por el Tribunal. Señalan que De Llano eliminó la palabra abuso, aunque en el texto aprobado aparece cuatro veces, y que también cambió la referencia a la Suprema Corte y quitó la parte sobre la imprescriptibilidad de las acciones civiles por abuso sexual infantil. No es la primera vez: el 19 de noviembre el juzgado rechazó otra disculpa suya, le impuso un arresto de 36 horas por incumplimiento y le ordenó bajar el video de YouTube. La defensa de Sokol sostiene que el texto difundido no corresponde al autorizado y que De Llano vuelve a hacer lo mismo.",
+    "foto": "Sasha Sokol",
+    "foto2": "Suprema Corte de Justicia de la Nación",
+    "datos": [
+     "Palabra abuso, cuatro veces",
+     "Arresto de 36 horas",
+     "Video del 7 de diciembre"
+    ],
+    "pantalla": "Sokol denuncia que De Llano alteró su disculpa"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "DE LLANO Y LA SENTENCIA"
+ }
+}

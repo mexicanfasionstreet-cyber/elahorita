@@ -1,31 +1,4 @@
 {
- "2026-12-02": [
-  {
-   "hora": "05:04",
-   "id": "8zOmbe5zVOM",
-   "titulo": "Jensen Huang niega ante el Congreso de EU haber filtrado datos a una espía china"
-  },
-  {
-   "hora": "10:57",
-   "id": "tS0wvDSSD_g",
-   "titulo": "Tijuana: lluvias dejan inundaciones, apagones y rescates"
-  },
-  {
-   "hora": "12:03",
-   "id": "iuQWJRdFXn4",
-   "titulo": "El Senado de EU aprueba ley para liberar archivos de Epstein"
-  },
-  {
-   "hora": "15:02",
-   "id": "LqzYP1BOlI4",
-   "titulo": "Marco Rubio alerta por la guerra en Ucrania y la OTAN"
-  },
-  {
-   "hora": "20:03",
-   "id": "s3cpI6BWncE",
-   "titulo": "Nidal Hasan apela a la Corte Suprema de EU para frenar su fusilamiento"
-  }
- ],
  "2026-12-03": [
   {
    "hora": "05:01",
@@ -156,6 +129,13 @@
    "hora": "20:06",
    "id": "wetzcxfUXiE",
    "titulo": "Sasha Sokol acusa a Luis de Llano de incumplir sentencia otra vez"
+  }
+ ],
+ "2026-12-09": [
+  {
+   "hora": "05:02",
+   "id": "DWjpBeJpzqQ",
+   "titulo": "Alcaldesa de Valle de Bravo es vinculada a proceso por extorsión"
   }
  ]
 }

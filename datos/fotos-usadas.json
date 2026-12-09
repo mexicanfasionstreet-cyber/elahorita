@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-05T04:01:10+00:00",
-  "archivo": "mexico_relief_location_map.jpg",
-  "termino": "Valle de México"
- },
- {
-  "cuando": "2026-12-05T04:01:10+00:00",
-  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
-  "termino": "Ciudad de México"
- },
- {
   "cuando": "2026-12-05T13:01:31+00:00",
   "archivo": "cathedral_facade_-_valle_de_bravo_-_mexico_(16489247945).jpg",
   "termino": "Valle de Bravo"
@@ -178,5 +168,10 @@
   "cuando": "2026-12-09T01:25:44+00:00",
   "archivo": "presidente_felipe_calderon_(cropped).jpg",
   "termino": "Felipe Calderón"
+ },
+ {
+  "cuando": "2026-12-09T13:01:16+00:00",
+  "archivo": "kioskvallebravo.jpg",
+  "termino": "Valle de Bravo"
  }
 ]

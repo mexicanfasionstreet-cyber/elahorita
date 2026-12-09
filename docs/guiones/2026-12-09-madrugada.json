@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 67,
+ "segundos_estimados": 24.8,
+ "historias": [
+  {
+   "titulo": "Vinculan a proceso a alcaldesa de Valle de Bravo por extorsión",
+   "link": "https://lopezdoriga.com/nacional/vinculan-a-proceso-a-alcaldesa-de-valle-de-bravo-por-extorsion/",
+   "seccion": "justicia",
+   "medios": 4,
+   "score": 81.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/KioskValleBravo.JPG/1280px-KioskValleBravo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "AlejandroLinaresGarcia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:KioskValleBravo.JPG",
+    "credito": "AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "KioskValleBravo.JPG"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Alcaldesa de Valle de Bravo es vinculada a proceso por extorsión",
+  "gancho": "La alcaldesa de Valle de Bravo seguirá su caso en la justicia, acusada de extorsión agravada.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Michelle N., alcaldesa de Valle de Bravo, fue vinculada a proceso por extorsión agravada. La resolución judicial llegó después de que se suspendiera la audiencia, para darle más tiempo a su defensa de conocer los datos de prueba aportados en su contra.",
+    "foto": "Valle de Bravo",
+    "foto2": "",
+    "datos": [
+     "Extorsión agravada",
+     "Audiencia suspendida",
+     "Alcaldesa de Valle de Bravo"
+    ],
+    "pantalla": "Alcaldesa de Valle de Bravo vinculada por extorsión"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ALCALDESA VINCULADA"
+ }
+}

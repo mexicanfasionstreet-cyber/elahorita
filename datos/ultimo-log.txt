@@ -1,3 +1,70 @@
-2026-12-09 04:55 Tijuana · franja pendiente: ninguna
+2026-12-09 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (19.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 57
+
+1214 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+582 nuevas, 39804 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  248 historias desde 08 20:00
+    90.8 peso  24.0 · Ecuador debe restituir los derechos políticos del ex presidente Correa
+    81.0 peso  14.5 · Vinculan a proceso a alcaldesa de Valle de Bravo por extorsión
+    77.7 peso  13.0 · Eisenkot Moves to Set Vote on New Government in Israel That Would Remo
+    76.8 peso  15.5 · Doble Hoy No Circula 9 de diciembre: ¿qué autos no circulan por contin
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-madrugada.json --link https://www.jornada.com.mx/2026/12/09/mundo/022n1mun --previo  --link https://lopezdoriga.com/nacional/vinculan-a-proceso-a-alcaldesa-de-valle-de-bravo-por-extorsion/ --previo  --reserva https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html --reserva https://24-horas.mx/cdmx/doble-hoy-no-circula-9-de-diciembre-que-autos-no-circulan-por-contingencia-ambiental-en-cdmx-y-edomex/
+  (7.8 s)
+  material nota 1: 0 palabras de https://www.jornada.com.mx/2026/12/09/mundo/022n1mun
+  material nota 2: 47 palabras de https://lopezdoriga.com/nacional/vinculan-a-proceso-a-alcald
+aviso: la nota 1 tiene poco material (38 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 67 palabras ~ 25 s ---
+
+TITULO YOUTUBE: Alcaldesa de Valle de Bravo es vinculada a proceso por extorsión
+GANCHO: La alcaldesa de Valle de Bravo seguirá su caso en la justicia, acusada de extorsión agravada.
+
+[JUSTICIA] Michelle N., alcaldesa de Valle de Bravo, fue vinculada a proceso por extorsión agravada. La resolución judicial llegó después de que se suspendiera la audiencia, para darle más tiempo a su defensa de conocer los datos de prueba aportados en su contra.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Vinculan a proceso a alcaldesa de Valle de Bravo por extorsión (4 medios)
+  foto nota 1: Valle de Bravo -> AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-madrugada.json
+  (5.0 s)
+guion 2026-12-09-madrugada.json · 67 palabras · proveedor elevenlabs
+
+  gancho     5.52 s  [elevenlabs]  16 palabras con tiempo  La alcaldesa de Valle de Bravo seguirá su ca…
+  nota1     14.56 s  [elevenlabs]  42 palabras con tiempo  Michelle N., alcaldesa de Valle de Bravo, fu…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 24.04 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-09-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-madrugada.json
+  (37.5 s)
+  diapositiva 00-gancho.png · tomas: principal(5.8)
+  diapositiva 01-nota1.png · tomas: principal(4.0) dato(3.0) limpia(3.9) principal(3.9)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 4 tomas
+  video cierre: 1 tomas
+subtitulos: 59 estados · 361 cuadros · 24.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-09-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-madrugada-portada.jpg
+duracion: 24.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-madrugada.mp4
+  titulo: Alcaldesa de Valle de Bravo es vinculada a proceso por extorsión
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/DWjpBeJpzqQ
+

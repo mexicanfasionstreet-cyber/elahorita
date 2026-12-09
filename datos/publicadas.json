@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-06T15:02:27-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Detienen en Mazatlán a ‘el General’, operador logístico de estructura delictiva",
-  "link": "https://lopezdoriga.com/nacional/detienen-mazatlan-el-general-operador-logistico-estructura-delictiva/",
-  "entidades": [
-   "detienen",
-   "general",
-   "mazatlan"
-  ],
-  "video": "https://youtube.com/shorts/IEOg_K_aL1A"
- },
- {
   "cuando": "2026-12-06T20:02:50-08:00",
   "origen": "franja-noche",
   "titulo": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
@@ -180,5 +168,30 @@
    "supremo"
   ],
   "video": "https://youtube.com/shorts/CS9fcdBZPok"
+ },
+ {
+  "cuando": "2026-12-09T15:02:59-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Claudia Sheinbaum acuerda lanzar IMMEX 4.0 en medio de controversia por IVA a maquiladoras",
+  "link": "https://elceo.com/politica/claudia-sheinbaum-acuerda-lanzar-immex-4-0-en-medio-de-controversia-por-iva-a-maquiladoras/",
+  "entidades": [
+   "claudia",
+   "immex",
+   "iva",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/ebKi4g4sOMc"
+ },
+ {
+  "cuando": "2026-12-09T15:02:59-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+  "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "federal",
+   "reserve",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/ebKi4g4sOMc"
  }
 ]

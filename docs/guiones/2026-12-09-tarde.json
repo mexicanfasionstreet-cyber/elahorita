@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 192,
+ "segundos_estimados": 71.1,
+ "historias": [
+  {
+   "titulo": "Claudia Sheinbaum acuerda lanzar IMMEX 4.0 en medio de controversia por IVA a maquiladoras",
+   "link": "https://elceo.com/politica/claudia-sheinbaum-acuerda-lanzar-immex-4-0-en-medio-de-controversia-por-iva-a-maquiladoras/",
+   "seccion": "economia",
+   "medios": 4,
+   "score": 81.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg/1280px-18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Ricardo Stuckert/PR",
+    "pagina": "https://commons.wikimedia.org/wiki/File:18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg",
+    "credito": "Ricardo Stuckert/PR (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "18.04.2026_-_Almoço_oferecido_pelo_Presidente_da_República_da_Colômbia_-_55215500425.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_33.jpg/1280px-Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_33.jpg",
+    "credito": "Diego Delso (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_33.jpg",
+    "termino": "Palacio Nacional"
+   }
+  },
+  {
+   "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "seccion": "economia",
+   "medios": 3,
+   "score": 77.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Official_portrait_of_Kevin_M._Warsh_%28cropped%29.jpg/1280px-Official_portrait_of_Kevin_M._Warsh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Federalreserve",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Kevin_M._Warsh_(cropped).jpg",
+    "credito": "Federalreserve (Public domain), Wikimedia Commons",
+    "termino": "Kevin Warsh",
+    "archivo": "Official_portrait_of_Kevin_M._Warsh_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum acuerda IMMEX 4.0 en medio de la disputa por el IVA a maquiladoras",
+  "gancho": "Sheinbaum destraba el IMMEX 4.0 mientras las maquiladoras siguen peleando el doble cobro de IVA.",
+  "gancho_pantalla": "IMMEX 4.0 Y EL IVA",
+  "notas": [
+   {
+    "kicker": "ECONOMIA",
+    "pantalla": "Sheinbaum acuerda el lanzamiento de IMMEX 4.0",
+    "texto": "Claudia Sheinbaum acordó el lanzamiento del programa IMMEX 4.0. Lo anunció en X, tras una reunión en Palacio Nacional con integrantes de la Concamin y representantes de varios sectores de la economía. El objetivo, dijo, es simplificar y modernizar las operaciones de comercio exterior de la industria manufacturera. El IMMEX permite importar temporalmente materias primas, maquinaria e insumos para transformarlos en México y luego exportar el producto terminado, con ciertos beneficios fiscales. El anuncio llega en medio de la controversia por el doble cobro de IVA a las maquiladoras.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "Acuerdo en Palacio Nacional",
+     "SCJN avaló el 7 de diciembre",
+     "Dos cobros de IVA"
+    ]
+   },
+   {
+    "kicker": "ECONOMIA",
+    "pantalla": "La Fed sube las tasas en Estados Unidos",
+    "texto": "La Reserva Federal de Estados Unidos subió las tasas de interés a un rango de entre 4 y 4.25 por ciento, y advirtió que probablemente vienen más aumentos. El presidente de la Fed, Kevin Warsh, dijo que el banco central va en serio con bajar la inflación: “Necesitábamos más acción, por eso votamos unánimemente por subir las tasas”. Los precios subieron 3.8 por ciento en el año a octubre, casi el doble de la meta de 2 por ciento.",
+    "foto": "Kevin Warsh",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Tasas de 4% a 4.25%",
+     "Inflación de 3.8% anual",
+     "Dos o tres alzas más"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

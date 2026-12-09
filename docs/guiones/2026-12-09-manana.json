@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 74,
+ "segundos_estimados": 27.4,
+ "historias": [
+  {
+   "titulo": "El Supremo de España confirma la absolución de Alves tras condena por agresión sexual - AP News",
+   "link": "https://apnews.com/article/soccer-brazil-spain-dani-alves-ea388b5dd7349dc1fbbe97b916ab6135",
+   "seccion": "justicia",
+   "medios": 6,
+   "score": 93.9,
+   "sensible": "sexual_menores",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "El Supremo de España confirma la absolución de Dani Alves",
+  "gancho": "La condena por agresión sexual quedó sin efecto y ahora la decisión es definitiva.",
+  "gancho_pantalla": "ALVES ABSOLUCIÓN DEFINITIVA",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "El Supremo de España confirma la absolución de Alves",
+    "texto": "El Tribunal Supremo de España confirmó la absolución de Dani Alves, el futbolista que había sido condenado por agresión sexual. Con esta resolución, la absolución queda firme y la condena anterior se deja sin efecto. No se conocen más detalles sobre los argumentos de la resolución ni sobre los siguientes pasos del proceso.",
+    "foto": "Dani Alves",
+    "foto2": "Tribunal Supremo (España)",
+    "datos": [
+     "Absolución queda firme",
+     "Condena sin efecto",
+     "Decisión del Supremo"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos mañana."
+ }
+}

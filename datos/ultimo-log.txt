@@ -1,3 +1,19 @@
-2026-12-08 19:55 Tijuana · franja pendiente: ninguna
+2026-12-08 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (23.5 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 54
+
+1213 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+399 nuevas, 39222 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  144 historias desde 08 15:00
+    90.4 peso  19.5 · Doble Hoy No Circula 9 de diciembre: ¿qué autos no circulan por contin
+    85.0 peso  18.0 · Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra 
+    83.8 peso  21.5 · U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to C
+    79.8 peso  12.5 · Contingencia ambiental por ozono se mantiene en el Valle de México
+  tema sensible (sexual_menores): se pregunta

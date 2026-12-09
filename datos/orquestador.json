@@ -89,5 +89,66 @@
  },
  "resumen": "2026-12-07",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-08-noche",
+  "nombre": "noche",
+  "lote": "12082001",
+  "motivo": "sensible",
+  "publica_a": "2026-12-08T20:30:39-08:00",
+  "opciones": [
+   {
+    "titulo": "Doble Hoy No Circula 9 de diciembre: ¿qué autos no circulan por contingencia ambiental en CDMX y Edomex?",
+    "link": "https://24-horas.mx/cdmx/doble-hoy-no-circula-9-de-diciembre-que-autos-no-circulan-por-contingencia-ambiental-en-cdmx-y-edomex/",
+    "score": 90.4,
+    "medios": 5,
+    "peso": 19.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra de Luis de Llano",
+    "link": "https://lopezdoriga.com/nacional/defensa-de-sasha-sokol-denuncia-incumplimiento-de-sentencia-en-contra-de-luis-de-llano/",
+    "score": 85.0,
+    "medios": 5,
+    "peso": 18.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "score": 83.8,
+    "medios": 5,
+    "peso": 21.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Doble Hoy No Circula 9 de diciembre: ¿qué autos no circulan por contingencia ambiental en CDMX y Edomex?",
+    "link": "https://24-horas.mx/cdmx/doble-hoy-no-circula-9-de-diciembre-que-autos-no-circulan-por-contingencia-ambiental-en-cdmx-y-edomex/",
+    "score": 90.4,
+    "medios": 5,
+    "peso": 19.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "score": 83.8,
+    "medios": 5,
+    "peso": 21.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

@@ -1,0 +1,55 @@
+{
+ "origen": "nota_manual",
+ "tema": "garcia luna sentenciado",
+ "palabras": 84,
+ "segundos_estimados": 31.1,
+ "articulos_leidos": [],
+ "historias": [
+  {
+   "titulo": "Cole presume ratificación de sentencia contra García Luna",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUk0wdWNtUlBPcUFrMTFNTGpORVRMeDdNUUlfUndoaXhPS3dzb09uVXRxNEs2Skw0enliTUUyV1FkVlo1TU5CS2RQY1ZTVGZuSGRiSnVwYVczVFBydW01RTJJS1dUWnJuaDgyRWdiQU5XdTRSdWZCRnhGSk1nR0dnSmxDbUVVVUdaUkY0dEgwVzEwU1FNczBkNFBRZlRpQWdZVHRoZTctblY4Y3AycUVhN0FGUGZVeGt3bDRnb3pFMGk4SG5RemhIUjhjYl9hc3UtQ2w1VzBnaFRCVGdGdGfSAfIBQVVfeXFMTUw4d09WaGlpYXlDTjR1WXBwd0lRQ3M3UGR3emFwRFpaM2R4LXpSMGtCSkIxRGxUZEJwU2o3WW1zOHZDTE1aTkZLbDVlOEtHc2hPMVBQNmFmdDdpeV9tSHZrUkJYMU9nNlFuaU1mVU45U3ljdWx4R0p4TWQycGFnSmhWQTRBVkFURUs3LWdqa1BhYi1rc1p1UzVjZVhpRzBKWFBXeXhYd2dwOVBxcENvZGotTHlfTUc3eU5pSEY2YnpJVDRzS3FDWXJyT09GYWVmekd1blVsdUdISnBNYzZHLWhSNEo2S1ByS1h4Wk9zdHRvX0E?oc=5",
+   "seccion": "justicia",
+   "sensible": "",
+   "medios": 100,
+   "score": 0,
+   "region": "mx",
+   "horas": 5.0,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Genaro_Garc%C3%ADa_Luna_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Embajada de Estados Unidos en México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Genaro_Garc%C3%ADa_Luna_2.jpg",
+    "credito": "Embajada de Estados Unidos en México (Public domain), Wikimedia Commons",
+    "termino": "Genaro García Luna",
+    "archivo": "Genaro_García_Luna_2.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Presidente_Felipe_Calderon_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Unknown author Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Presidente_Felipe_Calderon_(cropped).jpg",
+    "credito": "Unknown author Unknown author (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Felipe Calderón",
+    "archivo": "Presidente_Felipe_Calderon_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "García Luna: ratifican su sentencia en Estados Unidos",
+  "gancho": "La condena de Genaro García Luna vuelve a quedar firme, ahora en una corte de apelaciones de Estados Unidos.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "La sentencia contra Genaro García Luna fue ratificada por una corte de apelaciones de Estados Unidos. Así lo presumió el gobierno de México, que celebró la decisión. La ratificación significa que su condena se mantiene tal como estaba. No se conocen más detalles sobre los argumentos de la corte ni sobre los siguientes pasos del caso.",
+    "foto": "Genaro García Luna",
+    "datos": [
+     "Sentencia ratificada en EU"
+    ],
+    "pantalla": "Ratifican sentencia contra García Luna en EU",
+    "foto2": "Felipe Calderón"
+   }
+  ],
+  "cierre": "Esto es El Ahorita; nos vemos en el siguiente.",
+  "gancho_pantalla": "GARCÍA LUNA SENTENCIA FIRME"
+ }
+}

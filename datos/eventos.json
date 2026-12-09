@@ -1,16 +1,4 @@
 {
- "2026-11-20": [
-  {
-   "hora": "20:01",
-   "tipo": "voz_respaldo",
-   "texto": "[Errno 104] Connection reset by peer"
-  },
-  {
-   "hora": "23:41",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  }
- ],
  "2026-11-21": [
   {
    "hora": "05:01",
@@ -161,6 +149,13 @@
    "hora": "11:32",
    "tipo": "fallo",
    "texto": "nota.py: listo: https://youtube.com/shorts/LGXYW-AViIo"
+  }
+ ],
+ "2026-12-08": [
+  {
+   "hora": "17:26",
+   "tipo": "nota_corta",
+   "texto": "garcia luna sentenciado (84 palabras)"
   }
  ]
 }

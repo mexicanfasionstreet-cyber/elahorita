@@ -1,3 +1,38 @@
-2026-12-08 17:21 Tijuana · franja pendiente: ninguna
-sin novedades
-sin novedades
+2026-12-08 17:25 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "nota_manual",
+  "texto": "garcia luna sentenciado"
+ }
+]
+  nota a mano: garcia luna sentenciado
+  $ garcia luna sentenciado
+  (52.0 s)
+-portada.jpg
+duracion: 29.9 s
+  100 resultados · 1 historias · claves: garcia, luna, sentenciado
+   100% · 100 medio(s) · Cole presume ratificación de sentencia contra García Luna
+  historia: Cole presume ratificación de sentencia contra García Luna (100%, 100 medios)
+  intento 1: 0 palabras · https://www.eluniversal.com.mx/mundo/cole-presume-ratificacion-de-sent
+  intento 2: 0 palabras · https://www.jornada.com.mx/noticia/2026/12/08/mundo/terry-cole-directo
+  intento 3: 0 palabras · https://www.nmas.com.mx/internacional/eua-confirma-sentencia-contra-ge
+  intento 4: 0 palabras · https://www.sopitas.com/noticias/genaro-garcia-luna-confirman-condena-
+  intento 5: 0 palabras · https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3Q2dHhSWVFBVTRXa
+  intento 6: 0 palabras · https://oem.com.mx/elsoldemexico/mexico/corte-de-apelaciones-de-nueva-
+  aviso: ningun articulo se dejo leer; el guion saldra con lo justo
+  foto nota 1: Genaro García Luna -> Embajada de Estados Unidos en México (Public domain), Wikimedia Commons
+  foto2 nota 1: Felipe Calderón -> Unknown author Unknown author (CC BY-SA 4.0), Wikimedia Commons
+
+--- GUION · 84 palabras ~ 31 s · JUSTICIA · mx ---
+TITULO YOUTUBE: García Luna: ratifican su sentencia en Estados Unidos
+GANCHO: La condena de Genaro García Luna vuelve a quedar firme, ahora en una corte de apelaciones de Estados Unidos.
+
+[JUSTICIA] La sentencia contra Genaro García Luna fue ratificada por una corte de apelaciones de Estados Unidos. Así lo presumió el gobierno de México, que celebró la decisión. La ratificación significa que su condena se mantiene tal como estaba. No se conocen más detalles sobre los argumentos de la corte ni sobre los siguientes pasos del caso.
+
+CIERRE: Esto es El Ahorita; nos vemos en el siguiente.
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-08-1725-nota.json
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-08-1725-nota.mp4
+  corta (84 palabras): no se sube; se pregunta en el chat
+

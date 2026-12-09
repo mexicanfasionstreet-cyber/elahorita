@@ -173,6 +173,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12091202": {
+   "n1": {
+    "titulo": "El Supremo de España confirma la absolución de Alves tras condena por agresión sexual - AP News",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd2JkNEstWEJQS1ZhR3JCUVp2ZlVOM19ueGRfa0dPNXctZWFTOExuV0RCWGUwSTNYR3c1MFRzalMtQ0lWcWRSM2hZMGZSRmJFMnk3aW85QW15SElwbHpxd3V3N29NWV92VFhRNlNmd2NrUzR0OWpvUmIxMTBEdnE3ckduYWZ4aVpIRkltcWJDLU5iblVI?oc=5",
+    "score": 94.1,
+    "medios": 6,
+    "peso": 25.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n2": {
+    "titulo": "CAMe mantiene fase 1 de contingencia ambiental en Edomex y CDMX por más de 40 horas; así queda el DOBLE Hoy No Circula",
+    "link": "https://24-horas.mx/cdmx/contingencia-ambiental-doble-hoy-no-circula-diciembre-came/",
+    "score": 81.3,
+    "medios": 4,
+    "peso": 15.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n3": {
+    "titulo": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "score": 75.0,
+    "medios": 3,
+    "peso": 13.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
+ },
+ "ultimo_lote": {
+  "id": "12091202",
+  "cuando": "2026-12-09T12:02:25-08:00",
+  "opciones": 3
  }
 }

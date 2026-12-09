@@ -1,3 +1,20 @@
-2026-12-09 11:55 Tijuana · franja pendiente: ninguna
+2026-12-09 12:01 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (32.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 39
+  ! CNN es: HTTPError: HTTP Error 429: Too Many Requests
+
+1176 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+603 nuevas, 40407 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  214 historias desde 09 05:00
+    94.1 peso  25.5 · El Supremo de España confirma la absolución de Alves tras condena por 
+    81.3 peso  15.0 · CAMe mantiene fase 1 de contingencia ambiental en Edomex y CDMX por má
+    75.0 peso  13.5 · Israel's Eisenkot expands coalition ahead of vote as deal agreed with 
+    74.2 peso  10.0 · La Reserva Federal sube los tipos un cuarto de punto pese a las presio
+  tema sensible (sexual_menores): se pregunta

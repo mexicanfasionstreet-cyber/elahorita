@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-06T23:01:15+00:00",
-  "archivo": "mazatlánpanorámica.jpg",
-  "termino": "Mazatlán"
- },
- {
   "cuando": "2026-12-06T23:01:17+00:00",
   "archivo": "secretaría_de_seguridad_y_protección_ciudadana_(sspc)_san_luis_potosi_dodge_charger.jpg",
   "termino": "Secretaría de Seguridad y Protección Ciudadana"
@@ -188,5 +183,25 @@
   "cuando": "2026-12-10T20:01:11+00:00",
   "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_13.jpg",
   "termino": "Palacio Nacional"
+ },
+ {
+  "cuando": "2026-12-10T23:01:15+00:00",
+  "archivo": "gadi_aizenkot_1978.jpg",
+  "termino": "Gadi Eisenkot"
+ },
+ {
+  "cuando": "2026-12-10T23:01:15+00:00",
+  "archivo": "israeli_legislative_election_2019_ballots_(4).jpg",
+  "termino": "Knéset"
+ },
+ {
+  "cuando": "2026-12-10T23:01:16+00:00",
+  "archivo": "tucanes_de_tijuana.jpg",
+  "termino": "Los Tucanes de Tijuana"
+ },
+ {
+  "cuando": "2026-12-10T23:01:16+00:00",
+  "archivo": "panoramica_paseo_del_rio.jpg",
+  "termino": "Tijuana"
  }
 ]

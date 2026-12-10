@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-07T12:05:23-08:00",
-  "origen": "franja-manana",
-  "titulo": "Liga MX: Definidos los horarios para la final del Apertura 2026 entre Chivas y Cruz Azul",
-  "link": "https://lopezdoriga.com/deportes/liga-mx-definidos-los-horarios-para-la-final-del-apertura-2026-entre-chivas-y-cruz-azul/",
-  "entidades": [
-   "apertura",
-   "azul",
-   "chivas",
-   "cruz",
-   "definidos",
-   "liga",
-   "mx"
-  ],
-  "video": "https://youtube.com/shorts/uR35tlRx3q0"
- },
- {
-  "cuando": "2026-12-07T12:05:23-08:00",
-  "origen": "franja-manana",
-  "titulo": "El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general del 10,5% para 2027",
-  "link": "https://elpais.com/mexico/2026-12-07/el-gobierno-anuncia-un-aumento-del-salario-minimo-del-105-para-2027.html",
-  "entidades": [
-   "gobierno",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/uR35tlRx3q0"
- },
- {
   "cuando": "2026-12-07T15:03:21-08:00",
   "origen": "franja-tarde",
   "titulo": "Activan contingencia ambiental por ozono en el Valle de México",
@@ -228,5 +201,33 @@
    "sheinbaum"
   ],
   "video": "https://youtube.com/shorts/xKrjwO-o8JQ"
+ },
+ {
+  "cuando": "2026-12-10T15:03:05-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
+  "link": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "eisenkot",
+   "gadi",
+   "israel",
+   "netanyahu",
+   "parlamento"
+  ],
+  "video": "https://youtube.com/shorts/7MBsU_r_7TY"
+ },
+ {
+  "cuando": "2026-12-10T15:03:05-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Localizan con vida a hijo de David Servín, percusionista de Los Tucanes de Tijuana",
+  "link": "https://zetatijuana.com/2026/12/localizan-con-vida-a-hijo-de-david-servin-percusionista-de-los-tucanes-de-tijuana/",
+  "entidades": [
+   "david",
+   "localizan",
+   "servin",
+   "tijuana",
+   "tucanes"
+  ],
+  "video": "https://youtube.com/shorts/7MBsU_r_7TY"
  }
 ]

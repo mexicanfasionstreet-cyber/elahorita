@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 178,
+ "segundos_estimados": 65.9,
+ "historias": [
+  {
+   "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
+   "link": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 9,
+   "score": 98.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gadi_Aizenkot_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "IDF Spokesperson's Unit photographer",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Aizenkot_1978.jpg",
+    "credito": "IDF Spokesperson's Unit photographer (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Aizenkot_1978.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Israeli_legislative_election_2019_ballots_%284%29.jpg/1280px-Israeli_legislative_election_2019_ballots_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Laliv g",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Israeli_legislative_election_2019_ballots_(4).jpg",
+    "credito": "Laliv g (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Knéset",
+    "archivo": "Israeli_legislative_election_2019_ballots_(4).jpg"
+   }
+  },
+  {
+   "titulo": "Localizan con vida a hijo de David Servín, percusionista de Los Tucanes de Tijuana",
+   "link": "https://zetatijuana.com/2026/12/localizan-con-vida-a-hijo-de-david-servin-percusionista-de-los-tucanes-de-tijuana/",
+   "seccion": "seguridad",
+   "medios": 5,
+   "score": 88.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tucanes_de_Tijuana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Lunchbox LP",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tucanes_de_Tijuana.jpg",
+    "credito": "Lunchbox LP (CC BY 2.0), Wikimedia Commons",
+    "termino": "Los Tucanes de Tijuana",
+    "archivo": "Tucanes_de_Tijuana.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Panoramica_Paseo_Del_Rio.jpg/1280px-Panoramica_Paseo_Del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Urbaner44",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panoramica_Paseo_Del_Rio.jpg",
+    "credito": "Urbaner44 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Tijuana",
+    "archivo": "Panoramica_Paseo_Del_Rio.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Gadi Eisenkot jura como primer ministro de Israel y releva a Netanyahu",
+  "gancho": "Israel tiene nuevo primer ministro y Netanyahu ya no estaba en la sala cuando se confirmó la votación.",
+  "gancho_pantalla": "ISRAEL CAMBIA DE GOBIERNO",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Eisenkot jura como primer ministro de Israel",
+    "texto": "Gadi Eisenkot, exjefe del Ejército israelí, juró este jueves como primer ministro de Israel. La Knéset aprobó su gobierno en minoría con 58 votos a favor, 50 en contra, 11 abstenciones y una ausencia. El resultado pone fin al mandato de Benjamin Netanyahu, quien regresó al poder en diciembre de 2022. Eisenkot, de 66 años, encabezará una coalición de partidos de derecha, centro e izquierda, junto con el Judaísmo Unido de la Torá.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Knéset",
+    "datos": [
+     "58 votos a favor",
+     "Gobierno en minoría",
+     "Comisión por el 7 de octubre"
+    ]
+   },
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Localizan con vida al hijo de David Servín",
+    "texto": "Francisco Ramón Servín Alcocer, de 41 años, hijo del percusionista de Los Tucanes de Tijuana, David Servín, fue localizado con vida. La agrupación informó en un comunicado que ya está en su casa, sano y salvo, con su familia. Sus familiares habían denunciado su desaparición ante la Fiscalía General del Estado. Fue visto por última vez la noche del martes 8 de diciembre, en el bulevar Abelardo L. Rodríguez, en la Zona Río, a bordo de su vehículo.",
+    "foto": "Los Tucanes de Tijuana",
+    "foto2": "Tijuana",
+    "datos": [
+     "41 años",
+     "Visto el 8 de diciembre",
+     "Ya está con su familia"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

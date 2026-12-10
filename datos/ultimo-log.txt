@@ -1,3 +1,80 @@
-2026-12-10 04:55 Tijuana · franja pendiente: ninguna
+2026-12-10 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (21.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 53
+
+1245 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+584 nuevas, 41757 en 30 dias)
+
+  secciones revisadas con IA: 3 cambio(s)
+  260 historias desde 09 20:00
+    80.1 peso  13.5 · Jensen Huang to be paid $1 a year after Nvidia reinstatement
+    78.9 peso  17.0 · Israeli parliament expected to approve new government with Eisenkot re
+    78.0 peso  20.0 · Tribunal Supremo de España confirma la absolución de Alves tras conden
+    76.1 peso  12.0 · FBI Director Kash Patel made unannounced Russia visit, US confirms
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-madrugada.json --link https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing --previo Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028 --link https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss --previo  --reserva https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss --reserva https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbjlLVGVDdENJZ1BJWl95YXdZZl9WSHlqZjBONVhoVk5vYmJGU3VNRDRaTXVSMjNzc3ZsVHFJdnViamVTNEhKM0FwVVpPOFFIbmI4aGtHSkdLYXp4QmUxYllvRGxIZEZBdHFTdmV4M0VzeUJkdDRpSEJkb2lJZ3pIVUs2cnNyTUJPb1RvM182d2x4Vy1FVWNUbFc2b0VwdWx6bmI1dXY4dm1xWFcxOEFuT0dNTktBTE1RMGxsaTFHa0RfVlR1SlZmT2VNb1FyTHYyZElfZG93MnR1UVRuVmdPWENydG1TNVNvZ3BNYlZNMGjSAYQCQVVfeXFMTVpGS3RVZXpDY0dqbkhSMWR1VHE1cDBGQVk1RzhJWGRxbXhGOFlGa0JzODBEOUZvcDN1WlNjcUhVTUpHZWtqQXlPZnZudWF3NWRucXRvVVVraWYxR2I0bjNFUHhKSTVPQnQyVXVXSklLZmpKb19kYmtDV1ZsdkVvYXBfV0pUZDRXVWhKRzF2cXgtVDdBQ2lqOUFmQUlSZFk2ejl5YlpjSUVkODJ3ZkYxaGZKN1V6bzdjRXRoTms4YkpIOHpMQ0plMDlWa0t4TXNQU29nSDFCSUZaS1hfTjlHSEFwdEFtSkgxUUZZb1NaaGNMRGJLcnRoSUoxNmI4cnZfcWdOaEk?oc=5
+  (14.3 s)
+uardian.com/technology/2026/dec/09/jensen-hu
+  material nota 2: 485 palabras de https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 187 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Nvidia paga 1 dólar a Jensen Huang y su CFO recibe bono de 15 millones
+GANCHO: Nvidia le paga un dólar al año a su CEO, pero a otros ejecutivos les suelta millones por manejar el escándalo.
+
+[ECONOMIA] Nvidia le fijó a Jensen Huang un salario de un dólar al año. También renunció a acciones sin consolidar por 189 millones de dólares y no cobrará bonos hasta enero de 2028. Antes ganaba un millón y medio de salario y su compensación total de 2025 fue de 49.9 millones. La empresa lo reveló en un reporte trimestral retrasado ante el regulador de valores de Estados Unidos. Ahí también reconoció debilidades materiales en sus controles internos y dijo que revisa entregas de productos controlados en Taiwán.
+
+[MUNDO] El parlamento de Israel votaría este jueves un nuevo gobierno que pondría a Gadi Eisenkot como primer ministro en lugar de Benjamin Netanyahu. Eisenkot es ex jefe militar y líder de un partido de centro derecha. Su coalición tiene 54 de los 120 escaños tras un acuerdo de última hora con un partido judío ultraortodoxo. Los dos partidos árabes, que no están en la coalición, votarían a favor o se abstendrían.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Jensen Huang to be paid $1 a year after Nvidia reinstatement (4 medios)
+  fuente: Israeli parliament expected to approve new government with Eisenkot re (4 medios)
+  foto nota 1: Jensen Huang -> Coolcaesar (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Nvidia -> Berkut (CC BY-SA 3.0), Wikimedia Commons
+  foto nota 2: Gadi Eisenkot -> Zachi Evenor (CC BY 2.0), Wikimedia Commons
+  foto2 nota 2: Knéset -> איציק אדרי-Itzik Edri (CC BY 2.5), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-madrugada.json
+  (12.9 s)
+guion 2026-12-10-madrugada.json · 187 palabras · proveedor elevenlabs
+
+  gancho     7.36 s  [elevenlabs]  21 palabras con tiempo  Nvidia le paga un dólar al año a su CEO, per…
+  nota1     34.24 s  [elevenlabs]  86 palabras con tiempo  Nvidia le fijó a Jensen Huang un salario de …
+  nota2     26.80 s  [elevenlabs]  71 palabras con tiempo  El parlamento de Israel votaría este jueves …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 72.64 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-10-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-madrugada.json
+  (106.2 s)
+  diapositiva 00-gancho.png · tomas: principal(7.6)
+  diapositiva 01-nota1.png · tomas: principal(3.4) limpia(3.4) dato(4.4) dato(3.0) principal(4.1) limpia(4.1) foto2(4.1) principal(4.1) limpia(4.1)
+  diapositiva 02-nota2.png · tomas: principal(4.7) limpia(4.7) foto2(4.7) dato(3.0) principal(5.0) limpia(5.0)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 179 estados · 1090 cuadros · 72.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-10-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-madrugada-portada.jpg
+duracion: 72.7 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-madrugada.mp4
+  titulo: Nvidia paga 1 dólar a Jensen Huang y su CFO recibe bono de 15 millones
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/tCuJ-QHRcOw
+

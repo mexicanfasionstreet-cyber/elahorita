@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-07T05:02:23-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Chivas a la final del Apertura 2026; enfrentará a Cruz Azul",
-  "link": "https://lopezdoriga.com/deportes/chivas-a-la-final-del-apertura-2026-enfrentara-a-cruz-azul/",
-  "entidades": [
-   "apertura",
-   "azul",
-   "chivas",
-   "cruz"
-  ],
-  "video": "https://youtube.com/shorts/IAnR_HDAKHY"
- },
- {
   "cuando": "2026-12-07T12:05:23-08:00",
   "origen": "franja-manana",
   "titulo": "Liga MX: Definidos los horarios para la final del Apertura 2026 entre Chivas y Cruz Azul",
@@ -204,5 +191,30 @@
    "nvidia"
   ],
   "video": "https://youtube.com/shorts/_FrVow7MyLk"
+ },
+ {
+  "cuando": "2026-12-10T05:03:28-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
+  "link": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+  "entidades": [
+   "huang",
+   "jensen",
+   "nvidia"
+  ],
+  "video": "https://youtube.com/shorts/tCuJ-QHRcOw"
+ },
+ {
+  "cuando": "2026-12-10T05:03:28-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+  "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "eisenkot",
+   "israeli",
+   "netanyahu",
+   "pm"
+  ],
+  "video": "https://youtube.com/shorts/tCuJ-QHRcOw"
  }
 ]

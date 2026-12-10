@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-06T13:01:12+00:00",
-  "archivo": "fort_hood_exchange_(24374999350).jpg",
-  "termino": "Fort Hood"
- },
- {
-  "cuando": "2026-12-06T13:01:12+00:00",
-  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-06T20:01:10+00:00",
   "archivo": "xóchitl_gálvez_mayo_2024_(cropped).jpg",
   "termino": "Xóchitl Gálvez"
@@ -183,5 +173,25 @@
   "cuando": "2026-12-10T04:01:12+00:00",
   "archivo": "2788-2888_san_tomas_expwy.jpg",
   "termino": "Nvidia"
+ },
+ {
+  "cuando": "2026-12-10T13:01:25+00:00",
+  "archivo": "2484_berryessa_road.jpg",
+  "termino": "Jensen Huang"
+ },
+ {
+  "cuando": "2026-12-10T13:01:26+00:00",
+  "archivo": "6600gt_gpu.jpg",
+  "termino": "Nvidia"
+ },
+ {
+  "cuando": "2026-12-10T13:01:26+00:00",
+  "archivo": "gadi-eizenkot-at-combat-engineering-memorial-2016.jpg",
+  "termino": "Gadi Eisenkot"
+ },
+ {
+  "cuando": "2026-12-10T13:01:27+00:00",
+  "archivo": "pikiwiki_israel_7260_knesset-room.jpg",
+  "termino": "Knéset"
  }
 ]

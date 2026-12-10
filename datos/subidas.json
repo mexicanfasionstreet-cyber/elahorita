@@ -1,26 +1,4 @@
 {
- "2026-12-03": [
-  {
-   "hora": "05:01",
-   "id": "FLhu5dgCIbM",
-   "titulo": "Detienen a la alcaldesa de Valle de Bravo por extorsión"
-  },
-  {
-   "hora": "12:03",
-   "id": "tgpeq7Tfktg",
-   "titulo": "Jensen Huang admite ante el Senado de EU contrabando de chips de Nvidia a China"
-  },
-  {
-   "hora": "15:02",
-   "id": "9UqQBnNI7Ow",
-   "titulo": "Morena pide expulsar a alcaldesa de Valle de Bravo detenida por extorsión"
-  },
-  {
-   "hora": "20:02",
-   "id": "nDXk7tRODLc",
-   "titulo": "Jensen Huang declara ante el Senado de EU por chips de Nvidia"
-  }
- ],
  "2026-12-04": [
   {
    "hora": "05:02",
@@ -151,6 +129,13 @@
    "hora": "20:03",
    "id": "_FrVow7MyLk",
    "titulo": "Nvidia baja a 1 dólar el salario de Jensen Huang hasta 2028"
+  }
+ ],
+ "2026-12-10": [
+  {
+   "hora": "05:03",
+   "id": "tCuJ-QHRcOw",
+   "titulo": "Nvidia paga 1 dólar a Jensen Huang y su CFO recibe bono de 15 millones"
   }
  ]
 }

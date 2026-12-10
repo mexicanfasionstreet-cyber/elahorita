@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
+   "link": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+   "seccion": "economia",
+   "medios": 4,
+   "score": 80.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2484_Berryessa_Road.jpg/1280px-2484_Berryessa_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Coolcaesar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2484_Berryessa_Road.jpg",
+    "credito": "Coolcaesar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "2484_Berryessa_Road.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/6600GT_GPU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Berkut",
+    "pagina": "https://commons.wikimedia.org/wiki/File:6600GT_GPU.jpg",
+    "credito": "Berkut (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Nvidia",
+    "archivo": "6600GT_GPU.jpg"
+   }
+  },
+  {
+   "titulo": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 78.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gadi-Eizenkot-at-Combat-Engineering-Memorial-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Zachi Evenor",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi-Eizenkot-at-Combat-Engineering-Memorial-2016.jpg",
+    "credito": "Zachi Evenor (CC BY 2.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi-Eizenkot-at-Combat-Engineering-Memorial-2016.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/PikiWiki_Israel_7260_Knesset-Room.jpg/1280px-PikiWiki_Israel_7260_Knesset-Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.5",
+    "autor": "איציק אדרי-Itzik Edri",
+    "pagina": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7260_Knesset-Room.jpg",
+    "credito": "איציק אדרי-Itzik Edri (CC BY 2.5), Wikimedia Commons",
+    "termino": "Knéset",
+    "archivo": "PikiWiki_Israel_7260_Knesset-Room.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Nvidia paga 1 dólar a Jensen Huang y su CFO recibe bono de 15 millones",
+  "gancho": "Nvidia le paga un dólar al año a su CEO, pero a otros ejecutivos les suelta millones por manejar el escándalo.",
+  "notas": [
+   {
+    "kicker": "ECONOMIA",
+    "texto": "Nvidia le fijó a Jensen Huang un salario de un dólar al año. También renunció a acciones sin consolidar por 189 millones de dólares y no cobrará bonos hasta enero de 2028. Antes ganaba un millón y medio de salario y su compensación total de 2025 fue de 49.9 millones. La empresa lo reveló en un reporte trimestral retrasado ante el regulador de valores de Estados Unidos. Ahí también reconoció debilidades materiales en sus controles internos y dijo que revisa entregas de productos controlados en Taiwán.",
+    "foto": "Jensen Huang",
+    "foto2": "Nvidia",
+    "datos": [
+     "Salario de 1 dólar al año",
+     "Renuncia a 189 millones",
+     "Sin bonos hasta 2028"
+    ],
+    "pantalla": "Nvidia paga un dólar al año a Jensen Huang"
+   },
+   {
+    "kicker": "MUNDO",
+    "texto": "El parlamento de Israel votaría este jueves un nuevo gobierno que pondría a Gadi Eisenkot como primer ministro en lugar de Benjamin Netanyahu. Eisenkot es ex jefe militar y líder de un partido de centro derecha. Su coalición tiene 54 de los 120 escaños tras un acuerdo de última hora con un partido judío ultraortodoxo. Los dos partidos árabes, que no están en la coalición, votarían a favor o se abstendrían.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Knéset",
+    "datos": [
+     "54 de 120 escaños",
+     "Votación este jueves",
+     "Netanyahu, el primer ministro más longevo de Israel"
+    ],
+    "pantalla": "Parlamento israelí votaría a Eisenkot como primer ministro"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "UN DÓLAR AL AÑO"
+ }
+}

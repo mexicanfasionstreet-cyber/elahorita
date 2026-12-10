@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 152,
+ "segundos_estimados": 56.3,
+ "historias": [
+  {
+   "titulo": "Sheinbaum responde a Marco Rubio: “No es cierto que la delincuencia controle territorios”",
+   "link": "https://elpais.com/mexico/2026-12-10/sheinbaum-responde-a-marco-rubio-no-es-cierto-que-la-delincuencia-controle-territorios.html",
+   "seccion": "politica",
+   "medios": 3,
+   "score": 74.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg/1280px-33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "President Bongbong Marcos / Presidential Communications Office",
+    "pagina": "https://commons.wikimedia.org/wiki/File:33rd_APEC_Economic_Leaders%27_Meeting_(APEC_China_2026)_group_photo.jpg",
+    "credito": "President Bongbong Marcos / Presidential Communications Office (Public domain), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "33rd_APEC_Economic_Leaders'_Meeting_(APEC_China_2026)_group_photo.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_13.jpg/1280px-Palacio_Nacional%2C_Sintra%2C_Portugal%2C_2019-05-25%2C_DD_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_13.jpg",
+    "credito": "Diego Delso (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_13.jpg",
+    "termino": "Palacio Nacional"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum responde a Marco Rubio por el control de los carteles",
+  "gancho": "Sheinbaum contesta a Rubio sin subir el tono y marca su línea roja.",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Sheinbaum niega control territorial de la delincuencia",
+    "texto": "La presidenta Claudia Sheinbaum respondió este jueves a Marco Rubio, secretario de Estado de Estados Unidos, quien dijo que en partes de México los carteles tienen más control que el Gobierno federal. Desde Palacio Nacional, Sheinbaum reconoció que el narcotráfico tiene mayor presencia en algunas regiones del país, pero rechazó que controle territorios por completo. “No es cierto que la delincuencia controle territorios”, zanjó en su conferencia matutina. La mandataria dijo que donde hay colusión entre una autoridad y el crimen organizado se actúa, y que hay coordinación con el Gobierno de Estados Unidos. La presión de Washington viene desde el inicio del segundo mandato de Trump y abarca migración y relación comercial. La línea roja para el Ejecutivo mexicano son las operaciones estadounidenses contra el crimen en territorio nacional.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "No es cierto que controle territorios",
+     "Mayor presencia en algunas regiones",
+     "Línea roja: operaciones de EU"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "SHEINBAUM CONTESTA A RUBIO"
+ }
+}

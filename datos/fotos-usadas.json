@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-06T20:01:10+00:00",
-  "archivo": "xóchitl_gálvez_mayo_2024_(cropped).jpg",
-  "termino": "Xóchitl Gálvez"
- },
- {
-  "cuando": "2026-12-06T20:01:10+00:00",
-  "archivo": "instituto_politecnico_nacional_-_panoramio.jpg",
-  "termino": "Instituto Politécnico Nacional"
- },
- {
-  "cuando": "2026-12-06T20:01:10+00:00",
-  "archivo": "chuck_schumer_official_photo.jpg",
-  "termino": "Chuck Schumer"
- },
- {
   "cuando": "2026-12-06T23:01:15+00:00",
   "archivo": "mazatlánpanorámica.jpg",
   "termino": "Mazatlán"
@@ -193,5 +178,15 @@
   "cuando": "2026-12-10T13:01:27+00:00",
   "archivo": "pikiwiki_israel_7260_knesset-room.jpg",
   "termino": "Knéset"
+ },
+ {
+  "cuando": "2026-12-10T20:01:10+00:00",
+  "archivo": "33rd_apec_economic_leaders'_meeting_(apec_china_2026)_group_photo.jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-10T20:01:11+00:00",
+  "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_13.jpg",
+  "termino": "Palacio Nacional"
  }
 ]

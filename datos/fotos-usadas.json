@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-05T23:01:15+00:00",
-  "archivo": "mount_mehdi_mud_volcano_in_balochistan_province_of_pakistan.jpg",
-  "termino": "Balochistán"
- },
- {
-  "cuando": "2026-12-05T23:01:17+00:00",
-  "archivo": "blue_hour_at_pakistan_monument.jpg",
-  "termino": "Pakistán"
- },
- {
-  "cuando": "2026-12-06T04:01:07+00:00",
-  "archivo": "ciudad_de_guatemala,_ca.jpg",
-  "termino": "Ciudad de Guatemala"
- },
- {
   "cuando": "2026-12-06T13:01:12+00:00",
   "archivo": "fort_hood_exchange_(24374999350).jpg",
   "termino": "Fort Hood"
@@ -178,5 +163,25 @@
   "cuando": "2026-12-09T23:01:11+00:00",
   "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-10T04:01:12+00:00",
+  "archivo": "palacio_municipal_(tlalpan)_2012-09-09_14-26-43.jpg",
+  "termino": "Tlalpan"
+ },
+ {
+  "cuando": "2026-12-10T04:01:12+00:00",
+  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
+  "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-10T04:01:12+00:00",
+  "archivo": "jensen_huang_stanford_2026-04-30_010_(cropped).jpg",
+  "termino": "Jensen Huang"
+ },
+ {
+  "cuando": "2026-12-10T04:01:12+00:00",
+  "archivo": "2788-2888_san_tomas_expwy.jpg",
+  "termino": "Nvidia"
  }
 ]

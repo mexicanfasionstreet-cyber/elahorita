@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 172,
+ "segundos_estimados": 63.7,
+ "historias": [
+  {
+   "titulo": "Prevalece la contingencia ambiental en el Valle de México",
+   "link": "https://lopezdoriga.com/nacional/prevalece-la-contingencia-ambiental-en-el-valle-de-mexico-tarde-09-12-2026/",
+   "seccion": "clima",
+   "medios": 5,
+   "score": 86.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Palacio_Municipal_%28Tlalpan%29_2012-09-09_14-26-43.jpg/1280px-Palacio_Municipal_%28Tlalpan%29_2012-09-09_14-26-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "rodrisar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Municipal_(Tlalpan)_2012-09-09_14-26-43.jpg",
+    "credito": "rodrisar (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Tlalpan",
+    "archivo": "Palacio_Municipal_(Tlalpan)_2012-09-09_14-26-43.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/1280px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "Catedral_Metropolitana_de_la_Ciudad_de_México_1.jpg"
+   }
+  },
+  {
+   "titulo": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
+   "link": "https://lopezdoriga.com/internacional/nvidia-reduce-el-salario-de-jensen-huang-a-1-dolar-hasta-enero-de-2028/",
+   "seccion": "economia",
+   "medios": 4,
+   "score": 82.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Anderseidesvik",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "credito": "Anderseidesvik (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Jensen Huang",
+    "archivo": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Coolcaesar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+    "credito": "Coolcaesar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nvidia",
+    "archivo": "2788-2888_San_Tomas_Expwy.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Nvidia baja a 1 dólar el salario de Jensen Huang hasta 2028",
+  "gancho": "Nvidia le paga un dólar al año a su director ejecutivo y no es un error.",
+  "gancho_pantalla": "UN DÓLAR AL AÑO",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "pantalla": "Sigue la contingencia ambiental en el Valle de México",
+    "texto": "La Fase I de contingencia ambiental por ozono sigue activa en la Zona Metropolitana del Valle de México. La CAMe reportó que el miércoles la calidad del aire pasó de Mala a Muy Mala, con 139 partes por billón de ozono en la estación Ajusco Medio, en Tlalpan. La causa es un sistema anticiclónico sobre la región central: estabilidad atmosférica, vientos débiles y radiación solar continua. Las autoridades prevén que la dispersión siga difícil y el próximo reporte se emite este miércoles a las 20:00 horas.",
+    "foto": "Tlalpan",
+    "foto2": "Ciudad de México",
+    "datos": [
+     "139 ppb de ozono",
+     "Estación Ajusco Medio, Tlalpan",
+     "Reporte a las 20:00 horas"
+    ]
+   },
+   {
+    "kicker": "ECONOMIA",
+    "pantalla": "Nvidia reduce el salario de Jensen Huang a 1 dólar",
+    "texto": "Nvidia redujo a 1 dólar el salario base anual de su director ejecutivo, Jensen Huang, hasta enero de 2028. Según el documento presentado ante la SEC, Huang aceptó no participar en incentivos en efectivo ni recibir nuevas acciones en marzo de 2027. La empresa otorgó 15 millones de dólares en acciones a su directora financiera, Colette Kress, y a otros directivos.",
+    "foto": "Jensen Huang",
+    "foto2": "Nvidia",
+    "datos": [
+     "Salario de 1 dólar hasta 2028",
+     "15 millones en acciones",
+     "Investigan SEC y Justicia"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

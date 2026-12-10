@@ -1,3 +1,80 @@
-2026-12-09 19:55 Tijuana · franja pendiente: ninguna
+2026-12-09 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (18.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 57
+
+1232 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+411 nuevas, 41173 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  170 historias desde 09 15:00
+    86.2 peso  19.5 · Prevalece la contingencia ambiental en el Valle de México
+    82.8 peso  15.0 · Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028
+    72.4 peso   8.0 · Obreros respaldan a Sheinbaum durante asamblea del IMSS
+    70.0 peso   6.5 · Suspenden contingencia ambiental en Edomex y CDMX tras más de 40 horas
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-noche.json --link https://lopezdoriga.com/nacional/prevalece-la-contingencia-ambiental-en-el-valle-de-mexico-tarde-09-12-2026/ --previo  --link https://lopezdoriga.com/internacional/nvidia-reduce-el-salario-de-jensen-huang-a-1-dolar-hasta-enero-de-2028/ --previo  --reserva https://amp.milenio.com/policia/obreros-respaldan-a-sheinbaum-durante-asamblea-del-imss --reserva https://24-horas.mx/cdmx/suspenden-contingencia-ambiental-en-edomex-y-cdmx-tras-mas-de-40-horas-de-restricciones/
+  (9.0 s)
+  material nota 1: 287 palabras de https://lopezdoriga.com/nacional/prevalece-la-contingencia-a
+  material nota 2: 301 palabras de https://lopezdoriga.com/internacional/nvidia-reduce-el-salar
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 172 palabras ~ 64 s ---
+
+TITULO YOUTUBE: Nvidia baja a 1 dólar el salario de Jensen Huang hasta 2028
+GANCHO: Nvidia le paga un dólar al año a su director ejecutivo y no es un error.
+
+[CLIMA] La Fase I de contingencia ambiental por ozono sigue activa en la Zona Metropolitana del Valle de México. La CAMe reportó que el miércoles la calidad del aire pasó de Mala a Muy Mala, con 139 partes por billón de ozono en la estación Ajusco Medio, en Tlalpan. La causa es un sistema anticiclónico sobre la región central: estabilidad atmosférica, vientos débiles y radiación solar continua. Las autoridades prevén que la dispersión siga difícil y el próximo reporte se emite este miércoles a las 20:00 horas.
+
+[ECONOMIA] Nvidia redujo a 1 dólar el salario base anual de su director ejecutivo, Jensen Huang, hasta enero de 2028. Según el documento presentado ante la SEC, Huang aceptó no participar en incentivos en efectivo ni recibir nuevas acciones en marzo de 2027. La empresa otorgó 15 millones de dólares en acciones a su directora financiera, Colette Kress, y a otros directivos.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Prevalece la contingencia ambiental en el Valle de México (5 medios)
+  fuente: Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028 (4 medios)
+  foto nota 1: Tlalpan -> rodrisar (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Ciudad de México -> ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Jensen Huang -> Anderseidesvik (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: Nvidia -> Coolcaesar (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-noche.json
+  (10.0 s)
+guion 2026-12-09-noche.json · 172 palabras · proveedor elevenlabs
+
+  gancho     5.12 s  [elevenlabs]  16 palabras con tiempo  Nvidia le paga un dólar al año a su director…
+  nota1     33.12 s  [elevenlabs]  86 palabras con tiempo  La Fase I de contingencia ambiental por ozon…
+  nota2     24.72 s  [elevenlabs]  61 palabras con tiempo  Nvidia redujo a 1 dólar el salario base anua…
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 67.28 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-09-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-09-noche.json
+  (103.6 s)
+  diapositiva 00-gancho.png · tomas: principal(5.4)
+  diapositiva 01-nota1.png · tomas: principal(3.9) limpia(3.9) foto2(3.9) dato(3.0) principal(4.2) limpia(4.2) foto2(4.2) principal(4.2) dato(2.0)
+  diapositiva 02-nota2.png · tomas: principal(2.2) dato(3.0) limpia(4.5) foto2(4.5) principal(4.5) dato(3.0) limpia(3.2)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 7 tomas
+  video cierre: 1 tomas
+subtitulos: 164 estados · 1009 cuadros · 67.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-09-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-noche-portada.jpg
+duracion: 67.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-09-noche.mp4
+  titulo: Nvidia baja a 1 dólar el salario de Jensen Huang hasta 2028
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/_FrVow7MyLk
+

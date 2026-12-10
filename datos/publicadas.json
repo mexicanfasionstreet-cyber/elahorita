@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-06T20:02:50-08:00",
-  "origen": "franja-noche",
-  "titulo": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-  "link": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-  "entidades": [
-   "eisenkot",
-   "gobierno",
-   "israel",
-   "netanyahu"
-  ],
-  "video": "https://youtube.com/shorts/BuZuirA-Ycc"
- },
- {
   "cuando": "2026-12-07T05:02:23-08:00",
   "origen": "franja-madrugada",
   "titulo": "Chivas a la final del Apertura 2026; enfrentará a Cruz Azul",
@@ -193,5 +180,29 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/ebKi4g4sOMc"
+ },
+ {
+  "cuando": "2026-12-09T20:03:07-08:00",
+  "origen": "franja-noche",
+  "titulo": "Prevalece la contingencia ambiental en el Valle de México",
+  "link": "https://lopezdoriga.com/nacional/prevalece-la-contingencia-ambiental-en-el-valle-de-mexico-tarde-09-12-2026/",
+  "entidades": [
+   "mexico",
+   "prevalece",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/_FrVow7MyLk"
+ },
+ {
+  "cuando": "2026-12-09T20:03:07-08:00",
+  "origen": "franja-noche",
+  "titulo": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
+  "link": "https://lopezdoriga.com/internacional/nvidia-reduce-el-salario-de-jensen-huang-a-1-dolar-hasta-enero-de-2028/",
+  "entidades": [
+   "huang",
+   "jensen",
+   "nvidia"
+  ],
+  "video": "https://youtube.com/shorts/_FrVow7MyLk"
  }
 ]

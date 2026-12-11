@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-08T05:03:02-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
-  "link": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
-  "entidades": [
-   "democrats",
-   "trump",
-   "ukraine"
-  ],
-  "video": "https://youtube.com/shorts/DXubPmYqsao"
- },
- {
   "cuando": "2026-12-08T12:03:17-08:00",
   "origen": "franja-manana",
   "titulo": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
@@ -243,5 +231,27 @@
    "netanyahu"
   ],
   "video": "https://youtube.com/shorts/quFE4NqiCws"
+ },
+ {
+  "cuando": "2026-12-11T12:03:16-08:00",
+  "origen": "franja-manana",
+  "titulo": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
+  "link": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "muere",
+   "punch"
+  ],
+  "video": "https://youtube.com/shorts/iJYHY3Q-wU8"
+ },
+ {
+  "cuando": "2026-12-11T12:03:16-08:00",
+  "origen": "franja-manana",
+  "titulo": "Mundial Femenil 2027: Así quedaron los grupos del torneo",
+  "link": "https://amp.milenio.com/futbol-internacional/mundial/mundial-femenil-2027-como-quedaron-los-grupos-del-torneo",
+  "entidades": [
+   "femenil",
+   "mundial"
+  ],
+  "video": "https://youtube.com/shorts/iJYHY3Q-wU8"
  }
 ]

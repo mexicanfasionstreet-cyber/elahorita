@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
+   "link": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
+   "seccion": "industria",
+   "medios": 7,
+   "score": 90.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ichikawa_montage.jpg/1280px-Ichikawa_montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "User:東京特許許可局 User:掬茶 User:Saigen Jiro User:市川市 くろふね User:麒麟坊",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ichikawa_montage.jpg",
+    "credito": "User:東京特許許可局 User:掬茶 User:Saigen Jiro User:市川市 くろふね User:麒麟坊 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ichikawa",
+    "archivo": "Ichikawa_montage.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/An%C3%A9mone_Japon%26fruits_2014.jpg/1280px-An%C3%A9mone_Japon%26fruits_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "JLPC",
+    "pagina": "https://commons.wikimedia.org/wiki/File:An%C3%A9mone_Japon%26fruits_2014.jpg",
+    "credito": "JLPC (CC BY-SA 3.0), Wikimedia Commons",
+    "archivo": "Anémone_Japon&fruits_2014.jpg",
+    "termino": "Japón"
+   }
+  },
+  {
+   "titulo": "Mundial Femenil 2027: Así quedaron los grupos del torneo",
+   "link": "https://amp.milenio.com/futbol-internacional/mundial/mundial-femenil-2027-como-quedaron-los-grupos-del-torneo",
+   "seccion": "deportes",
+   "medios": 4,
+   "score": 80.5,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Asamblea_condecor%C3%B3_la_selecci%C3%B3n_de_f%C3%BAtbol_Sub_17_por_su_clasificaci%C3%B3n_al_Campeonato_Mundial_de_M%C3%A9xico_%285791091176%29.jpg/1280px-Asamblea_condecor%C3%B3_la_selecci%C3%B3n_de_f%C3%BAtbol_Sub_17_por_su_clasificaci%C3%B3n_al_Campeonato_Mundial_de_M%C3%A9xico_%285791091176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Asamblea Nacional del Ecuador",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Asamblea_condecor%C3%B3_la_selecci%C3%B3n_de_f%C3%BAtbol_Sub_17_por_su_clasificaci%C3%B3n_al_Campeonato_Mundial_de_M%C3%A9xico_(5791091176).jpg",
+    "credito": "Asamblea Nacional del Ecuador (CC BY-SA 2.0), Wikimedia Commons",
+    "archivo": "Asamblea_condecoró_la_selección_de_fútbol_Sub_17_por_su_clasificación_al_Campeonato_Mundial_de_México_(5791091176).jpg",
+    "termino": "Selección de fútbol de México"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Punch, el mono viral del peluche, en un zoológico de Japón",
+  "gancho": "El monito que abrazaba un peluche como si fuera su mamá murió en Japón, y su zoológico ya dio a conocer la causa.",
+  "gancho_pantalla": "MURIÓ PUNCH, EL MONO VIRAL",
+  "notas": [
+   {
+    "kicker": "INDUSTRIA",
+    "pantalla": "Murió Punch, el mono viral del peluche",
+    "texto": "Murió Punch, el monito japonés que se hizo viral por cargar un peluche de orangután tras ser abandonado por su madre. Tenía un año y falleció el viernes en el hospital de animales del zoológico de Ichikawa, en la prefectura de Chiba, Japón. El zoológico informó que tenía poco apetito y que los análisis mostraron una infección intestinal llamada balantidiasis; su corazón se debilitó y no hubo señales de recuperación.",
+    "foto": "Ichikawa",
+    "foto2": "Japón",
+    "datos": [
+     "Un año de edad",
+     "Infección intestinal: balantidiasis",
+     "Peluche junto a sus restos"
+    ]
+   },
+   {
+    "kicker": "DEPORTES",
+    "pantalla": "México ya conoce su grupo para el Mundial Femenil 2027",
+    "texto": "Ya quedaron definidos los grupos del Mundial Femenil 2027, que se jugará en Brasil. La Selección Mexicana vuelve a una justa mundialista después de más de una década de ausencia y quedó en un grupo complicado con Japón como cabeza de serie, Países Bajos y Argelia. Brasil, la anfitriona, está en el Grupo A con Nueva Zelanda, Corea del Norte y la selección que salga del repechaje entre El Salvador y Austria. España, actual campeona, va en el Grupo C con Australia, Malaui y Argentina.",
+    "foto": "Brasil",
+    "foto2": "Selección de fútbol de México",
+    "datos": [
+     "Mundial en Brasil 2027",
+     "México con Japón y Países Bajos",
+     "Final el 25 de julio de 2027"
+    ]
+   }
+  ],
+  "cierre": "Esto fue El Ahorita. Nos vemos en el siguiente."
+ }
+}

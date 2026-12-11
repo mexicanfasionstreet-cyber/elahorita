@@ -1,3 +1,73 @@
-2026-12-10 19:55 Tijuana · franja pendiente: ninguna
+2026-12-10 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (20.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 67
+
+1224 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+384 nuevas, 43095 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  148 historias desde 10 15:00
+    77.4 peso  11.5 · Juan Pablo Newman es nombrado CEO de TelevisaUnivision
+    73.5 peso  10.0 · Senado condena agresión física contra Miguel Ángel Yunes Márquez
+    73.1 peso   9.5 · Reunión con la presidenta Claudia Sheinbaum sirvió para evaluar pendie
+    72.1 peso  24.0 · Un tribunal exonera 20 años después del ‘caso Wallace’ a los hermanos 
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-noche.json --link https://24-horas.mx/negocios/juan-pablo-newman-nuevo-ceo-televisaunivision/ --previo  --link https://www.milenio.com/videos/politica/condenan-agresion-senador-miguel-angel-yunes-marquez --previo  --reserva https://amp.milenio.com/politica/visita-claudia-sheinbaum-sirvio-evaluar-pendientes-hidalgo --reserva https://elpais.com/mexico/2026-12-10/un-tribunal-exonera-20-anos-despues-a-los-hermanos-castillo-y-a-cesar-freyre-del-caso-wallace.html
+  (11.3 s)
+-se
+aviso: la nota 1 tiene poco material (34 palabras); se quita
+aviso: la nota 2 tiene poco material (22 palabras); se quita
+  material nota 1: 244 palabras de https://amp.milenio.com/politica/visita-claudia-sheinbaum-si
+aviso: se usa la historia de reserva: Reunión con la presidenta Claudia Sheinbaum sirvió para eval
+--- GUION (ia) · 1 nota(s) · 188 palabras ~ 70 s ---
+
+TITULO YOUTUBE: Sheinbaum y Julio Menchaca revisan pendientes de Hidalgo
+GANCHO: El gobernador de Hidalgo salió de su reunión con la presidenta con una lista de pendientes y proyectos sobre la mesa.
+
+[POLÍTICA] El gobernador de Hidalgo, Julio Menchaca, se reunió con la presidenta Claudia Sheinbaum. Ahí revisaron los pendientes que la federación tiene con el estado. También hablaron de seguridad pública y de Protección Civil, para reforzar donde la entidad necesita más atención. Menchaca dijo que las cifras del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública muestran una reducción de la delincuencia en todo el país, e Hidalgo no es la excepción. En el encuentro se evaluaron los proyectos federales con sede en Hidalgo: el Polo de Desarrollo Económico para el Bienestar en Zapotlán, las Viviendas del Bienestar y el Tren México-Pachuca. El gobernador sumó una propuesta: un nuevo polo de desarrollo en Ciudad Sahagún. También informaron del avance del Polo del Bienestar en Zapotlán, donde ya arrancaron los trabajos, e insistieron en otras solicitudes para instalarse en el estado. Menchaca planteó albergar un nuevo polo tras el rechazo y la cancelación del Parque de Economía Circular en Tula.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Reunión con la presidenta Claudia Sheinbaum sirvió para evaluar pendie (2 medios)
+  foto nota 1: Claudia Sheinbaum -> The Biden White House (Public domain), Wikimedia Commons
+  foto2 nota 1: Pachuca de Soto -> Microstar (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-noche.json
+  (9.8 s)
+guion 2026-12-10-noche.json · 188 palabras · proveedor elevenlabs
+
+  gancho     6.56 s  [elevenlabs]  21 palabras con tiempo  El gobernador de Hidalgo salió de su reunión…
+  nota1     61.44 s  [elevenlabs]  158 palabras con tiempo  El gobernador de Hidalgo, Julio Menchaca, se…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 71.96 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-10-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-10-noche.json
+  (105.3 s)
+  diapositiva 00-gancho.png · tomas: principal(6.8)
+  diapositiva 01-nota1.png · tomas: principal(3.9) dato(3.0) limpia(4.6) foto2(4.6) principal(4.6) limpia(4.6) foto2(4.6) principal(4.6) limpia(4.6) foto2(4.6) dato(3.0) principal(3.8) limpia(3.8) foto2(3.8) principal(3.8)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 15 tomas
+  video cierre: 1 tomas
+subtitulos: 180 estados · 1079 cuadros · 72.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-10-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-noche-portada.jpg
+duracion: 72.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-10-noche.mp4
+  titulo: Sheinbaum y Julio Menchaca revisan pendientes de Hidalgo
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/_Q_4uJ5ocPg
+

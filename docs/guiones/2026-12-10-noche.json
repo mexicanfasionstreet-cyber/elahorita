@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 188,
+ "segundos_estimados": 69.6,
+ "historias": [
+  {
+   "titulo": "Reunión con la presidenta Claudia Sheinbaum sirvió para evaluar pendientes con Hidalgo, adelantó Julio Menchac",
+   "link": "https://amp.milenio.com/politica/visita-claudia-sheinbaum-sirvio-evaluar-pendientes-hidalgo",
+   "seccion": "politica",
+   "medios": 2,
+   "score": 73.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Biden_Sheinbuam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "The Biden White House",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Biden_Sheinbuam.jpg",
+    "credito": "The Biden White House (Public domain), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Biden_Sheinbuam.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Montaje_de_Pachuca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Microstar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Montaje_de_Pachuca.jpg",
+    "credito": "Microstar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Pachuca de Soto",
+    "archivo": "Montaje_de_Pachuca.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum y Julio Menchaca revisan pendientes de Hidalgo",
+  "gancho": "El gobernador de Hidalgo salió de su reunión con la presidenta con una lista de pendientes y proyectos sobre la mesa.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "El gobernador de Hidalgo, Julio Menchaca, se reunió con la presidenta Claudia Sheinbaum. Ahí revisaron los pendientes que la federación tiene con el estado. También hablaron de seguridad pública y de Protección Civil, para reforzar donde la entidad necesita más atención. Menchaca dijo que las cifras del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública muestran una reducción de la delincuencia en todo el país, e Hidalgo no es la excepción. En el encuentro se evaluaron los proyectos federales con sede en Hidalgo: el Polo de Desarrollo Económico para el Bienestar en Zapotlán, las Viviendas del Bienestar y el Tren México-Pachuca. El gobernador sumó una propuesta: un nuevo polo de desarrollo en Ciudad Sahagún. También informaron del avance del Polo del Bienestar en Zapotlán, donde ya arrancaron los trabajos, e insistieron en otras solicitudes para instalarse en el estado. Menchaca planteó albergar un nuevo polo tras el rechazo y la cancelación del Parque de Economía Circular en Tula.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Pachuca de Soto",
+    "datos": [
+     "Reunión con Sheinbaum",
+     "Tren México-Pachuca",
+     "Polo en Ciudad Sahagún"
+    ],
+    "pantalla": "Menchaca evalúa pendientes de Hidalgo con Sheinbaum"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "HIDALGO Y LA FEDERACIÓN"
+ }
+}

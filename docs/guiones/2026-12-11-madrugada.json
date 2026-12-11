@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 169,
+ "segundos_estimados": 62.6,
+ "historias": [
+  {
+   "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
+   "link": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 7,
+   "score": 92.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "credito": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Eisenkot_2_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Avi Ohayon",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "credito": "Avi Ohayon (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "Benjamin_Netanyahu,_February_2023.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel y saca a Netanyahu",
+  "gancho": "Israel cambia de primer ministro tras cuatro años turbulentos bajo Netanyahu y la coalición más diversa de su historia es la que lo hizo posible.",
+  "gancho_pantalla": "ISRAEL CAMBIA DE GOBIERNO",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Eisenkot llega al poder y saca a Netanyahu",
+    "texto": "Gadi Eisenkot es el nuevo primer ministro de Israel. Ya logró su primer objetivo: terminar con el gobierno de Benjamín Netanyahu, a quien durante la campaña llamó \"un antilíder\". Su coalición es la más diversa en la historia del país: reúne partidos laicos y ultraortodoxos, de izquierda, de centro y de derecha, y es una coalición minoritaria de partidos judíos apoyada por legisladores árabe-israelíes. Prometió proteger la democracia israelí y unificar a los israelíes tras cuatro años turbulentos bajo Netanyahu. Sus promesas apuntan a un cambio de enfoque hacia los conflictos regionales, con más énfasis en la diplomacia que en cambios drásticos sobre el terreno. La coalición está dividida en temas clave, como eliminar las exenciones del servicio militar obligatorio para los ultraortodoxos. Se mantuvo unida seis semanas por la determinación de sacar a Netanyahu.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Benjamín Netanyahu",
+    "datos": [
+     "Coalición más diversa de Israel",
+     "Apoyo de legisladores árabe-israelíes",
+     "Seis semanas unida para sacar a Netanyahu"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

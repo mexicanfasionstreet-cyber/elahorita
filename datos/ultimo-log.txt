@@ -1,3 +1,71 @@
-2026-12-11 04:57 Tijuana · franja pendiente: ninguna
+2026-12-11 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (19.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 64
+
+1234 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+563 nuevas, 43658 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  260 historias desde 10 20:00
+    92.0 peso  29.0 · Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría camb
+    87.8 peso  38.5 · El campeón defensor Cruz Azul remonta y vence 2-1 a Chivas en la ida d
+    66.9 peso   5.0 · Morena: ¿activo de Trump, pasivo de México?, escribe Marcela Gómez Zal
+    66.8 peso  12.0 · Muere ‘Punch’, el macaco de un zoo de Japón que se viralizó por no sep
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-madrugada.json --link https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss --previo  --link https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHV0dXlyaXE2VXlNN245MFZsQzJRa1oweDNMNURlcFdkS3NYNFhzZ01iQnhlSWJTWHFzQVBuWGt1eEdMZEhNUFBJZW90YThHTE51QmxtbXBVUDJwWWI5ano5T0FzemZDTk43UnFKRDREN3RQZjVJUmZwbXdvdkFLR2dzQlVLb2dvQTJ3UFNFN0c5RHhUUGp1NDg2dmhpdXFIOU1EMTE2YnI?oc=5 --previo  --reserva https://www.eluniversal.com.mx/opinion/marcela-gomez-zalce/morena-activo-de-trump-pasivo-de-mexico/ --reserva https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html
+  (12.9 s)
+  material nota 1: 475 palabras de https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=R
+  material nota 2: 0 palabras de https://apnews.com/article/liga-mx-apertura-final-cruz-azul-
+aviso: la nota 2 tiene poco material (23 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 169 palabras ~ 63 s ---
+
+TITULO YOUTUBE: Gadi Eisenkot es el nuevo primer ministro de Israel y saca a Netanyahu
+GANCHO: Israel cambia de primer ministro tras cuatro años turbulentos bajo Netanyahu y la coalición más diversa de su historia es la que lo hizo posible.
+
+[MUNDO] Gadi Eisenkot es el nuevo primer ministro de Israel. Ya logró su primer objetivo: terminar con el gobierno de Benjamín Netanyahu, a quien durante la campaña llamó "un antilíder". Su coalición es la más diversa en la historia del país: reúne partidos laicos y ultraortodoxos, de izquierda, de centro y de derecha, y es una coalición minoritaria de partidos judíos apoyada por legisladores árabe-israelíes. Prometió proteger la democracia israelí y unificar a los israelíes tras cuatro años turbulentos bajo Netanyahu. Sus promesas apuntan a un cambio de enfoque hacia los conflictos regionales, con más énfasis en la diplomacia que en cambios drásticos sobre el terreno. La coalición está dividida en temas clave, como eliminar las exenciones del servicio militar obligatorio para los ultraortodoxos. Se mantuvo unida seis semanas por la determinación de sacar a Netanyahu.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría camb (7 medios)
+  foto nota 1: Gadi Eisenkot -> יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Benjamín Netanyahu -> Avi Ohayon (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-madrugada.json
+  (11.2 s)
+guion 2026-12-11-madrugada.json · 169 palabras · proveedor elevenlabs
+
+  gancho     8.56 s  [elevenlabs]  25 palabras con tiempo  Israel cambia de primer ministro tras cuatro…
+  nota1     53.12 s  [elevenlabs]  135 palabras con tiempo  Gadi Eisenkot es el nuevo primer ministro de…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 65.56 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-11-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-madrugada.json
+  (82.9 s)
+  diapositiva 00-gancho.png · tomas: principal(8.8)
+  diapositiva 01-nota1.png · tomas: principal(3.9) limpia(3.9) foto2(3.9) dato(3.0) principal(4.4) limpia(4.4) dato(3.0) foto2(4.3) principal(4.3) limpia(4.3) foto2(4.3) principal(4.3) limpia(4.3) dato(1.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 161 estados · 983 cuadros · 65.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-11-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-madrugada-portada.jpg
+duracion: 65.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-madrugada.mp4
+  titulo: Gadi Eisenkot es el nuevo primer ministro de Israel y saca a Netanyahu
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/quFE4NqiCws
+

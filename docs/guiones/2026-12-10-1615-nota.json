@@ -1,0 +1,73 @@
+{
+ "origen": "nota_manual",
+ "tema": "NETANYAHU deja el poder",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "articulos_leidos": [
+  "https://grupomarmor.com.mx/2026/12/10/video-fin-de-una-era-en-israel-benjamin-netanyahu-deja-el-poder-tras-19-anos-y-gadi-eisenkot-alista-su-llegada-con-coalicion-fragil/",
+  "https://sonorapresente.com/2026/12/eisenkot-llega-al-poder-como-primer-ministro-de-israel-y-dej-d1478523ce/",
+  "https://www.busqueda.com.uy/internacional/benjamin-netanyahu-deja-el-poder-y-gadi-eisenkot-asume-como-nuevo-primer-ministro-israel-n5420381"
+ ],
+ "historias": [
+  {
+   "titulo": "Eisenkot se convierte en primer ministro y Netanyahu deja el poder, ¿qué sigue?",
+   "link": "https://grupomarmor.com.mx/2026/12/10/video-fin-de-una-era-en-israel-benjamin-netanyahu-deja-el-poder-tras-19-anos-y-gadi-eisenkot-alista-su-llegada-con-coalicion-fragil/",
+   "seccion": "mundo",
+   "sensible": "",
+   "medios": 42,
+   "score": 0,
+   "region": "mundo",
+   "horas": 3.5,
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2009_05_18_netanyahu_clinton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "State Department photo by Michael Gross",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2009_05_18_netanyahu_clinton.jpg",
+    "credito": "State Department photo by Michael Gross (Public domain), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "2009_05_18_netanyahu_clinton.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jerusalem_Menora_Knesset.JPG/1280px-Jerusalem_Menora_Knesset.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "fr:Utilisateur:Djampa",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jerusalem_Menora_Knesset.JPG",
+    "credito": "fr:Utilisateur:Djampa (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Knéset",
+    "archivo": "Jerusalem_Menora_Knesset.JPG"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Netanyahu deja el poder en Israel y Eisenkot es primer ministro",
+  "gancho": "Después de 19 años en el poder, Netanyahu entrega la oficina y promete pelear desde la oposición.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Benjamín Netanyahu recibió la notificación oficial para dejar su oficina en la Knéset, el Parlamento israelí. Acumuló 19 años en el poder a lo largo de distintos mandatos. Lo releva Gadi Eisenkot, exjefe del ejército, como decimoquinto primer ministro del país. La votación de confianza salió con 58 votos a favor, 50 en contra y 11 abstenciones. Eisenkot, de 66 años, juró el cargo poco después. Su carrera política es breve: no ocupó un escaño hasta 2022.",
+    "pantalla": "Netanyahu deja el cargo tras 19 años",
+    "foto": "Benjamín Netanyahu",
+    "foto2": "Knéset",
+    "datos": [
+     "19 años en el poder",
+     "58 votos a favor",
+     "66 años de Eisenkot"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "texto": "El Likud pasa a la oposición junto con sus socios de ultraderecha. Netanyahu ya advirtió que dará una lucha diaria contra lo que llamó un gobierno de izquierdas, malo y peligroso, y dijo que caerá mucho antes de lo que creen. La coalición de Eisenkot es amplia pero frágil: suma a los ultraortodoxos, que pactaron la víspera, y al respaldo de Ra'am, una formación árabe que por ahora no formará parte del Ejecutivo. Donald Trump dijo que Eisenkot será un primer ministro excelente.",
+    "pantalla": "Netanyahu promete hacer caer al gobierno",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Likud pasa a la oposición",
+     "Ra'am apoya sin entrar",
+     "Trump lo llama excelente"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "NETANYAHU DEJA EL PODER"
+ }
+}

@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-07T20:03:37+00:00",
-  "archivo": "estadio_omnilife.jpg",
-  "termino": "Estadio Akron"
- },
- {
-  "cuando": "2026-12-07T20:03:38+00:00",
-  "archivo": "cruz_azul_1997.jpg",
-  "termino": "Cruz Azul"
- },
- {
-  "cuando": "2026-12-07T20:03:38+00:00",
-  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-07T20:03:39+00:00",
-  "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_08.jpg",
-  "termino": "Palacio Nacional"
- },
- {
   "cuando": "2026-12-07T23:01:47+00:00",
   "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
   "termino": "Ciudad de México"
@@ -223,5 +203,15 @@
   "cuando": "2026-12-11T20:01:19+00:00",
   "archivo": "asamblea_condecoró_la_selección_de_fútbol_sub_17_por_su_clasificación_al_campeonato_mundial_de_méxico_(5791091176).jpg",
   "termino": "Selección de fútbol de México"
+ },
+ {
+  "cuando": "2026-12-11T23:01:09+00:00",
+  "archivo": "vladimir_putin_(2026_02_23)_(cropped).jpg",
+  "termino": "Vladímir Putin"
+ },
+ {
+  "cuando": "2026-12-11T23:01:10+00:00",
+  "archivo": "volodymyr_zelensky_2022_official_portrait_(cropped).jpg",
+  "termino": "Volodímir Zelenski"
  }
 ]

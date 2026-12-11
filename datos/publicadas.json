@@ -1,46 +1,5 @@
 [
  {
-  "cuando": "2026-12-08T12:03:17-08:00",
-  "origen": "franja-manana",
-  "titulo": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
-  "link": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "alemania",
-   "guerra",
-   "mundial",
-   "segunda"
-  ],
-  "video": "https://youtube.com/shorts/jcYc4rqAI5U"
- },
- {
-  "cuando": "2026-12-08T12:03:17-08:00",
-  "origen": "franja-manana",
-  "titulo": "Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batman: el regreso del caballero oscuro’, ‘Sin City’ o ‘300’",
-  "link": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
-  "entidades": [
-   "batman",
-   "city",
-   "frank",
-   "miller",
-   "muere",
-   "sin"
-  ],
-  "video": "https://youtube.com/shorts/jcYc4rqAI5U"
- },
- {
-  "cuando": "2026-12-08T15:02:13-08:00",
-  "origen": "franja-tarde",
-  "titulo": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions",
-  "link": "https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html",
-  "entidades": [
-   "barcelona",
-   "champions",
-   "city",
-   "manchester"
-  ],
-  "video": "https://youtube.com/shorts/bYBNmVLxJ6w"
- },
- {
   "cuando": "2026-12-08T20:06:46-08:00",
   "origen": "franja-noche",
   "titulo": "Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra de Luis de Llano",
@@ -253,5 +212,18 @@
    "mundial"
   ],
   "video": "https://youtube.com/shorts/iJYHY3Q-wU8"
+ },
+ {
+  "cuando": "2026-12-11T15:02:42-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+  "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+  "entidades": [
+   "putin",
+   "russia",
+   "ukraine",
+   "zelenskyy"
+  ],
+  "video": "https://youtube.com/shorts/n0r-Aw5BkHg"
  }
 ]

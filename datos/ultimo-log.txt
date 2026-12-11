@@ -1,3 +1,71 @@
-2026-12-11 14:55 Tijuana · franja pendiente: ninguna
+2026-12-11 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (20.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 60
+
+1228 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+324 nuevas, 44566 en 30 dias)
+
+  secciones revisadas con IA: 8 cambio(s)
+  135 historias desde 11 12:00
+    90.1 peso  21.0 · Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasef
+    88.1 peso  20.5 · Tiroteo en una mezquita de Milwaukee: dos muertos, incluido el presunt
+    78.1 peso  23.5 · El campeón defensor Cruz Azul remonta y vence 2-1 a Chivas en la ida d
+    75.1 peso  12.0 · Trump anuncia una tregua entre Rusia y Ucrania por Navidad
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-tarde.json --link https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss --previo  --link https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html --previo  --reserva https://apnews.com/article/liga-mx-apertura-final-cruz-azul-chivas-ditta-f58f03d0213b4f2a25f2fb973263f8a0 --reserva https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html
+  (7.4 s)
+  material nota 1: 482 palabras de https://www.aljazeera.com/news/2026/12/11/putin-and-zelensky
+  material nota 2: 0 palabras de https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-res
+aviso: la nota 2 tiene poco material (33 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 186 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Putin y Zelenskyy aceptan alto el fuego navideño en Ucrania
+GANCHO: Trump logró que Putin y Zelenskyy acepten pausar la guerra en fechas navideñas, pero antes de eso Ucrania vivió uno de sus días más violentos.
+
+[MUNDO] El presidente de Estados Unidos, Donald Trump, habló por teléfono con Vladimir Putin y con Volodymyr Zelenskyy, y los dos aceptaron pausar los combates en fechas de fin de año. Putin aceptó un alto el fuego del 31 de diciembre al 2 de enero, y otro del 6 al 8 de enero, ambos a partir de la medianoche. Moscú después confirmó el acuerdo. Trump dijo que también pidió el 24, 25 y 26 de diciembre, y que ambas partes lo están considerando. Zelenskyy respaldó la propuesta en una publicación en X: dijo que Ucrania la apoya para Navidad y Año Nuevo, y que le gustaría no tener que volver a la guerra después de esta tregua. El anuncio llegó tras uno de los días más violentos del conflicto: un coche bomba mató a cuatro personas en Kiev, y al menos 25 murieron en dos ataques con drones rusos contra autobuses en Zaporiyia.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasef (5 medios)
+  foto nota 1: Vladímir Putin -> Kremlin.ru (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: Volodímir Zelenski -> Press Service of the President of Ukraine (CC BY 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-tarde.json
+  (10.7 s)
+guion 2026-12-11-tarde.json · 186 palabras · proveedor elevenlabs
+
+  gancho     9.20 s  [elevenlabs]  25 palabras con tiempo  Trump logró que Putin y Zelenskyy acepten pa…
+  nota1     55.12 s  [elevenlabs]  152 palabras con tiempo  El presidente de Estados Unidos, Donald Trum…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 68.28 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-11-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-11-tarde.json
+  (79.9 s)
+  diapositiva 00-gancho.png · tomas: principal(9.5)
+  diapositiva 01-nota1.png · tomas: principal(4.2) limpia(4.2) foto2(4.2) dato(3.0) principal(4.9) limpia(4.9) foto2(4.9) principal(4.9) limpia(4.9) foto2(4.9) principal(4.9) dato(3.0) limpia(2.6)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 178 estados · 1024 cuadros · 68.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-11-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-tarde-portada.jpg
+duracion: 68.2 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-11-tarde.mp4
+  titulo: Putin y Zelenskyy aceptan alto el fuego navideño en Ucrania
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/n0r-Aw5BkHg
+

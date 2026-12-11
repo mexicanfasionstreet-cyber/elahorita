@@ -96,7 +96,8 @@
   "2026-12-10-tarde": "automatica 15:03",
   "2026-12-10-noche": "automatica 20:03",
   "2026-12-11-madrugada": "automatica 05:02",
-  "2026-12-11-manana": "automatica 12:03"
+  "2026-12-11-manana": "automatica 12:03",
+  "2026-12-11-tarde": "automatica 15:02"
  },
  "resumen": "2026-12-10",
  "comandos": 2,

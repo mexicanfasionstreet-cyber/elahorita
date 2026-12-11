@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+   "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 90.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "Kremlin.ru",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+    "credito": "Kremlin.ru (CC BY 4.0), Wikimedia Commons",
+    "termino": "Vladímir Putin",
+    "archivo": "Vladimir_Putin_(2026_02_23)_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Press Service of the President of Ukraine",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+    "credito": "Press Service of the President of Ukraine (CC BY 4.0), Wikimedia Commons",
+    "termino": "Volodímir Zelenski",
+    "archivo": "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Putin y Zelenskyy aceptan alto el fuego navideño en Ucrania",
+  "gancho": "Trump logró que Putin y Zelenskyy acepten pausar la guerra en fechas navideñas, pero antes de eso Ucrania vivió uno de sus días más violentos.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El presidente de Estados Unidos, Donald Trump, habló por teléfono con Vladimir Putin y con Volodymyr Zelenskyy, y los dos aceptaron pausar los combates en fechas de fin de año. Putin aceptó un alto el fuego del 31 de diciembre al 2 de enero, y otro del 6 al 8 de enero, ambos a partir de la medianoche. Moscú después confirmó el acuerdo. Trump dijo que también pidió el 24, 25 y 26 de diciembre, y que ambas partes lo están considerando. Zelenskyy respaldó la propuesta en una publicación en X: dijo que Ucrania la apoya para Navidad y Año Nuevo, y que le gustaría no tener que volver a la guerra después de esta tregua. El anuncio llegó tras uno de los días más violentos del conflicto: un coche bomba mató a cuatro personas en Kiev, y al menos 25 murieron en dos ataques con drones rusos contra autobuses en Zaporiyia.",
+    "foto": "Vladímir Putin",
+    "foto2": "Volodímir Zelenski",
+    "datos": [
+     "Tregua del 31 de diciembre al 2 de enero",
+     "Otra del 6 al 8 de enero",
+     "Al menos 25 muertos en Zaporiyia"
+    ],
+    "pantalla": "Putin y Zelenskyy aceptan tregua navideña"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ALTO EL FUEGO EN UCRANIA"
+ }
+}

@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-08T13:01:23+00:00",
-  "archivo": "170120-d-pb383-016.jpg",
-  "termino": "Donald Trump"
- },
- {
-  "cuando": "2026-12-08T13:01:23+00:00",
-  "archivo": "pope_francis_korea_haemi_castle_19_(4x5_cropped).jpg",
-  "termino": "Papa Francisco"
- },
- {
   "cuando": "2026-12-08T20:01:36+00:00",
   "archivo": "aerial_view_of_magdeburg.jpg",
   "termino": "Magdeburgo"
@@ -213,5 +203,10 @@
   "cuando": "2026-12-12T13:01:10+00:00",
   "archivo": "јп_скц_обреновац_из_ваздуха.jpg",
   "termino": "Obrenovac"
+ },
+ {
+  "cuando": "2026-12-12T20:01:03+00:00",
+  "archivo": "samuel_garcía_en_2022_-_cropped.jpg",
+  "termino": "Samuel García"
  }
 ]

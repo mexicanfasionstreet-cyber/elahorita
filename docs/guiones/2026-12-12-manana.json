@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 159,
+ "segundos_estimados": 58.9,
+ "historias": [
+  {
+   "titulo": "La Auditoría Superior de la Federación pide bloquear las cuentas a Rubén Rocha, Samuel García y Guadalupe Taddei",
+   "link": "https://elpais.com/mexico/2026-12-12/la-auditoria-superior-de-la-federacion-pide-bloquear-las-cuentas-a-ruben-rocha-samuel-garcia-y-guadalupe-taddei.html",
+   "seccion": "justicia",
+   "medios": 10,
+   "score": 95.6,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Samuel_Garc%C3%ADa_en_2022_-_cropped.jpg/1280px-Samuel_Garc%C3%ADa_en_2022_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "EneasMx",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Samuel_Garc%C3%ADa_en_2022_-_cropped.jpg",
+    "credito": "EneasMx (CC BY 4.0), Wikimedia Commons",
+    "termino": "Samuel García",
+    "archivo": "Samuel_García_en_2022_-_cropped.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "La ASF pide bloquear cuentas de Rocha, Samuel García y Taddei",
+  "gancho": "La Auditoría quiere congelar las cuentas de dos gobernadores y de la expresidenta del INE por presunta corrupción.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "La Auditoría Superior de la Federación pidió a la Unidad de Inteligencia Financiera congelar cuentas bancarias de Rubén Rocha Moya, gobernador con licencia de Sinaloa, y de Samuel García, gobernador de Nuevo León. También incluye a Guadalupe Taddei, expresidenta del INE, que renunció hace más de un mes. La ASF detectó triangulación de recursos públicos y transferencias irregulares a cuentas personales y de empresas. La solicitud alcanza a despachos y empresas beneficiados, entre ellos el del padre de Samuel García, investigado desde el año pasado. La Auditoría ya inició procedimientos de responsabilidades administrativas graves y pidió la actuación de la Fiscalía General de la República. Jorge Álvarez Máynez confirmó el bloqueo contra el gobernador de Nuevo León y lo atribuyó a una maniobra política. La ASF no ha precisado oficialmente los nombres.",
+    "pantalla": "La ASF pide congelar cuentas a gobernadores y a Taddei",
+    "foto": "Auditoría Superior de la Federación",
+    "foto2": "Samuel García",
+    "datos": [
+     "Rocha y Samuel García",
+     "Taddei renunció hace un mes",
+     "Triangulación de recursos"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ASF PIDE CONGELAR CUENTAS"
+ }
+}

@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-07T23:01:47+00:00",
-  "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
-  "termino": "Ciudad de México"
- },
- {
-  "cuando": "2026-12-07T23:01:47+00:00",
-  "archivo": "mexico_city_reforma_street.jpg",
-  "termino": "Comisión Ambiental de la Megalópolis"
- },
- {
-  "cuando": "2026-12-08T04:01:11+00:00",
-  "archivo": "01.10.2024_-_cerimônia_de_transmissão_do_poder_executivo_federal_(54035839016).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-08T04:01:11+00:00",
-  "archivo": "forbes_building_in_nyc.jpg",
-  "termino": "Forbes"
- },
- {
   "cuando": "2026-12-08T13:01:23+00:00",
   "archivo": "170120-d-pb383-016.jpg",
   "termino": "Donald Trump"
@@ -213,5 +193,15 @@
   "cuando": "2026-12-11T23:01:10+00:00",
   "archivo": "volodymyr_zelensky_2022_official_portrait_(cropped).jpg",
   "termino": "Volodímir Zelenski"
+ },
+ {
+  "cuando": "2026-12-12T04:01:16+00:00",
+  "archivo": "gadi_eisenkot_2_(cropped2).jpg",
+  "termino": "Gadi Eisenkot"
+ },
+ {
+  "cuando": "2026-12-12T04:01:16+00:00",
+  "archivo": "barack_obama_with_benjamin_netanyahu_in_the_oval_office_5-18-09_2.jpg",
+  "termino": "Benjamín Netanyahu"
  }
 ]

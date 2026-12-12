@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 54,
+ "segundos_estimados": 20.0,
+ "historias": [
+  {
+   "titulo": "Gadi Eisenkot gana votación para convertirse en primer ministro de Israel y desbanca a Netanyahu - AP News",
+   "link": "https://apnews.com/video/gadi-eisenkot-gana-votacion-para-convertirse-en-primer-ministro-de-israel-y-desbanca-a-netanyahu-19be3f2fbed040fb9e87048abb329efd",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 82.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+    "credito": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Eisenkot_2_(cropped2).jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Barack_Obama_with_Benjamin_Netanyahu_in_the_Oval_Office_5-18-09_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Executive Office of the President",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barack_Obama_with_Benjamin_Netanyahu_in_the_Oval_Office_5-18-09_2.JPG",
+    "credito": "Executive Office of the President (Public domain), Wikimedia Commons",
+    "termino": "Benjamín Netanyahu",
+    "archivo": "Barack_Obama_with_Benjamin_Netanyahu_in_the_Oval_Office_5-18-09_2.JPG"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Gadi Eisenkot gana la votación y será primer ministro de Israel",
+  "gancho": "Israel ya tiene nuevo primer ministro: Gadi Eisenkot ganó la votación y desbanca a Netanyahu.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Gadi Eisenkot gana la votación en Israel",
+    "texto": "Gadi Eisenkot ganó la votación para convertirse en primer ministro de Israel. Con ese resultado desbanca a Netanyahu, que deja el poder. La votación quedó resuelta a favor de Eisenkot.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Benjamín Netanyahu",
+    "datos": [
+     "Gana la votación",
+     "Desbanca a Netanyahu",
+     "Nuevo primer ministro"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ISRAEL CAMBIA DE RUMBO"
+ }
+}

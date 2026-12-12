@@ -1,3 +1,71 @@
-2026-12-12 14:55 Tijuana · franja pendiente: ninguna
+2026-12-12 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (30.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 77
+
+1124 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+263 nuevas, 46092 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  102 historias desde 12 12:00
+    94.8 peso  23.5 · Sheinbaum y el papa León XIV hablan sobre humanismo, migración, narcot
+    88.0 peso  22.0 · Vinculan por a proceso a Michelle ‘N’, exalcaldesa de Valle de Bravo p
+    80.6 peso  14.5 · Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJN
+    79.2 peso  14.0 · México responde a señalamientos de EU sobre producción manufacturera; 
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-tarde.json --link https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-papa-leon-xiv-sobre-humanismo-migracion-narcotrafico-y-criminalidad.html --previo  --link https://lopezdoriga.com/nacional/vinculan-por-a-proceso-a-michelle-n-exalcaldesa-de-valle-de-bravo-por-secuestro-expres/ --previo  --reserva https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-o-balak-presunto-jefe-regional-del-cjng-en-el-edomex/ --reserva https://www.eluniversal.com.mx/cartera/mexico-responde-a-senalamientos-de-eu-sobre-produccion-manufacturera-dice-que-confia-en-llegar-a-un-acuerdo/
+  (6.2 s)
+  material nota 1: 0 palabras de https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-p
+  material nota 2: 321 palabras de https://lopezdoriga.com/nacional/vinculan-por-a-proceso-a-mi
+aviso: la nota 1 tiene poco material (39 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 163 palabras ~ 60 s ---
+
+TITULO YOUTUBE: Michelle N, exalcaldesa de Valle de Bravo, vinculada por secuestro exprés
+GANCHO: La exalcaldesa de Valle de Bravo seguirá en la cárcel mientras un juez investiga si ordenó secuestrar a una extrabajadora de un bar.
+
+[JUSTICIA] Michelle N, exalcaldesa de Valle de Bravo, fue vinculada a proceso por secuestro exprés con fines de extorsión contra una extrabajadora del bar La Tomasa. La acusación señala que presuntamente ordenó privarla de la libertad para obligarla a reclutar mujeres jóvenes para fiestas de integrantes de La Familia Michoacana. El juez de control fijó un plazo de tres meses para el cierre de la investigación complementaria. Mientras continúa el proceso, la exfuncionaria, también conocida como La Jefa, permanecerá recluida en el penal de Santiaguito, en Almoloya de Juárez. En esta ocasión Michelle N decidió reservarse su derecho a declarar, a diferencia de su primera vinculación por extorsión agravada. La defensa presentó un dictamen pericial en psicología para cuestionar la credibilidad de los testimonios, y su abogado pidió al juez resolver con objetividad.
+
+CIERRE: En El Ahorita seguimos pendientes de la justicia.
+
+  fuente: Vinculan por a proceso a Michelle ‘N’, exalcaldesa de Valle de Bravo p (6 medios)
+  foto nota 1: Valle de Bravo -> AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Almoloya de Juárez -> Brenda Selena Medina (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-tarde.json
+  (9.1 s)
+guion 2026-12-12-tarde.json · 163 palabras · proveedor elevenlabs
+
+  gancho     7.92 s  [elevenlabs]  23 palabras con tiempo  La exalcaldesa de Valle de Bravo seguirá en …
+  nota1     51.36 s  [elevenlabs]  132 palabras con tiempo  Michelle N, exalcaldesa de Valle de Bravo, f…
+  cierre     2.88 s  [elevenlabs]  8 palabras con tiempo  En El Ahorita seguimos pendientes de la just…
+
+total voz: 63.00 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-12-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-tarde.json
+  (95.0 s)
+  diapositiva 00-gancho.png · tomas: principal(8.2)
+  diapositiva 01-nota1.png · tomas: principal(4.2) dato(3.0) limpia(3.9) foto2(3.9) principal(3.9) limpia(3.9) dato(3.0) foto2(2.9) principal(2.9) dato(3.0) limpia(4.2) foto2(4.2) principal(4.2) limpia(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 156 estados · 945 cuadros · 63.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-12-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-tarde-portada.jpg
+duracion: 63.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-tarde.mp4
+  titulo: Michelle N, exalcaldesa de Valle de Bravo, vinculada por secuestro exprés
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/ExrabK_q7hM
+

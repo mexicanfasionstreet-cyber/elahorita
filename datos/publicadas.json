@@ -1,44 +1,5 @@
 [
  {
-  "cuando": "2026-12-09T12:12:36-08:00",
-  "origen": "franja-manana",
-  "titulo": "El Supremo de España confirma la absolución de Alves tras condena por agresión sexual - AP News",
-  "link": "https://apnews.com/article/soccer-brazil-spain-dani-alves-ea388b5dd7349dc1fbbe97b916ab6135",
-  "entidades": [
-   "alves",
-   "ap",
-   "espana",
-   "news",
-   "supremo"
-  ],
-  "video": "https://youtube.com/shorts/CS9fcdBZPok"
- },
- {
-  "cuando": "2026-12-09T15:02:59-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Claudia Sheinbaum acuerda lanzar IMMEX 4.0 en medio de controversia por IVA a maquiladoras",
-  "link": "https://elceo.com/politica/claudia-sheinbaum-acuerda-lanzar-immex-4-0-en-medio-de-controversia-por-iva-a-maquiladoras/",
-  "entidades": [
-   "claudia",
-   "immex",
-   "iva",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/ebKi4g4sOMc"
- },
- {
-  "cuando": "2026-12-09T15:02:59-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-  "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "federal",
-   "reserve",
-   "us"
-  ],
-  "video": "https://youtube.com/shorts/ebKi4g4sOMc"
- },
- {
   "cuando": "2026-12-09T20:03:07-08:00",
   "origen": "franja-noche",
   "titulo": "Prevalece la contingencia ambiental en el Valle de México",
@@ -242,5 +203,18 @@
    "taddei"
   ],
   "video": "https://youtube.com/shorts/bV0H4GzM7S8"
+ },
+ {
+  "cuando": "2026-12-12T15:03:04-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Vinculan por a proceso a Michelle ‘N’, exalcaldesa de Valle de Bravo por secuestro exprés",
+  "link": "https://lopezdoriga.com/nacional/vinculan-por-a-proceso-a-michelle-n-exalcaldesa-de-valle-de-bravo-por-secuestro-expres/",
+  "entidades": [
+   "bravo",
+   "michelle",
+   "valle",
+   "vinculan"
+  ],
+  "video": "https://youtube.com/shorts/ExrabK_q7hM"
  }
 ]

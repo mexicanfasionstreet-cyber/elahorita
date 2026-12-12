@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 163,
+ "segundos_estimados": 60.4,
+ "historias": [
+  {
+   "titulo": "Vinculan por a proceso a Michelle ‘N’, exalcaldesa de Valle de Bravo por secuestro exprés",
+   "link": "https://lopezdoriga.com/nacional/vinculan-por-a-proceso-a-michelle-n-exalcaldesa-de-valle-de-bravo-por-secuestro-expres/",
+   "seccion": "justicia",
+   "medios": 6,
+   "score": 88.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BreadVBravo.JPG/1280px-BreadVBravo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "AlejandroLinaresGarcia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BreadVBravo.JPG",
+    "credito": "AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "BreadVBravo.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Palacio_Municipal_n3.jpg/1280px-Palacio_Municipal_n3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Brenda Selena Medina",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_Municipal_n3.jpg",
+    "credito": "Brenda Selena Medina (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Almoloya de Juárez",
+    "archivo": "Palacio_Municipal_n3.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Michelle N, exalcaldesa de Valle de Bravo, vinculada por secuestro exprés",
+  "gancho": "La exalcaldesa de Valle de Bravo seguirá en la cárcel mientras un juez investiga si ordenó secuestrar a una extrabajadora de un bar.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Michelle N, exalcaldesa de Valle de Bravo, fue vinculada a proceso por secuestro exprés con fines de extorsión contra una extrabajadora del bar La Tomasa. La acusación señala que presuntamente ordenó privarla de la libertad para obligarla a reclutar mujeres jóvenes para fiestas de integrantes de La Familia Michoacana. El juez de control fijó un plazo de tres meses para el cierre de la investigación complementaria. Mientras continúa el proceso, la exfuncionaria, también conocida como La Jefa, permanecerá recluida en el penal de Santiaguito, en Almoloya de Juárez. En esta ocasión Michelle N decidió reservarse su derecho a declarar, a diferencia de su primera vinculación por extorsión agravada. La defensa presentó un dictamen pericial en psicología para cuestionar la credibilidad de los testimonios, y su abogado pidió al juez resolver con objetividad.",
+    "pantalla": "Vinculan a proceso a Michelle N por secuestro exprés",
+    "foto": "Valle de Bravo",
+    "foto2": "Almoloya de Juárez",
+    "datos": [
+     "Secuestro exprés con fines de extorsión",
+     "Tres meses de investigación",
+     "Recluida en Santiaguito"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos pendientes de la justicia.",
+  "gancho_pantalla": "EXALCALDESA SIGUE EN PRISIÓN"
+ }
+}

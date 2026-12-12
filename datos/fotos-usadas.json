@@ -1,30 +1,5 @@
 [
  {
-  "cuando": "2026-12-08T20:01:36+00:00",
-  "archivo": "aerial_view_of_magdeburg.jpg",
-  "termino": "Magdeburgo"
- },
- {
-  "cuando": "2026-12-08T20:01:38+00:00",
-  "archivo": "frank_miller._barcelona_internacional_comics_convention,_2016.jpg",
-  "termino": "Frank Miller"
- },
- {
-  "cuando": "2026-12-08T20:01:38+00:00",
-  "archivo": "view_of_empire_state_building_from_rockefeller_center_new_york_city_dllu_(cropped).jpg",
-  "termino": "Nueva York"
- },
- {
-  "cuando": "2026-12-08T23:01:14+00:00",
-  "archivo": "raphinha_brazil_v_morocco_13_june_2026-133_(cropped).jpg",
-  "termino": "Raphinha"
- },
- {
-  "cuando": "2026-12-08T23:01:15+00:00",
-  "archivo": "manchester_city_dressing_room_2022.jpg",
-  "termino": "Manchester City"
- },
- {
   "cuando": "2026-12-09T01:25:43+00:00",
   "archivo": "genaro_garcía_luna_2.jpg",
   "termino": "Genaro García Luna"
@@ -208,5 +183,15 @@
   "cuando": "2026-12-12T20:01:03+00:00",
   "archivo": "samuel_garcía_en_2022_-_cropped.jpg",
   "termino": "Samuel García"
+ },
+ {
+  "cuando": "2026-12-12T23:01:17+00:00",
+  "archivo": "breadvbravo.jpg",
+  "termino": "Valle de Bravo"
+ },
+ {
+  "cuando": "2026-12-12T23:01:18+00:00",
+  "archivo": "palacio_municipal_n3.jpg",
+  "termino": "Almoloya de Juárez"
  }
 ]

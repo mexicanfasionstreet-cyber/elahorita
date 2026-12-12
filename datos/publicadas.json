@@ -1,31 +1,5 @@
 [
  {
-  "cuando": "2026-12-08T20:06:46-08:00",
-  "origen": "franja-noche",
-  "titulo": "Defensa de Sasha Sokol denuncia incumplimiento de sentencia en contra de Luis de Llano",
-  "link": "https://lopezdoriga.com/nacional/defensa-de-sasha-sokol-denuncia-incumplimiento-de-sentencia-en-contra-de-luis-de-llano/",
-  "entidades": [
-   "defensa",
-   "llano",
-   "luis",
-   "sasha",
-   "sokol"
-  ],
-  "video": "https://youtube.com/shorts/wetzcxfUXiE"
- },
- {
-  "cuando": "2026-12-09T05:02:01-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Vinculan a proceso a alcaldesa de Valle de Bravo por extorsión",
-  "link": "https://lopezdoriga.com/nacional/vinculan-a-proceso-a-alcaldesa-de-valle-de-bravo-por-extorsion/",
-  "entidades": [
-   "bravo",
-   "valle",
-   "vinculan"
-  ],
-  "video": "https://youtube.com/shorts/DWjpBeJpzqQ"
- },
- {
   "cuando": "2026-12-09T12:12:36-08:00",
   "origen": "franja-manana",
   "titulo": "El Supremo de España confirma la absolución de Alves tras condena por agresión sexual - AP News",
@@ -240,5 +214,15 @@
    "news"
   ],
   "video": "https://youtube.com/shorts/ES7Wwa3gygw"
+ },
+ {
+  "cuando": "2026-12-12T05:02:46-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Más de 700 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+  "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+  "entidades": [
+   "serbia"
+  ],
+  "video": "https://youtube.com/shorts/TIn8wMK8Ols"
  }
 ]

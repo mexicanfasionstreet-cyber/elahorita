@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 138,
+ "segundos_estimados": 51.1,
+ "historias": [
+  {
+   "titulo": "Más de 700 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+   "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+   "seccion": "seguridad",
+   "medios": 2,
+   "score": 73.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beograd_collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Zeks127",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Beograd_collage.jpg",
+    "credito": "Zeks127 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Belgrado",
+    "archivo": "Beograd_collage.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%D0%88%D0%9F_%D0%A1%D0%9A%D0%A6_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86_%D0%B8%D0%B7_%D0%B2%D0%B0%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg/1280px-%D0%88%D0%9F_%D0%A1%D0%9A%D0%A6_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86_%D0%B8%D0%B7_%D0%B2%D0%B0%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "El Sergius R",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%D0%88%D0%9F_%D0%A1%D0%9A%D0%A6_%D0%9E%D0%B1%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86_%D0%B8%D0%B7_%D0%B2%D0%B0%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg",
+    "credito": "El Sergius R (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Obrenovac",
+    "archivo": "ЈП_СКЦ_Обреновац_из_ваздуха.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Serbia: explosiones en fábrica de explosivos dejan muertos y 700 heridos",
+  "gancho": "Una fábrica de explosivos en Serbia voló en plena madrugada y el Gobierno no descarta sabotaje.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "Una serie de explosiones sacudió de madrugada la fábrica de explosivos Prva Iskra Namenska, en Baric, a unos 30 kilómetros de Belgrado. La policía eleva a siete los muertos, entre ellos un bombero que combatía el incendio, y hay más de 700 heridos. Miles de personas fueron evacuadas y el municipio de Obrenovac quedó en estado de excepción. Las detonaciones fueron tan fuertes que el instituto sismográfico las registró como temblores de hasta 2.8 grados. El ministro de Defensa, Bratislav Gasic, dijo que el registro sigue en curso y que no se descarta un sabotaje. Horas después se incendió otro taller en la planta militar Zastava Tervo, en Kragujevac, sin explosiones ni heridos reportados.",
+    "foto": "Belgrado",
+    "foto2": "Obrenovac",
+    "datos": [
+     "Siete muertos",
+     "Más de 700 heridos",
+     "Hasta 2.8 grados"
+    ],
+    "pantalla": "Explosiones en fábrica de explosivos en Serbia"
+   }
+  ],
+  "cierre": "Esto es El Ahorita, la noticia al momento.",
+  "gancho_pantalla": "SERBIA NO DESCARTA SABOTAJE"
+ }
+}

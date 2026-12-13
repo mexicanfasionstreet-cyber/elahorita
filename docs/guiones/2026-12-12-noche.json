@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJNG en el Edomex",
+   "link": "https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-o-balak-presunto-jefe-regional-del-cjng-en-el-edomex/",
+   "seccion": "seguridad",
+   "medios": 4,
+   "score": 79.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PresidenciaTecamac.JPG/1280px-PresidenciaTecamac.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Benjamin Estevez Cruz",
+    "pagina": "https://commons.wikimedia.org/wiki/File:PresidenciaTecamac.JPG",
+    "credito": "Benjamin Estevez Cruz (Public domain), Wikimedia Commons",
+    "termino": "Tecámac",
+    "archivo": "PresidenciaTecamac.JPG"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen al \"Apa\", presunto jefe del CJNG en el Edomex",
+  "gancho": "Cayó en la carretera México-Pachuca uno de los señalados como principales generadores de violencia en Nezahualcóyotl, Chimalhuacán, Texcoco, Chalco y La Paz.",
+  "gancho_pantalla": "CAE JEFE DEL CJNG",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen al \"Apa\", presunto jefe del CJNG en Tecámac",
+    "texto": "Julio \"N\", alias \"Apa\" o \"Balak\", fue detenido en la carretera México-Pachuca, a la altura de Tecámac. La Sedena lo identificó como presunto jefe regional del Cártel Jalisco Nueva Generación. La captura fue en flagrancia y derivó de trabajos de inteligencia. En el operativo participaron los Lobos de las Fuerzas Especiales de la Guardia Nacional, junto con la Fuerza Especial de Seguridad de la Secretaría de Seguridad del Estado de México. La Sedena le atribuye presencia en Nezahualcóyotl, Chimalhuacán, Texcoco, Chalco y La Paz, y lo ubica entre los principales generadores de violencia en esas zonas. También tiene carpetas de investigación por homicidio calificado. Junto con él cayeron otros dos presuntos integrantes del grupo, señalados por venta de droga, extorsión, secuestro, lavado de dinero, robo de hidrocarburo y reclutamiento. Les aseguraron cargadores, cartuchos, droga y un vehículo. Los tres quedaron a disposición de la Fiscalía del Estado de México, en Toluca, que definirá su situación jurídica.",
+    "foto": "Tecámac",
+    "foto2": "Secretaría de la Defensa Nacional",
+    "datos": [
+     "Detenido el 12 de diciembre de 2026",
+     "Presencia en cinco municipios",
+     "Carpetas por homicidio calificado"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

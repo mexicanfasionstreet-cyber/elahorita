@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-09T01:25:43+00:00",
-  "archivo": "genaro_garcía_luna_2.jpg",
-  "termino": "Genaro García Luna"
- },
- {
-  "cuando": "2026-12-09T01:25:44+00:00",
-  "archivo": "presidente_felipe_calderon_(cropped).jpg",
-  "termino": "Felipe Calderón"
- },
- {
   "cuando": "2026-12-09T13:01:16+00:00",
   "archivo": "kioskvallebravo.jpg",
   "termino": "Valle de Bravo"
@@ -193,5 +183,10 @@
   "cuando": "2026-12-12T23:01:18+00:00",
   "archivo": "palacio_municipal_n3.jpg",
   "termino": "Almoloya de Juárez"
+ },
+ {
+  "cuando": "2026-12-13T04:01:09+00:00",
+  "archivo": "presidenciatecamac.jpg",
+  "termino": "Tecámac"
  }
 ]

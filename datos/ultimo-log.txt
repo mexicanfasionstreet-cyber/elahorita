@@ -1,3 +1,72 @@
-2026-12-12 19:55 Tijuana · franja pendiente: ninguna
+2026-12-12 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (20.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 77
+
+1097 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+319 nuevas, 46411 en 30 dias)
+
+  secciones revisadas con IA: 8 cambio(s)
+  117 historias desde 12 15:00
+    97.0 peso  34.0 · No tengo las cuentas congeladas.- Samuel García
+    94.3 peso  26.0 · Sheinbaum y el papa León XIV hablan sobre humanismo, migración, narcot
+    79.5 peso  15.5 · Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJN
+    73.2 peso   8.0 · Milwaukee mosque leaders praise sacrifice of man killed by gunman
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-noche.json --link https://www.reforma.com/no-tengo-las-cuentas-congeladas-samuel-garcia/ar3332236 --previo La Auditoría Superior de la Federación pide bloquear las cuentas a Rubén Rocha, Samuel García y Guadalupe Taddei --link https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-papa-leon-xiv-sobre-humanismo-migracion-narcotrafico-y-criminalidad.html --previo  --reserva https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-o-balak-presunto-jefe-regional-del-cjng-en-el-edomex/ --reserva https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman
+  (9.9 s)
+ial (40 palabras); se quita
+aviso: la nota 2 tiene poco material (39 palabras); se quita
+  material nota 1: 293 palabras de https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-
+aviso: se usa la historia de reserva: Detienen en Tecámac al “Apa” o “Balak”, presunto jefe region
+--- GUION (ia) · 1 nota(s) · 187 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Detienen al "Apa", presunto jefe del CJNG en el Edomex
+GANCHO: Cayó en la carretera México-Pachuca uno de los señalados como principales generadores de violencia en Nezahualcóyotl, Chimalhuacán, Texcoco, Chalco y La Paz.
+
+[SEGURIDAD] Julio "N", alias "Apa" o "Balak", fue detenido en la carretera México-Pachuca, a la altura de Tecámac. La Sedena lo identificó como presunto jefe regional del Cártel Jalisco Nueva Generación. La captura fue en flagrancia y derivó de trabajos de inteligencia. En el operativo participaron los Lobos de las Fuerzas Especiales de la Guardia Nacional, junto con la Fuerza Especial de Seguridad de la Secretaría de Seguridad del Estado de México. La Sedena le atribuye presencia en Nezahualcóyotl, Chimalhuacán, Texcoco, Chalco y La Paz, y lo ubica entre los principales generadores de violencia en esas zonas. También tiene carpetas de investigación por homicidio calificado. Junto con él cayeron otros dos presuntos integrantes del grupo, señalados por venta de droga, extorsión, secuestro, lavado de dinero, robo de hidrocarburo y reclutamiento. Les aseguraron cargadores, cartuchos, droga y un vehículo. Los tres quedaron a disposición de la Fiscalía del Estado de México, en Toluca, que definirá su situación jurídica.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJN (4 medios)
+  foto nota 1: Tecámac -> Benjamin Estevez Cruz (Public domain), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Secretaría de la Defensa Nacional'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-noche.json
+  (11.0 s)
+guion 2026-12-12-noche.json · 187 palabras · proveedor elevenlabs
+
+  gancho    10.16 s  [elevenlabs]  22 palabras con tiempo  Cayó en la carretera México-Pachuca uno de l…
+  nota1     62.24 s  [elevenlabs]  156 palabras con tiempo  Julio "N", alias "Apa" o "Balak", fue deteni…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 76.36 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-12-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-12-noche.json
+  (114.3 s)
+  diapositiva 00-gancho.png · tomas: principal(10.4)
+  diapositiva 01-nota1.png · tomas: principal(4.9) limpia(4.9) principal(4.9) limpia(4.9) principal(4.9) limpia(4.9) principal(4.9) limpia(4.9) dato(3.0) principal(4.1) limpia(4.1) principal(4.1) limpia(4.1) principal(4.1)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 179 estados · 1145 cuadros · 76.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-12-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-noche-portada.jpg
+duracion: 76.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-12-noche.mp4
+  titulo: Detienen al "Apa", presunto jefe del CJNG en el Edomex
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/R3QKliaq5gw
+

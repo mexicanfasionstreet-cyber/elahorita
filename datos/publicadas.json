@@ -1,29 +1,5 @@
 [
  {
-  "cuando": "2026-12-09T20:03:07-08:00",
-  "origen": "franja-noche",
-  "titulo": "Prevalece la contingencia ambiental en el Valle de México",
-  "link": "https://lopezdoriga.com/nacional/prevalece-la-contingencia-ambiental-en-el-valle-de-mexico-tarde-09-12-2026/",
-  "entidades": [
-   "mexico",
-   "prevalece",
-   "valle"
-  ],
-  "video": "https://youtube.com/shorts/_FrVow7MyLk"
- },
- {
-  "cuando": "2026-12-09T20:03:07-08:00",
-  "origen": "franja-noche",
-  "titulo": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
-  "link": "https://lopezdoriga.com/internacional/nvidia-reduce-el-salario-de-jensen-huang-a-1-dolar-hasta-enero-de-2028/",
-  "entidades": [
-   "huang",
-   "jensen",
-   "nvidia"
-  ],
-  "video": "https://youtube.com/shorts/_FrVow7MyLk"
- },
- {
   "cuando": "2026-12-10T05:03:28-08:00",
   "origen": "franja-madrugada",
   "titulo": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
@@ -216,5 +192,20 @@
    "vinculan"
   ],
   "video": "https://youtube.com/shorts/ExrabK_q7hM"
+ },
+ {
+  "cuando": "2026-12-12T20:03:19-08:00",
+  "origen": "franja-noche",
+  "titulo": "Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJNG en el Edomex",
+  "link": "https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-o-balak-presunto-jefe-regional-del-cjng-en-el-edomex/",
+  "entidades": [
+   "apa",
+   "balak",
+   "cjng",
+   "detienen",
+   "edomex",
+   "tecamac"
+  ],
+  "video": "https://youtube.com/shorts/R3QKliaq5gw"
  }
 ]

@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 162,
+ "segundos_estimados": 60.0,
+ "historias": [
+  {
+   "titulo": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
+   "link": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
+   "seccion": "cultura",
+   "medios": 11,
+   "score": 85.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lee_Majors_1973.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "ABC Television",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1973.JPG",
+    "credito": "ABC Television (Public domain), Wikimedia Commons",
+    "termino": "Lee Majors",
+    "archivo": "Lee_Majors_1973.JPG"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Raph_PH",
+    "pagina": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(22_of_30)_(53388157347)_(cropped).jpg",
+    "credito": "Raph_PH (CC BY 2.0), Wikimedia Commons",
+    "termino": "Ryan Gosling",
+    "archivo": "GoslingBFI081223_(22_of_30)_(53388157347)_(cropped).jpg"
+   }
+  },
+  {
+   "titulo": "Trump y el nuevo primer ministro de Israel se reunirán la próxima semana",
+   "link": "https://lopezdoriga.com/internacional/trump-y-el-nuevo-primer-ministro-de-israel-se-reuniran-la-proxima-semana/",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 83.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22TOP_SECRET_SCI%22_%28Top_Secret_Sensitive_Compartmented_Information%29_cover_sheets_-_from%2C_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "United States Department of Justice",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%22TOP_SECRET_SCI%22_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg",
+    "credito": "United States Department of Justice (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "\"TOP_SECRET_SCI\"_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Jud McCranie",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+    "credito": "Jud McCranie (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Mar-a-Lago",
+    "archivo": "Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Lee Majors, estrella de El hombre de los seis millones de dólares",
+  "gancho": "Murió el actor que fue Steve Austin y Colt Seavers, y su esposa contó cómo se despidió.",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "texto": "Murió Lee Majors a los 87 años. Lo confirmó su esposa en un comunicado a la revista People. Dijo que falleció en paz y rodeado de amor el sábado, y que compartieron casi 32 años juntos. Majors saltó a la fama en los sesenta con el western Valle de Pasiones, de la cadena ABC.",
+    "foto": "Lee Majors",
+    "foto2": "Ryan Gosling",
+    "datos": [
+     "87 años",
+     "Casi 32 años juntos",
+     "Cameo con Ryan Gosling"
+    ],
+    "pantalla": "Muere Lee Majors a los 87 años"
+   },
+   {
+    "kicker": "MUNDO",
+    "texto": "Donald Trump recibirá la próxima semana al nuevo primer ministro de Israel, Gadi Eisenkot, en Mar-a-Lago, en Florida. Lo confirmó una fuente oficial. Es la primera reunión de Trump en la Presidencia con un jefe de Gobierno israelí distinto de Benjamín Netanyahu. El encuentro ocurre mientras Washington evalúa reanudar los ataques contra Irán. Trump dijo que decidirá sus próximos pasos después de Año Nuevo y considera atacar instalaciones del programa nuclear iraní. Eisenkot planteará que cualquier operación militar busque una solución duradera.",
+    "foto": "Donald Trump",
+    "foto2": "Mar-a-Lago",
+    "datos": [
+     "Reunión en Mar-a-Lago",
+     "Decide después de Año Nuevo",
+     "Caso Ayotzinapa"
+    ],
+    "pantalla": "Trump recibirá al nuevo primer ministro de Israel"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ADIÓS A LEE MAJORS"
+ }
+}

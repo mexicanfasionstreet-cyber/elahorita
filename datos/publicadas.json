@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T12:02:21-08:00",
-  "origen": "franja-manana",
-  "titulo": "Sheinbaum responde a Marco Rubio: “No es cierto que la delincuencia controle territorios”",
-  "link": "https://elpais.com/mexico/2026-12-10/sheinbaum-responde-a-marco-rubio-no-es-cierto-que-la-delincuencia-controle-territorios.html",
-  "entidades": [
-   "marco",
-   "rubio",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/xKrjwO-o8JQ"
- },
- {
   "cuando": "2026-12-10T15:03:05-08:00",
   "origen": "franja-tarde",
   "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
@@ -217,5 +205,28 @@
    "sheinbaum"
   ],
   "video": "https://youtube.com/shorts/6IaxMcQ2OTk"
+ },
+ {
+  "cuando": "2026-12-13T15:02:28-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
+  "link": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
+  "entidades": [
+   "lee",
+   "majors",
+   "muere"
+  ],
+  "video": "https://youtube.com/shorts/uFkp0yoPJiY"
+ },
+ {
+  "cuando": "2026-12-13T15:02:28-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Trump y el nuevo primer ministro de Israel se reunirán la próxima semana",
+  "link": "https://lopezdoriga.com/internacional/trump-y-el-nuevo-primer-ministro-de-israel-se-reuniran-la-proxima-semana/",
+  "entidades": [
+   "israel",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/uFkp0yoPJiY"
  }
 ]

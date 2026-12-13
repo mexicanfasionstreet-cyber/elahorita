@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-09T23:01:09+00:00",
-  "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
   "cuando": "2026-12-09T23:01:10+00:00",
   "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_33.jpg",
   "termino": "Palacio Nacional"
@@ -208,5 +203,25 @@
   "cuando": "2026-12-13T20:01:07+00:00",
   "archivo": "miami_collage_20110330.jpg",
   "termino": "Miami"
+ },
+ {
+  "cuando": "2026-12-13T23:01:09+00:00",
+  "archivo": "lee_majors_1973.jpg",
+  "termino": "Lee Majors"
+ },
+ {
+  "cuando": "2026-12-13T23:01:09+00:00",
+  "archivo": "goslingbfi081223_(22_of_30)_(53388157347)_(cropped).jpg",
+  "termino": "Ryan Gosling"
+ },
+ {
+  "cuando": "2026-12-13T23:01:09+00:00",
+  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-13T23:01:09+00:00",
+  "archivo": "mar-a-lago,_palm_beach._fl,_us.jpg",
+  "termino": "Mar-a-Lago"
  }
 ]

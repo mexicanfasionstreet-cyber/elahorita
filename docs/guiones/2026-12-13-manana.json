@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 91,
+ "segundos_estimados": 33.7,
+ "historias": [
+  {
+   "titulo": "Llega Sheinbaum a Miami para Cumbre del G20",
+   "link": "https://www.reforma.com/llega-sheinbaum-a-miami-para-cumbre-del-g20/ar3332476",
+   "seccion": "politica",
+   "medios": 7,
+   "score": 95.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg/1280px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Lula Oficial",
+    "pagina": "https://commons.wikimedia.org/wiki/File:01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_(54035839016).jpg",
+    "credito": "Lula Oficial (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "01.10.2024_-_Cerimônia_de_transmissão_do_Poder_Executivo_Federal_(54035839016).jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Miami_collage_20110330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 3.0",
+    "autor": "Averette",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Miami_collage_20110330.jpg",
+    "credito": "Averette (CC BY 3.0), Wikimedia Commons",
+    "termino": "Miami",
+    "archivo": "Miami_collage_20110330.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum llega a Miami para la Cumbre del G20 y descarta ver a Trump",
+  "gancho": "Sheinbaum ya está en Miami para el G20, pero por ahora no se verá con Trump.",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "texto": "Claudia Sheinbaum llegó a Miami para participar en la Cumbre de Líderes del G20. La recibieron con mariachis, que cantaron México, lindo y querido ante paisanas y paisanos. Ella respondió en redes: gracias por sus muestras de cariño, vamos a representar a México con orgullo y convicción. Por ahora descartó una reunión con Donald Trump. No se conocen más detalles de su agenda en la cumbre.",
+    "pantalla": "Sheinbaum llega a Miami para el G20",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Miami",
+    "datos": [
+     "Cumbre de Líderes del G20",
+     "Recibida con mariachis",
+     "Descarta reunión con Trump"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "SHEINBAUM EN EL G20"
+ }
+}

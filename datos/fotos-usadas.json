@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-09T13:01:16+00:00",
-  "archivo": "kioskvallebravo.jpg",
-  "termino": "Valle de Bravo"
- },
- {
   "cuando": "2026-12-09T23:01:09+00:00",
   "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
   "termino": "Claudia Sheinbaum"
@@ -188,5 +183,20 @@
   "cuando": "2026-12-13T04:01:09+00:00",
   "archivo": "presidenciatecamac.jpg",
   "termino": "Tecámac"
+ },
+ {
+  "cuando": "2026-12-13T13:01:36+00:00",
+  "archivo": "bajrakli_džamija_u_beogradu_0019.jpg",
+  "termino": "Belgrado"
+ },
+ {
+  "cuando": "2026-12-13T13:01:37+00:00",
+  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-13T13:01:38+00:00",
+  "archivo": "basílica_de_san_pedro,_ciudad_del_vaticano_low_light.jpg",
+  "termino": "Ciudad del Vaticano"
  }
 ]

@@ -1,30 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T05:03:28-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
-  "link": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
-  "entidades": [
-   "huang",
-   "jensen",
-   "nvidia"
-  ],
-  "video": "https://youtube.com/shorts/tCuJ-QHRcOw"
- },
- {
-  "cuando": "2026-12-10T05:03:28-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-  "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "eisenkot",
-   "israeli",
-   "netanyahu",
-   "pm"
-  ],
-  "video": "https://youtube.com/shorts/tCuJ-QHRcOw"
- },
- {
   "cuando": "2026-12-10T12:02:21-08:00",
   "origen": "franja-manana",
   "titulo": "Sheinbaum responde a Marco Rubio: “No es cierto que la delincuencia controle territorios”",
@@ -207,5 +182,27 @@
    "tecamac"
   ],
   "video": "https://youtube.com/shorts/R3QKliaq5gw"
+ },
+ {
+  "cuando": "2026-12-13T05:03:47-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
+  "link": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "serbia"
+  ],
+  "video": "https://youtube.com/shorts/zHfcUa4sKus"
+ },
+ {
+  "cuando": "2026-12-13T05:03:47-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Sheinbaum y el papa León XIV hablan sobre humanismo, migración, narcotráfico y criminalidad",
+  "link": "https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-papa-leon-xiv-sobre-humanismo-migracion-narcotrafico-y-criminalidad.html",
+  "entidades": [
+   "leon",
+   "sheinbaum",
+   "xiv"
+  ],
+  "video": "https://youtube.com/shorts/zHfcUa4sKus"
  }
 ]

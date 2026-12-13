@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 185,
+ "segundos_estimados": 68.5,
+ "historias": [
+  {
+   "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
+   "link": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 8,
+   "score": 99.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bajrakli_d%C5%BEamija_u_Beogradu_0019.JPG/1280px-Bajrakli_d%C5%BEamija_u_Beogradu_0019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Mickey Mystique",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bajrakli_d%C5%BEamija_u_Beogradu_0019.JPG",
+    "credito": "Mickey Mystique (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Belgrado",
+    "archivo": "Bajrakli_džamija_u_Beogradu_0019.JPG"
+   },
+   "foto2": {}
+  },
+  {
+   "titulo": "Sheinbaum y el papa León XIV hablan sobre humanismo, migración, narcotráfico y criminalidad",
+   "link": "https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-papa-leon-xiv-sobre-humanismo-migracion-narcotrafico-y-criminalidad.html",
+   "seccion": "politica",
+   "medios": 8,
+   "score": 89.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg/1280px-Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bas%C3%ADlica_de_San_Pedro%2C_Ciudad_del_Vaticano_low_light.jpg/1280px-Bas%C3%ADlica_de_San_Pedro%2C_Ciudad_del_Vaticano_low_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Pedro,_Ciudad_del_Vaticano_low_light.jpg",
+    "credito": "Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons",
+    "archivo": "Basílica_de_San_Pedro,_Ciudad_del_Vaticano_low_light.jpg",
+    "termino": "Ciudad del Vaticano"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum habla con el papa León XIV y lo invita a México",
+  "gancho": "La llamada con el papa tocó migración y narcotráfico, y otra vez le pidió que venga al país.",
+  "gancho_pantalla": "LLAMADA AL VATICANO",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Explosiones en fábrica de municiones en Serbia",
+    "texto": "Una serie de explosiones en una fábrica de municiones en Serbia dejó hasta ahora 13 muertos y 1.800 heridos. Las autoridades temen que la cifra suba conforme avanzan los rescates. Ocurrió a las 03:14 hora local del sábado en la planta de Prva Iskra, en Baric, a unos 30 kilómetros de Belgrado. Las detonaciones fueron tan fuertes que vecinos las confundieron con un terremoto. El siniestro sigue bajo investigación y el ministro de Defensa en funciones, Bratislav Gasic, no descartó un sabotaje.",
+    "foto": "Belgrado",
+    "foto2": "",
+    "datos": [
+     "13 muertos y 1.800 heridos",
+     "03:14 hora local del sábado",
+     "No descartan sabotaje"
+    ]
+   },
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Sheinbaum y el papa León XIV hablan por teléfono",
+    "texto": "La presidenta Claudia Sheinbaum conversó con el papa León XIV este 12 de diciembre, en plena celebración de la Virgen de Guadalupe. En la llamada reiteró la invitación para que visite México. Según Sheinbaum, fue una conversación cálida y cordial, y coincidieron en trabajar por la paz y los derechos humanos. También tocaron la migración y la contribución de los mexicanos en Estados Unidos. El Vaticano informó que se habló de la criminalidad ligada al narcotráfico.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Ciudad del Vaticano",
+    "datos": [
+     "12 de diciembre",
+     "Invitación a visitar México",
+     "Criminalidad y narcotráfico"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

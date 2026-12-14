@@ -1,40 +1,5 @@
 [
  {
-  "cuando": "2026-12-11T05:02:53-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-  "link": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "eisenkot",
-   "gadi",
-   "israel",
-   "netanyahu"
-  ],
-  "video": "https://youtube.com/shorts/quFE4NqiCws"
- },
- {
-  "cuando": "2026-12-11T12:03:16-08:00",
-  "origen": "franja-manana",
-  "titulo": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
-  "link": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "muere",
-   "punch"
-  ],
-  "video": "https://youtube.com/shorts/iJYHY3Q-wU8"
- },
- {
-  "cuando": "2026-12-11T12:03:16-08:00",
-  "origen": "franja-manana",
-  "titulo": "Mundial Femenil 2027: Así quedaron los grupos del torneo",
-  "link": "https://amp.milenio.com/futbol-internacional/mundial/mundial-femenil-2027-como-quedaron-los-grupos-del-torneo",
-  "entidades": [
-   "femenil",
-   "mundial"
-  ],
-  "video": "https://youtube.com/shorts/iJYHY3Q-wU8"
- },
- {
   "cuando": "2026-12-11T15:02:42-08:00",
   "origen": "franja-tarde",
   "titulo": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
@@ -214,5 +179,18 @@
    "majors"
   ],
   "video": "https://youtube.com/shorts/w_TFqIexSgw"
+ },
+ {
+  "cuando": "2026-12-14T12:06:41-08:00",
+  "origen": "franja-manana",
+  "titulo": "Sheinbaum nombra a Guadalupe Silva como directora del IPN",
+  "link": "https://elpais.com/mexico/2026-12-14/sheinbaum-nombra-a-guadalupe-silva-como-directora-del-ipn.html",
+  "entidades": [
+   "guadalupe",
+   "ipn",
+   "sheinbaum",
+   "silva"
+  ],
+  "video": "https://youtube.com/shorts/hxQTuzx3efA"
  }
 ]

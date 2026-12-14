@@ -1,35 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T13:01:25+00:00",
-  "archivo": "2484_berryessa_road.jpg",
-  "termino": "Jensen Huang"
- },
- {
-  "cuando": "2026-12-10T13:01:26+00:00",
-  "archivo": "6600gt_gpu.jpg",
-  "termino": "Nvidia"
- },
- {
-  "cuando": "2026-12-10T13:01:26+00:00",
-  "archivo": "gadi-eizenkot-at-combat-engineering-memorial-2016.jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
-  "cuando": "2026-12-10T13:01:27+00:00",
-  "archivo": "pikiwiki_israel_7260_knesset-room.jpg",
-  "termino": "Knéset"
- },
- {
-  "cuando": "2026-12-10T20:01:10+00:00",
-  "archivo": "33rd_apec_economic_leaders'_meeting_(apec_china_2026)_group_photo.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-10T20:01:11+00:00",
-  "archivo": "palacio_nacional,_sintra,_portugal,_2019-05-25,_dd_13.jpg",
-  "termino": "Palacio Nacional"
- },
- {
   "cuando": "2026-12-10T23:01:15+00:00",
   "archivo": "gadi_aizenkot_1978.jpg",
   "termino": "Gadi Eisenkot"
@@ -218,5 +188,15 @@
   "cuando": "2026-12-14T13:01:24+00:00",
   "archivo": "lee_majors_six_million_dollar_man_composite_1975.jpg",
   "termino": "The Six Million Dollar Man"
+ },
+ {
+  "cuando": "2026-12-14T20:05:50+00:00",
+  "archivo": "instituto_politecnico_nacional_-_panoramio.jpg",
+  "termino": "Instituto Politécnico Nacional"
+ },
+ {
+  "cuando": "2026-12-14T20:05:51+00:00",
+  "archivo": "33rd_apec_economic_leaders'_meeting_(apec_china_2026)_group_photo.jpg",
+  "termino": "Claudia Sheinbaum"
  }
 ]

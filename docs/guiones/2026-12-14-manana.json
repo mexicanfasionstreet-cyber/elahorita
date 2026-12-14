@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 100,
+ "segundos_estimados": 37.0,
+ "historias": [
+  {
+   "titulo": "Sheinbaum nombra a Guadalupe Silva como directora del IPN",
+   "link": "https://elpais.com/mexico/2026-12-14/sheinbaum-nombra-a-guadalupe-silva-como-directora-del-ipn.html",
+   "seccion": "politica",
+   "medios": 13,
+   "score": 97.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Instituto_Politecnico_Nacional_-_panoramio.jpg/1280px-Instituto_Politecnico_Nacional_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "ArCaRa",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Instituto_Politecnico_Nacional_-_panoramio.jpg",
+    "credito": "ArCaRa (CC BY 3.0), Wikimedia Commons",
+    "termino": "Instituto Politécnico Nacional",
+    "archivo": "Instituto_Politecnico_Nacional_-_panoramio.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg/1280px-33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "President Bongbong Marcos / Presidential Communications Office",
+    "pagina": "https://commons.wikimedia.org/wiki/File:33rd_APEC_Economic_Leaders%27_Meeting_(APEC_China_2026)_group_photo.jpg",
+    "credito": "President Bongbong Marcos / Presidential Communications Office (Public domain), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "33rd_APEC_Economic_Leaders'_Meeting_(APEC_China_2026)_group_photo.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum nombra a Guadalupe Silva directora del IPN",
+  "gancho": "El Politécnico Nacional ya tiene nueva directora y la presidenta lo anunció en redes.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "La presidenta Claudia Sheinbaum confirmó en redes sociales el nombramiento de Guadalupe Silva como nueva directora general del Instituto Politécnico Nacional. Silva es ingeniera química y llega a encabezar el IPN. El anuncio lo hizo la propia presidenta a través de sus cuentas, sin que hasta ahora se conozcan más detalles del proceso. Con este nombramiento, el IPN queda bajo la dirección de una ingeniera química. No se ha informado cuándo tomará posesión ni qué otros cambios acompañan la decisión.",
+    "foto": "Instituto Politécnico Nacional",
+    "foto2": "Claudia Sheinbaum",
+    "datos": [
+     "Ingeniera química",
+     "Directora general del IPN",
+     "Anuncio en redes sociales"
+    ],
+    "pantalla": "Sheinbaum nombra a Guadalupe Silva en el IPN"
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos informando.",
+  "gancho_pantalla": "NUEVA DIRECTORA DEL IPN"
+ }
+}

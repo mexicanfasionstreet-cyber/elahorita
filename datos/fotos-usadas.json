@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T04:01:12+00:00",
-  "archivo": "palacio_municipal_(tlalpan)_2012-09-09_14-26-43.jpg",
-  "termino": "Tlalpan"
- },
- {
-  "cuando": "2026-12-10T04:01:12+00:00",
-  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
-  "termino": "Ciudad de México"
- },
- {
-  "cuando": "2026-12-10T04:01:12+00:00",
-  "archivo": "jensen_huang_stanford_2026-04-30_010_(cropped).jpg",
-  "termino": "Jensen Huang"
- },
- {
-  "cuando": "2026-12-10T04:01:12+00:00",
-  "archivo": "2788-2888_san_tomas_expwy.jpg",
-  "termino": "Nvidia"
- },
- {
   "cuando": "2026-12-10T13:01:25+00:00",
   "archivo": "2484_berryessa_road.jpg",
   "termino": "Jensen Huang"
@@ -228,5 +208,15 @@
   "cuando": "2026-12-14T04:01:08+00:00",
   "archivo": "atlantiscondominium.jpg",
   "termino": "Miami"
+ },
+ {
+  "cuando": "2026-12-14T13:01:24+00:00",
+  "archivo": "britt_ekland_lee_majors_six_million_dollar_man_1973.jpg",
+  "termino": "Lee Majors"
+ },
+ {
+  "cuando": "2026-12-14T13:01:24+00:00",
+  "archivo": "lee_majors_six_million_dollar_man_composite_1975.jpg",
+  "termino": "The Six Million Dollar Man"
  }
 ]

@@ -1,3 +1,72 @@
-2026-12-14 04:55 Tijuana · franja pendiente: ninguna
+2026-12-14 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (24.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 62
+
+1130 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+537 nuevas, 48380 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  269 historias desde 13 20:00
+    98.8 peso  28.0 · Earthquake in Northwest China Kills at Least 62
+    79.6 peso  29.5 · Se termina la leyenda de El hombre nuclear; Lee Majors falleció a los 
+    77.7 peso  12.0 · Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks
+    74.9 peso  18.0 · ¡Cruz Azul es bicampeón del futbol mexicano!
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-14-madrugada.json --link https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html --previo  --reserva https://www.jornada.com.mx/2026/12/14/espectaculos/a06n1esp --reserva https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
+  (7.3 s)
+  material nota 1: 0 palabras de https://www.nytimes.com/2026/12/14/world/asia/china-earthqua
+aviso: la nota 1 tiene poco material (18 palabras); se quita
+  material nota 1: 500 palabras de https://www.jornada.com.mx/2026/12/14/espectaculos/a06n1esp
+aviso: se usa la historia de reserva: Se termina la leyenda de El hombre nuclear; Lee Majors falle
+--- GUION (ia) · 1 nota(s) · 125 palabras ~ 46 s ---
+
+TITULO YOUTUBE: Muere Lee Majors, protagonista de El hombre nuclear, a los 87 años
+GANCHO: El hombre nuclear se apagó: así despidió su esposa al actor que marcó a una generación.
+
+[CULTURA] Murió Lee Majors, el actor estadunidense que dio vida a Steve Austin en El hombre nuclear. Tenía 87 años. Su esposa, Faith Majors, dijo en un comunicado a la revista People que falleció pacíficamente el sábado. La serie se transmitió de 1974 a 1978, durante cinco temporadas, y se volvió un fenómeno de la cultura pop. Ahí interpretaba a un agente secreto reconstruido con prótesis biónicas tras un accidente. También protagonizó Profesión peligro y participó en La mujer biónica. Su viuda contó que compartieron casi 32 años y que los planes para celebrar su vida se anunciarán el próximo año.
+
+CIERRE: Síguenos en El Ahorita para más noticias como esta.
+
+  fuente: Se termina la leyenda de El hombre nuclear; Lee Majors falleció a los  (7 medios)
+  foto nota 1: Lee Majors -> ABC Television (Public domain), Wikimedia Commons
+  foto2 nota 1: The Six Million Dollar Man -> ABC Television (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-14-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-14-madrugada.json
+  (9.2 s)
+guion 2026-12-14-madrugada.json · 125 palabras · proveedor elevenlabs
+
+  gancho     5.92 s  [elevenlabs]  16 palabras con tiempo  El hombre nuclear se apagó: así despidió su …
+  nota1     42.56 s  [elevenlabs]  100 palabras con tiempo  Murió Lee Majors, el actor estadunidense que…
+  cierre     3.44 s  [elevenlabs]  9 palabras con tiempo  Síguenos en El Ahorita para más noticias com…
+
+total voz: 52.76 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-14-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-14-madrugada.json
+  (70.9 s)
+  diapositiva 00-gancho.png · tomas: principal(6.2)
+  diapositiva 01-nota1.png · tomas: principal(3.1) limpia(3.1) dato(3.0) foto2(3.5) principal(3.5) dato(3.0) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) dato(3.0) foto2(2.5)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 117 estados · 791 cuadros · 52.8 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-14-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-14-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-14-madrugada-portada.jpg
+duracion: 52.8 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-14-madrugada.mp4
+  titulo: Muere Lee Majors, protagonista de El hombre nuclear, a los 87 años
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/w_TFqIexSgw
+

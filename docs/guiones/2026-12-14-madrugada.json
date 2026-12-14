@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 125,
+ "segundos_estimados": 46.3,
+ "historias": [
+  {
+   "titulo": "Se termina la leyenda de El hombre nuclear; Lee Majors falleció a los 87 años",
+   "link": "https://www.jornada.com.mx/2026/12/14/espectaculos/a06n1esp",
+   "seccion": "cultura",
+   "medios": 7,
+   "score": 79.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Britt_Ekland_Lee_Majors_Six_Million_Dollar_Man_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "ABC Television",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Britt_Ekland_Lee_Majors_Six_Million_Dollar_Man_1973.jpg",
+    "credito": "ABC Television (Public domain), Wikimedia Commons",
+    "termino": "Lee Majors",
+    "archivo": "Britt_Ekland_Lee_Majors_Six_Million_Dollar_Man_1973.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lee_Majors_Six_Million_Dollar_Man_composite_1975.jpg/1280px-Lee_Majors_Six_Million_Dollar_Man_composite_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "ABC Television",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lee_Majors_Six_Million_Dollar_Man_composite_1975.jpg",
+    "credito": "ABC Television (Public domain), Wikimedia Commons",
+    "termino": "The Six Million Dollar Man",
+    "archivo": "Lee_Majors_Six_Million_Dollar_Man_composite_1975.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Lee Majors, protagonista de El hombre nuclear, a los 87 años",
+  "gancho": "El hombre nuclear se apagó: así despidió su esposa al actor que marcó a una generación.",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "texto": "Murió Lee Majors, el actor estadunidense que dio vida a Steve Austin en El hombre nuclear. Tenía 87 años. Su esposa, Faith Majors, dijo en un comunicado a la revista People que falleció pacíficamente el sábado. La serie se transmitió de 1974 a 1978, durante cinco temporadas, y se volvió un fenómeno de la cultura pop. Ahí interpretaba a un agente secreto reconstruido con prótesis biónicas tras un accidente. También protagonizó Profesión peligro y participó en La mujer biónica. Su viuda contó que compartieron casi 32 años y que los planes para celebrar su vida se anunciarán el próximo año.",
+    "foto": "Lee Majors",
+    "foto2": "The Six Million Dollar Man",
+    "datos": [
+     "87 años",
+     "Cinco temporadas, de 1974 a 1978",
+     "Casi 32 años de matrimonio"
+    ],
+    "pantalla": "Muere Lee Majors a los 87 años"
+   }
+  ],
+  "cierre": "Síguenos en El Ahorita para más noticias como esta.",
+  "gancho_pantalla": "ADIOS AL HOMBRE NUCLEAR"
+ }
+}

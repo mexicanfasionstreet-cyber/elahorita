@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T20:03:13-08:00",
-  "origen": "franja-noche",
-  "titulo": "Reunión con la presidenta Claudia Sheinbaum sirvió para evaluar pendientes con Hidalgo, adelantó Julio Menchac",
-  "link": "https://amp.milenio.com/politica/visita-claudia-sheinbaum-sirvio-evaluar-pendientes-hidalgo",
-  "entidades": [
-   "claudia",
-   "hidalgo",
-   "menchac",
-   "reunion",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/_Q_4uJ5ocPg"
- },
- {
   "cuando": "2026-12-11T05:02:53-08:00",
   "origen": "franja-madrugada",
   "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
@@ -217,5 +203,16 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/Egcc1cMq9YQ"
+ },
+ {
+  "cuando": "2026-12-14T05:02:47-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Se termina la leyenda de El hombre nuclear; Lee Majors falleció a los 87 años",
+  "link": "https://www.jornada.com.mx/2026/12/14/espectaculos/a06n1esp",
+  "entidades": [
+   "lee",
+   "majors"
+  ],
+  "video": "https://youtube.com/shorts/w_TFqIexSgw"
  }
 ]

@@ -205,6 +205,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12141201": {
+   "n1": {
+    "titulo": "Sheinbaum nombra a Guadalupe Silva como directora del IPN",
+    "link": "https://elpais.com/mexico/2026-12-14/sheinbaum-nombra-a-guadalupe-silva-como-directora-del-ipn.html",
+    "score": 97.2,
+    "medios": 13,
+    "peso": 46.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+    "link": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+    "score": 93.7,
+    "medios": 10,
+    "peso": 40.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n3": {
+    "titulo": "Guerra en Ucrania: Rusia decreta varias treguas durante las fiestas de fin de año",
+    "link": "https://www.france24.com/es/europa/20261214-guerra-en-ucrania-rusia-decreta-varias-treguas-durante-las-fiestas-de-fin-de-a%C3%B1o",
+    "score": 79.8,
+    "medios": 4,
+    "peso": 14.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
+ },
+ "ultimo_lote": {
+  "id": "12141201",
+  "cuando": "2026-12-14T12:01:21-08:00",
+  "opciones": 3
  }
 }

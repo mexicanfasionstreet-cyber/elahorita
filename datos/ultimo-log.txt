@@ -1,3 +1,20 @@
-2026-12-14 11:55 Tijuana · franja pendiente: ninguna
+2026-12-14 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (23.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 53
+  ! Sismologico: HTTPError: HTTP Error 429: Too Many Requests
+
+1165 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+598 nuevas, 48978 en 30 dias)
+
+  secciones revisadas con IA: 6 cambio(s)
+  235 historias desde 14 05:00
+    97.2 peso  46.5 · Sheinbaum nombra a Guadalupe Silva como directora del IPN
+    93.7 peso  40.5 · Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China
+    79.8 peso  14.0 · Guerra en Ucrania: Rusia decreta varias treguas durante las fiestas de
+    78.7 peso  16.0 · La fiesta celeste sigue: miles celebran el bicampeonato de Cruz Azul e
+  caso especial: se pregunta

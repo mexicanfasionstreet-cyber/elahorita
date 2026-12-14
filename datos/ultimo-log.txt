@@ -1,3 +1,80 @@
-2026-12-13 19:55 Tijuana · franja pendiente: ninguna
+2026-12-13 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (22.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 77
+
+1082 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+335 nuevas, 47843 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  150 historias desde 13 15:00
+    87.7 peso  25.5 · Canada's former Prime Minister Paul Martin dies aged 88
+    86.5 peso  16.5 · Sheinbaum presenta oportunidades del Plan México a líderes empresarial
+    84.9 peso  15.5 · Un terremoto golpea China y deja al menos 39 muertos
+    84.4 peso  19.0 · Clara Luz Flores arranca precampaña por la gubernatura de Nuevo León a
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-13-noche.json --link https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss --previo  --link https://lopezdoriga.com/economia-y-finanzas/sheinbaum-presenta-oportunidades-del-plan-mexico-a-lideres-empresariales-de-estados-unidos/ --previo  --reserva https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-al-menos-39-muertos.html --reserva https://24-horas.mx/mexico/politica/clara-luz-flores-arranca-precampana-por-la-gubernatura-de-nuevo-leon-arropada-por-morena-pt-y-verde/
+  (8.7 s)
+t_medium=
+  material nota 2: 449 palabras de https://lopezdoriga.com/economia-y-finanzas/sheinbaum-presen
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 177 palabras ~ 66 s ---
+
+TITULO YOUTUBE: Muere Paul Martin, ex primer ministro de Canadá, a los 88 años
+GANCHO: Canadá despide al primer ministro que dejó las cuentas en orden y abrió el matrimonio igualitario.
+
+[MUNDO] Murió Paul Martin, el primer ministro número 21 de Canadá, a los 88 años. Su familia informó que falleció por causas naturales un domingo. Gobernó de 2003 a 2006 al frente del Partido Liberal, con un Parlamento minoritario. Antes fue ministro de Finanzas y se le atribuye haber eliminado el déficit federal y generado superávit. El actual primer ministro, Mark Carney, dijo que Martin dedicó su vida al país y deja un legado extraordinario de servicio público.
+
+[POLITICA] La presidenta Claudia Sheinbaum presentó en Miami el Plan México ante el Business Roundtable, que reúne a más de 250 directores generales de empresas de Estados Unidos. Destacó el acceso preferencial a los mercados de América del Norte, la estabilidad macroeconómica y el talento de los trabajadores. La Cancillería informó que México recibió 43 mil 90 millones de dólares de inversión extranjera directa entre enero y septiembre de 2026, un máximo histórico para ese periodo.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Canada's former Prime Minister Paul Martin dies aged 88 (6 medios)
+  fuente: Sheinbaum presenta oportunidades del Plan México a líderes empresarial (5 medios)
+  foto nota 1: Paul Martin -> Kate Gottli on Flickr (CC BY-SA 2.0), Wikimedia Commons
+  foto2 nota 1: Mark Carney -> Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Claudia Sheinbaum -> Ricardo Stuckert/PR (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: Miami -> Averette at English Wikipedia (CC BY 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-13-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-13-noche.json
+  (10.5 s)
+guion 2026-12-13-noche.json · 177 palabras · proveedor elevenlabs
+
+  gancho     5.52 s  [elevenlabs]  16 palabras con tiempo  Canadá despide al primer ministro que dejó l…
+  nota1     30.24 s  [elevenlabs]  77 palabras con tiempo  Murió Paul Martin, el primer ministro número…
+  nota2     30.88 s  [elevenlabs]  75 palabras con tiempo  La presidenta Claudia Sheinbaum presentó en …
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 70.80 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-13-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-13-noche.json
+  (73.4 s)
+  diapositiva 00-gancho.png · tomas: principal(5.8)
+  diapositiva 01-nota1.png · tomas: principal(4.2) dato(3.0) limpia(3.2) dato(3.0) foto2(4.3) principal(4.3) limpia(4.3) foto2(4.3)
+  diapositiva 02-nota2.png · tomas: principal(3.3) limpia(3.3) dato(3.0) foto2(3.7) principal(3.7) limpia(3.7) dato(3.0) foto2(3.8) principal(3.8)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video nota2: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 169 estados · 1062 cuadros · 70.8 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-13-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-13-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-13-noche-portada.jpg
+duracion: 70.8 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-13-noche.mp4
+  titulo: Muere Paul Martin, ex primer ministro de Canadá, a los 88 años
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/Egcc1cMq9YQ
+

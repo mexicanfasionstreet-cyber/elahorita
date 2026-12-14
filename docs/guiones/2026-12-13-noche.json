@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 177,
+ "segundos_estimados": 65.6,
+ "historias": [
+  {
+   "titulo": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 87.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Paul_Martin_in_2006_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Kate Gottli on Flickr",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Paul_Martin_in_2006_(3x4).jpg",
+    "credito": "Kate Gottli on Flickr (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Paul Martin",
+    "archivo": "Paul_Martin_in_2006_(3x4).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/1280px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Mark Carney",
+    "archivo": "Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg"
+   }
+  },
+  {
+   "titulo": "Sheinbaum presenta oportunidades del Plan México a líderes empresariales de Estados Unidos",
+   "link": "https://lopezdoriga.com/economia-y-finanzas/sheinbaum-presenta-oportunidades-del-plan-mexico-a-lideres-empresariales-de-estados-unidos/",
+   "seccion": "politica",
+   "medios": 5,
+   "score": 86.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg/1280px-18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Ricardo Stuckert/PR",
+    "pagina": "https://commons.wikimedia.org/wiki/File:18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg",
+    "credito": "Ricardo Stuckert/PR (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "18.04.2026_-_Almoço_oferecido_pelo_Presidente_da_República_da_Colômbia_-_55215500425.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Atlantiscondominium.jpg/1280px-Atlantiscondominium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "Averette at English Wikipedia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Atlantiscondominium.jpg",
+    "credito": "Averette at English Wikipedia (CC BY 3.0), Wikimedia Commons",
+    "termino": "Miami",
+    "archivo": "Atlantiscondominium.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Paul Martin, ex primer ministro de Canadá, a los 88 años",
+  "gancho": "Canadá despide al primer ministro que dejó las cuentas en orden y abrió el matrimonio igualitario.",
+  "gancho_pantalla": "CANADÁ DESPIDE A MARTIN",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Muere Paul Martin, ex primer ministro de Canadá",
+    "texto": "Murió Paul Martin, el primer ministro número 21 de Canadá, a los 88 años. Su familia informó que falleció por causas naturales un domingo. Gobernó de 2003 a 2006 al frente del Partido Liberal, con un Parlamento minoritario. Antes fue ministro de Finanzas y se le atribuye haber eliminado el déficit federal y generado superávit. El actual primer ministro, Mark Carney, dijo que Martin dedicó su vida al país y deja un legado extraordinario de servicio público.",
+    "foto": "Paul Martin",
+    "foto2": "Mark Carney",
+    "datos": [
+     "88 años",
+     "Primer ministro de 2003 a 2006",
+     "Acuerdo de salud por 41 mil mdd"
+    ]
+   },
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Sheinbaum presenta el Plan México en Miami",
+    "texto": "La presidenta Claudia Sheinbaum presentó en Miami el Plan México ante el Business Roundtable, que reúne a más de 250 directores generales de empresas de Estados Unidos. Destacó el acceso preferencial a los mercados de América del Norte, la estabilidad macroeconómica y el talento de los trabajadores. La Cancillería informó que México recibió 43 mil 90 millones de dólares de inversión extranjera directa entre enero y septiembre de 2026, un máximo histórico para ese periodo.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Miami",
+    "datos": [
+     "Más de 250 directores generales",
+     "43 mil 90 mdd de inversión",
+     "PIB creció 3.3 por ciento"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

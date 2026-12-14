@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 163,
+ "segundos_estimados": 60.4,
+ "historias": [
+  {
+   "titulo": "La fiesta celeste sigue: miles celebran el bicampeonato de Cruz Azul en el Ángel",
+   "link": "https://lopezdoriga.com/deportes/la-fiesta-celeste-sigue-miles-celebran-el-bicampeonato-de-cruz-azul-en-el-angel/",
+   "seccion": "deportes",
+   "medios": 6,
+   "score": 86.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Angel_de_la_independencia170409.jpg/1280px-Angel_de_la_independencia170409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Carlos Valenzuela",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Angel_de_la_independencia170409.jpg",
+    "credito": "Carlos Valenzuela (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ángel de la Independencia",
+    "archivo": "Angel_de_la_independencia170409.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_a%C3%A9rea_del_Paseo_de_la_Reforma_desde_el_Castillo_de_Chapultepec.jpg/1280px-Vista_a%C3%A9rea_del_Paseo_de_la_Reforma_desde_el_Castillo_de_Chapultepec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Paseo_de_la_Reforma_desde_el_Castillo_de_Chapultepec.jpg",
+    "credito": "ProtoplasmaKid (CC BY 4.0), Wikimedia Commons",
+    "termino": "Paseo de la Reforma",
+    "archivo": "Vista_aérea_del_Paseo_de_la_Reforma_desde_el_Castillo_de_Chapultepec.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Cruz Azul celebra su bicampeonato en el Ángel de la Independencia",
+  "gancho": "La fiesta celeste no terminó en la cancha: este lunes volvió a llenar Reforma.",
+  "notas": [
+   {
+    "kicker": "DEPORTES",
+    "pantalla": "Miles celebran el bicampeonato de Cruz Azul en el Ángel",
+    "texto": "Miles de aficionados de Cruz Azul se reunieron este lunes 14 de diciembre en el Ángel de la Independencia para seguir los festejos por el bicampeonato de Liga MX. El club convocó a la celebración a las 12:00 horas y el capitán Erik Lira se sumó a la invitación. Se previó un recorrido de los futbolistas en Turibús desde las inmediaciones de la Diana Cazadora hasta el Ángel, con afectaciones vehiculares en Paseo de la Reforma y calles aledañas. La concentración dio continuidad a la fiesta iniciada durante la madrugada, entre banderas, camisetas y cánticos celestes. La Máquina consiguió su undécimo título y su primer bicampeonato en torneos cortos bajo la dirección de Joel Huiqui, tras la final ante Chivas, que terminó con empate global de 3-3 y se resolvió en penales, donde Cruz Azul ganó 5-4.",
+    "foto": "Ángel de la Independencia",
+    "foto2": "Paseo de la Reforma",
+    "datos": [
+     "Bicampeonato de Liga MX",
+     "Recorrido en Turibús",
+     "Penales 5-4 ante Chivas"
+    ]
+   }
+  ],
+  "cierre": "Así se vive el bicampeonato celeste. Soy El Ahorita y aquí seguimos.",
+  "gancho_pantalla": "CRUZ AZUL FESTEJA EN REFORMA"
+ }
+}

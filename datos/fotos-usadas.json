@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-11T13:01:16+00:00",
-  "archivo": "gadi_eisenkot_2_(cropped).jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
-  "cuando": "2026-12-11T13:01:16+00:00",
-  "archivo": "benjamin_netanyahu,_february_2023.jpg",
-  "termino": "Benjamín Netanyahu"
- },
- {
   "cuando": "2026-12-11T20:01:15+00:00",
   "archivo": "ichikawa_montage.jpg",
   "termino": "Ichikawa"
@@ -187,6 +177,16 @@
  {
   "cuando": "2026-12-15T13:01:15+00:00",
   "archivo": "museo-del-oro-fachada_(27842494739).jpg",
+  "termino": "Bogotá"
+ },
+ {
+  "cuando": "2026-12-15T20:01:13+00:00",
+  "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(close_crop).jpg",
+  "termino": "Abelardo de la Espriella"
+ },
+ {
+  "cuando": "2026-12-15T20:01:13+00:00",
+  "archivo": "2017_bogotá_basílica_del_señor_caído_de_monserrate.jpg",
   "termino": "Bogotá"
  }
 ]

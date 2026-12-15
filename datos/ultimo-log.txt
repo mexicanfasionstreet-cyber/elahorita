@@ -1,3 +1,71 @@
-2026-12-15 11:55 Tijuana · franja pendiente: ninguna
+2026-12-15 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (22.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 60
+
+1210 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+591 nuevas, 50800 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  215 historias desde 15 05:00
+    98.9 peso  30.5 · Sheinbaum saluda a Trump en Cumbre del G20: "Acordamos conversar pront
+    97.3 peso  26.0 · De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus di
+    90.0 peso  26.5 · UIF promueve bloqueo de cuentas de Samuel García
+    80.3 peso  18.5 · América y Rayadas: fechas de la final del Apertura 2026 de la Liga MX 
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-manana.json --link https://24-horas.mx/mexico/sheinbaum-saluda-a-trump-en-cumbre-del-g20-acordamos-conversar-pronto/ --previo  --link https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss --previo De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia --reserva https://www.jornada.com.mx/2026/12/15/politica/010n2pol --reserva https://24-horas.mx/dxt/america-rayadas-fechas-final-liga-mx-femenil-apertura-2026/
+  (6.6 s)
+  material nota 1: 0 palabras de https://24-horas.mx/mexico/sheinbaum-saluda-a-trump-en-cumbr
+  material nota 2: 468 palabras de https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=R
+aviso: la nota 1 tiene poco material (40 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 148 palabras ~ 55 s ---
+
+TITULO YOUTUBE: De la Espriella rompe relaciones con Cuba y Nicaragua y da 24 horas a diplomáticos
+GANCHO: Colombia corta con Cuba y Nicaragua y les da un día para sacar a sus diplomáticos.
+
+[MUNDO] El presidente de Colombia, Abelardo de la Espriella, anunció la ruptura de relaciones con Cuba y Nicaragua. Dio a los diplomáticos de ambos países un plazo de 24 horas para abandonar territorio colombiano, contadas desde la notificación oficial. La Cancillería coordinará su salida. En un discurso televisado, acusó a los dos gobiernos de violar los derechos humanos y de refugiar a criminales. Dijo que Colombia no tendrá relaciones con regímenes autoritarios, y que la decisión no va contra los pueblos de Cuba y Nicaragua, sino contra los tiranos. Mencionó detenciones arbitrarias y persecución de opositores en Cuba, y la concentración del poder en Nicaragua. Al asumir la presidencia, el pasado 7 de agosto, ya había cerrado las embajadas en La Habana y Managua.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus di (6 medios)
+  foto nota 1: Abelardo de la Espriella -> Abelardo de la Espriella (CC0), Wikimedia Commons
+  foto2 nota 1: Bogotá -> Felipe Restrepo Acosta (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-manana.json
+  (9.7 s)
+guion 2026-12-15-manana.json · 148 palabras · proveedor elevenlabs
+
+  gancho     5.12 s  [elevenlabs]  16 palabras con tiempo  Colombia corta con Cuba y Nicaragua y les da…
+  nota1     48.80 s  [elevenlabs]  123 palabras con tiempo  El presidente de Colombia, Abelardo de la Es…
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 57.96 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-15-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-manana.json
+  (69.8 s)
+  diapositiva 00-gancho.png · tomas: principal(5.4)
+  diapositiva 01-nota1.png · tomas: principal(4.7) limpia(4.7) dato(3.0) foto2(4.9) principal(4.9) limpia(4.9) foto2(4.9) principal(4.9) limpia(4.9) foto2(4.9) dato(2.5)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 11 tomas
+  video cierre: 1 tomas
+subtitulos: 140 estados · 869 cuadros · 58.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-15-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-manana-portada.jpg
+duracion: 57.9 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-manana.mp4
+  titulo: De la Espriella rompe relaciones con Cuba y Nicaragua y da 24 horas a diplomáticos
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/vOYfDeBp-1M
+

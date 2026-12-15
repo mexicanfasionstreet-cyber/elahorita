@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 100,
+ "segundos_estimados": 37.0,
+ "historias": [
+  {
+   "titulo": "Sheinbaum y Trump siguen sin un acuerdo arancelario tras encontrarse en la cumbre del G20",
+   "link": "https://lopezdoriga.com/internacional/sheinbaum-y-trump-siguen-sin-un-acuerdo-arancelario-tras-encontrarse-en-la-cumbre-del-g20/",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 89.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Claudia_Sheinbaum_Mark_Carney_Argentina_v_Spain_19_July_2026-282.jpg/1280px-Claudia_Sheinbaum_Mark_Carney_Argentina_v_Spain_19_July_2026-282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_Mark_Carney_Argentina_v_Spain_19_July_2026-282.jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_Mark_Carney_Argentina_v_Spain_19_July_2026-282.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum y Trump no cierran acuerdo arancelario en el G20",
+  "gancho": "Se saludaron, hablaron un momento y quedaron de seguir trabajando, pero sin acuerdo a la vista.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "Claudia Sheinbaum reconoció que todavía no hay acuerdo arancelario con Donald Trump. Se encontraron en la cumbre del G20 en Doral, Florida, y solo intercambiaron algunas palabras. La presidenta dijo que quedaron de seguir trabajando y que las negociaciones continúan. También consideró poco probable una reunión bilateral durante la cumbre, aunque aseguró que eso no afecta las pláticas. Ambos países aplazaron desde el viernes la firma del acuerdo y la próxima semana habrá nuevas reuniones.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Cumbre del G20 en Doral",
+     "Firma aplazada desde el viernes",
+     "Nuevas reuniones la próxima semana"
+    ],
+    "pantalla": "Sheinbaum y Trump sin acuerdo arancelario"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "SHEINBAUM Y TRUMP EN EL G20"
+ }
+}

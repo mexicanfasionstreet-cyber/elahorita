@@ -1,35 +1,5 @@
 [
  {
-  "cuando": "2026-12-10T23:01:15+00:00",
-  "archivo": "gadi_aizenkot_1978.jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
-  "cuando": "2026-12-10T23:01:15+00:00",
-  "archivo": "israeli_legislative_election_2019_ballots_(4).jpg",
-  "termino": "Knéset"
- },
- {
-  "cuando": "2026-12-10T23:01:16+00:00",
-  "archivo": "tucanes_de_tijuana.jpg",
-  "termino": "Los Tucanes de Tijuana"
- },
- {
-  "cuando": "2026-12-10T23:01:16+00:00",
-  "archivo": "panoramica_paseo_del_rio.jpg",
-  "termino": "Tijuana"
- },
- {
-  "cuando": "2026-12-11T00:15:48+00:00",
-  "archivo": "2009_05_18_netanyahu_clinton.jpg",
-  "termino": "Benjamín Netanyahu"
- },
- {
-  "cuando": "2026-12-11T00:15:49+00:00",
-  "archivo": "jerusalem_menora_knesset.jpg",
-  "termino": "Knéset"
- },
- {
   "cuando": "2026-12-11T04:01:15+00:00",
   "archivo": "biden_sheinbuam.jpg",
   "termino": "Claudia Sheinbaum"
@@ -208,5 +178,15 @@
   "cuando": "2026-12-14T23:01:14+00:00",
   "archivo": "vista_aérea_del_paseo_de_la_reforma_desde_el_castillo_de_chapultepec.jpg",
   "termino": "Paseo de la Reforma"
+ },
+ {
+  "cuando": "2026-12-15T04:01:06+00:00",
+  "archivo": "claudia_sheinbaum_mark_carney_argentina_v_spain_19_july_2026-282.jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-15T04:01:06+00:00",
+  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
+  "termino": "Donald Trump"
  }
 ]

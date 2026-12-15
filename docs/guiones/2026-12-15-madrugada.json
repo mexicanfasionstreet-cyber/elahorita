@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 159,
+ "segundos_estimados": 58.9,
+ "historias": [
+  {
+   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+   "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 9,
+   "score": 91.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg/1280px-Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Abelardo de la Espriella",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_(cropped).jpg",
+    "credito": "Abelardo de la Espriella (CC0), Wikimedia Commons",
+    "termino": "Abelardo de la Espriella",
+    "archivo": "Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/1280px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Actividad Cultural Banco de la República",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Museo-del-Oro-Fachada_(27842494739).jpg",
+    "credito": "Actividad Cultural Banco de la República (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Bogotá",
+    "archivo": "Museo-del-Oro-Fachada_(27842494739).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y expulsa a sus diplomáticos",
+  "gancho": "Colombia da 24 horas a los diplomáticos de Cuba y Nicaragua para salir del país.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El presidente de Colombia, Abelardo de la Espriella, anunció la ruptura de relaciones con Cuba y Nicaragua. Dio a los diplomáticos de ambos países un plazo de 24 horas para abandonar territorio colombiano, contadas desde la notificación oficial. La Cancillería coordinará su salida. En un discurso televisado, acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales. Dijo que Colombia no tendrá relaciones con regímenes autoritarios y que la decisión no va contra los pueblos, sino contra los tiranos. Citó denuncias de la CIDH y de organismos de Naciones Unidas sobre detenciones arbitrarias y persecución de opositores en Cuba, y concentración del poder en Nicaragua. De la Espriella, que sucedió a Gustavo Petro el 7 de agosto, recordó que al asumir cerró las embajadas en La Habana y Managua.",
+    "foto": "Abelardo de la Espriella",
+    "foto2": "Bogotá",
+    "datos": [
+     "24 horas para salir",
+     "Ruptura con Cuba y Nicaragua",
+     "Sucedió a Petro el 7 de agosto"
+    ],
+    "pantalla": "Colombia rompe relaciones con Cuba y Nicaragua"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "COLOMBIA ROMPE RELACIONES"
+ }
+}

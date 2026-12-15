@@ -1,26 +1,4 @@
 {
- "2026-12-08": [
-  {
-   "hora": "05:03",
-   "id": "DXubPmYqsao",
-   "titulo": "Trump amenaza con retirar tropas de Europa y Asia si hay cierre de gobierno"
-  },
-  {
-   "hora": "12:03",
-   "id": "jcYc4rqAI5U",
-   "titulo": "Frank Miller muere a los 69 años y la AfD gobernará Sajonia-Anhalt"
-  },
-  {
-   "hora": "15:02",
-   "id": "bYBNmVLxJ6w",
-   "titulo": "El Barcelona le gana al Manchester City y ya luce ritmo de Champions"
-  },
-  {
-   "hora": "20:06",
-   "id": "wetzcxfUXiE",
-   "titulo": "Sasha Sokol acusa a Luis de Llano de incumplir sentencia otra vez"
-  }
- ],
  "2026-12-09": [
   {
    "hora": "05:02",
@@ -156,6 +134,13 @@
    "hora": "20:02",
    "id": "M3ViJRkfIdc",
    "titulo": "Sheinbaum y Trump no cierran acuerdo arancelario en el G20"
+  }
+ ],
+ "2026-12-15": [
+  {
+   "hora": "05:02",
+   "id": "MmckLJFNc6k",
+   "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y expulsa a sus diplomáticos"
   }
  ]
 }

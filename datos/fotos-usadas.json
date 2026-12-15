@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-11T04:01:15+00:00",
-  "archivo": "biden_sheinbuam.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-11T04:01:16+00:00",
-  "archivo": "montaje_de_pachuca.jpg",
-  "termino": "Pachuca de Soto"
- },
- {
   "cuando": "2026-12-11T13:01:16+00:00",
   "archivo": "gadi_eisenkot_2_(cropped).jpg",
   "termino": "Gadi Eisenkot"
@@ -188,5 +178,15 @@
   "cuando": "2026-12-15T04:01:06+00:00",
   "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-15T13:01:15+00:00",
+  "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(cropped).jpg",
+  "termino": "Abelardo de la Espriella"
+ },
+ {
+  "cuando": "2026-12-15T13:01:15+00:00",
+  "archivo": "museo-del-oro-fachada_(27842494739).jpg",
+  "termino": "Bogotá"
  }
 ]

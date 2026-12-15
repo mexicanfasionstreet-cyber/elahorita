@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 143,
+ "segundos_estimados": 53.0,
+ "historias": [
+  {
+   "titulo": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+   "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+   "seccion": "seguridad",
+   "medios": 4,
+   "score": 84.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/MinneapolisCollage.jpg/1280px-MinneapolisCollage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bobak Ha'Eri , Jdkoenig , WxGopher , Steve Lyon , Mattwj2002 , Mulad , collaged by RGully…",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MinneapolisCollage.jpg",
+    "credito": "Bobak Ha'Eri , Jdkoenig , WxGopher , Steve Lyon , Mattwj2002 , Mulad , collaged by RGully… (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Minneapolis",
+    "archivo": "MinneapolisCollage.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Agente de migración de EU, acusado de asesinar al enfermero Alex Pretti",
+  "gancho": "Un agente federal disparó ocho veces contra un enfermero que ya estaba desarmado y sujeto.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Agente de EU acusado de matar a Alex Pretti",
+    "texto": "Un agente de Aduanas y Protección Fronteriza de Estados Unidos, Jesús Ochoa, de 44 años, fue acusado de dos cargos de asesinato en segundo grado por la muerte de Alex Pretti, enfermero de cuidados intensivos. Los cargos se presentaron en el condado de Hennepin, casi once meses después del tiroteo en Minneapolis, y hay una orden de arresto nacional contra Ochoa. Según la denuncia, Pretti ya estaba desarmado y sujeto cuando Ochoa disparó ocho veces; el enfermero tenía un celular en una mano y sus lentes en la otra. Otro agente, Raymundo Gutiérrez, habría disparado dos veces y no ha sido acusado; la investigación sigue abierta. Algunos agentes federales entrevistados por los investigadores dijeron que no consideraban a Pretti una amenaza inmediata.",
+    "foto": "Minneapolis",
+    "foto2": "Aduanas y Protección Fronteriza de los Estados Unidos",
+    "datos": [
+     "Ochoa, 44 años",
+     "Ochoa disparó ocho veces",
+     "Once meses después"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos informando.",
+  "gancho_pantalla": "OCHO DISPAROS EN MINNEAPOLIS"
+ }
+}

@@ -1,3 +1,72 @@
-2026-12-16 11:55 Tijuana · franja pendiente: ninguna
+2026-12-16 12:01 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (11.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 36
+  ! DW es: HTTPError: HTTP Error 429: Too Many Requests
+
+1187 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+625 nuevas, 52772 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  227 historias desde 16 05:00
+    99.8 peso  33.0 · Aprueba Congreso de la CDMX Ley de Rentas Justas
+    88.8 peso  23.0 · Y México se acerca a Canadá y Brasil
+    79.6 peso  14.5 · Sheinbaum, sobre el congelamiento de cuentas de Samuel García: “No hay
+    77.7 peso  11.0 · Over $200m worth of stolen Nvidia chips found in two trucks in Califor
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-manana.json --link https://www.reforma.com/aprueba-congreso-de-la-cdmx-ley-de-rentas-justas/ar3334275 --previo  --link https://www.reforma.com/y-mexico-se-acerca-a-canada-y-brasil/ar3333932 --previo  --reserva https://elpais.com/mexico/2026-12-16/sheinbaum-sobre-el-congelamiento-de-cuentas-de-samuel-garcia-no-hay-un-asunto-politico.html --reserva https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california
+  (4.5 s)
+  material nota 1: 38 palabras de https://www.reforma.com/aprueba-congreso-de-la-cdmx-ley-de-r
+  material nota 2: 22 palabras de https://www.reforma.com/y-mexico-se-acerca-a-canada-y-brasil
+aviso: la nota 2 tiene poco material (42 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 105 palabras ~ 39 s ---
+
+TITULO YOUTUBE: Congreso de la CDMX aprueba la Ley de Rentas Justas en su última sesión
+GANCHO: El Congreso de la Ciudad de México cerró el año aprobando una ley que promete atender la crisis de vivienda.
+
+[POLÍTICA] El Congreso de la Ciudad de México aprobó la Ley de Rentas Justas. La votación en lo general quedó en 40 votos a favor, 16 en contra y 7 abstenciones. Movimiento Ciudadano acompañó en sentido positivo, mientras que el Verde votó en abstención. La ley busca atender la crisis de vivienda en la capital. La aprobación se dio en la última sesión del año del Congreso. No se conocen más detalles sobre cómo operará la ley.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Aprueba Congreso de la CDMX Ley de Rentas Justas (9 medios)
+  foto nota 1: Congreso de la Ciudad de México -> EdwinDlacruz (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Ciudad de México -> ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-manana.json
+  (6.5 s)
+guion 2026-12-16-manana.json · 105 palabras · proveedor elevenlabs
+
+  gancho     6.32 s  [elevenlabs]  20 palabras con tiempo  El Congreso de la Ciudad de México cerró el …
+  nota1     26.80 s  [elevenlabs]  76 palabras con tiempo  El Congreso de la Ciudad de México aprobó la…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 37.00 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-16-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-manana.json
+  (44.3 s)
+  diapositiva 00-gancho.png · tomas: principal(6.6)
+  diapositiva 01-nota1.png · tomas: principal(2.9) limpia(2.9) dato(3.0) foto2(4.1) principal(4.1) limpia(4.1) dato(3.0) foto2(3.1)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 92 estados · 555 cuadros · 37.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-16-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-manana-portada.jpg
+duracion: 37.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-manana.mp4
+  titulo: Congreso de la CDMX aprueba la Ley de Rentas Justas en su última sesión
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/P7hKSSPyomo
+

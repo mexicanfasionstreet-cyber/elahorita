@@ -1,40 +1,5 @@
 [
  {
-  "cuando": "2026-12-13T05:03:47-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
-  "link": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "serbia"
-  ],
-  "video": "https://youtube.com/shorts/zHfcUa4sKus"
- },
- {
-  "cuando": "2026-12-13T05:03:47-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Sheinbaum y el papa León XIV hablan sobre humanismo, migración, narcotráfico y criminalidad",
-  "link": "https://elpais.com/mexico/2026-12-12/hablan-sheinbaum-y-el-papa-leon-xiv-sobre-humanismo-migracion-narcotrafico-y-criminalidad.html",
-  "entidades": [
-   "leon",
-   "sheinbaum",
-   "xiv"
-  ],
-  "video": "https://youtube.com/shorts/zHfcUa4sKus"
- },
- {
-  "cuando": "2026-12-13T12:02:06-08:00",
-  "origen": "franja-manana",
-  "titulo": "Llega Sheinbaum a Miami para Cumbre del G20",
-  "link": "https://www.reforma.com/llega-sheinbaum-a-miami-para-cumbre-del-g20/ar3332476",
-  "entidades": [
-   "cumbre",
-   "llega",
-   "miami",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/6IaxMcQ2OTk"
- },
- {
   "cuando": "2026-12-13T15:02:28-08:00",
   "origen": "franja-tarde",
   "titulo": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
@@ -227,5 +192,20 @@
    "witkoff"
   ],
   "video": "https://youtube.com/shorts/QBwo1NGR9BU"
+ },
+ {
+  "cuando": "2026-12-16T12:02:21-08:00",
+  "origen": "franja-manana",
+  "titulo": "Aprueba Congreso de la CDMX Ley de Rentas Justas",
+  "link": "https://www.reforma.com/aprueba-congreso-de-la-cdmx-ley-de-rentas-justas/ar3334275",
+  "entidades": [
+   "aprueba",
+   "cdmx",
+   "congreso",
+   "justas",
+   "ley",
+   "rentas"
+  ],
+  "video": "https://youtube.com/shorts/P7hKSSPyomo"
  }
 ]

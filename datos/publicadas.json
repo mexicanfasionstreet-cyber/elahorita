@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-12T15:03:04-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Vinculan por a proceso a Michelle ‘N’, exalcaldesa de Valle de Bravo por secuestro exprés",
-  "link": "https://lopezdoriga.com/nacional/vinculan-por-a-proceso-a-michelle-n-exalcaldesa-de-valle-de-bravo-por-secuestro-expres/",
-  "entidades": [
-   "bravo",
-   "michelle",
-   "valle",
-   "vinculan"
-  ],
-  "video": "https://youtube.com/shorts/ExrabK_q7hM"
- },
- {
   "cuando": "2026-12-12T20:03:19-08:00",
   "origen": "franja-noche",
   "titulo": "Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJNG en el Edomex",
@@ -197,5 +184,32 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/p6J2rhyQ_eY"
+ },
+ {
+  "cuando": "2026-12-15T20:02:56-08:00",
+  "origen": "franja-noche",
+  "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+  "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "colombia",
+   "cuba",
+   "espriella",
+   "nicaragua"
+  ],
+  "video": "https://youtube.com/shorts/KlkWr__Mr7s"
+ },
+ {
+  "cuando": "2026-12-15T20:02:56-08:00",
+  "origen": "franja-noche",
+  "titulo": "Marlén Nieto, alcaldesa de Malinalco, se entrega a Fiscalía del EDOMEX, por presunta extorsión",
+  "link": "https://zetatijuana.com/2026/12/marlen-nieto-alcaldesa-de-malinalco-se-entrega-a-fiscalia-del-edomex-por-presunta-extorsion/",
+  "entidades": [
+   "edomex",
+   "fiscalia",
+   "malinalco",
+   "marlen",
+   "nieto"
+  ],
+  "video": "https://youtube.com/shorts/KlkWr__Mr7s"
  }
 ]

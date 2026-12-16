@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+   "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 8,
+   "score": 99.1,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "RenaatPeeters",
+    "pagina": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "credito": "RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "DJI_0197_crp_wiki.jpg"
+   }
+  },
+  {
+   "titulo": "Marlén Nieto, alcaldesa de Malinalco, se entrega a Fiscalía del EDOMEX, por presunta extorsión",
+   "link": "https://zetatijuana.com/2026/12/marlen-nieto-alcaldesa-de-malinalco-se-entrega-a-fiscalia-del-edomex-por-presunta-extorsion/",
+   "seccion": "justicia",
+   "medios": 8,
+   "score": 87.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Iglesia_de_Santa_Monica_4.JPG/1280px-Iglesia_de_Santa_Monica_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Juanma1950",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Monica_4.JPG",
+    "credito": "Juanma1950 (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Malinalco",
+    "archivo": "Iglesia_de_Santa_Monica_4.JPG"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/FGJEM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "Dondor12",
+    "pagina": "https://commons.wikimedia.org/wiki/File:FGJEM.jpg",
+    "credito": "Dondor12 (CC BY 4.0), Wikimedia Commons",
+    "termino": "Fiscalía General de Justicia del Estado de México",
+    "archivo": "FGJEM.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "De la Espriella rompe con Cuba y Nicaragua y da 24 horas a diplomáticos",
+  "gancho": "Colombia les da 24 horas a los diplomáticos de Cuba y Nicaragua para salir del país.",
+  "gancho_pantalla": "COLOMBIA ROMPE RELACIONES",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "De la Espriella rompe con Cuba y Nicaragua",
+    "texto": "El presidente de Colombia, Abelardo de la Espriella, anunció la ruptura de relaciones con Cuba y Nicaragua. Dio a los diplomáticos de ambos países 24 horas para abandonar territorio colombiano, contadas desde la notificación oficial. Acusó a esos gobiernos de violar derechos humanos y de refugiar a criminales. Cuba respondió que Bogotá se pliega a intereses de Estados Unidos, y Nicaragua exigió que Colombia cumpla dos fallos de la Corte Internacional de Justicia. De la Espriella ya había cerrado las embajadas colombianas en La Habana y Managua al asumir el poder.",
+    "foto": "Abelardo de la Espriella",
+    "foto2": "La Habana",
+    "datos": [
+     "24 horas para salir",
+     "Ruptura con Cuba y Nicaragua",
+     "Cierre de embajadas al asumir"
+    ]
+   },
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Alcaldesa de Malinalco se entrega a Fiscalía",
+    "texto": "Marlén Nieto, presidenta municipal con licencia de Malinalco, se entregó a la Fiscalía del Estado de México por una orden de aprehensión por presunta extorsión, derivada de la Operación Enjambre. Horas antes, en un video, se declaró inocente y pidió a la gobernadora Delfina Gómez revisar su caso. La Fiscalía la vincula con los líderes de La Nueva Familia Michoacana, a quienes se presentaba como enlace. No hay sentencia firme.",
+    "foto": "Malinalco",
+    "foto2": "Fiscalía General de Justicia del Estado de México",
+    "datos": [
+     "Operación Enjambre",
+     "Presunta extorsión",
+     "Sin sentencia firme"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita; nos vemos en la próxima."
+ }
+}

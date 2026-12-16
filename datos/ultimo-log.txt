@@ -1,3 +1,77 @@
-2026-12-15 19:55 Tijuana · franja pendiente: ninguna
+2026-12-15 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (19.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 71
+
+1213 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+424 nuevas, 51547 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  151 historias desde 15 15:00
+    99.1 peso  31.0 · De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus di
+    87.1 peso  29.5 · Marlén Nieto, alcaldesa de Malinalco, se entrega a Fiscalía del EDOMEX
+    85.8 peso  16.5 · Detienen en Veracruz a Silem García Peña, exvocero de La Luz del Mundo
+    83.4 peso  16.0 · La ONU reporta al menos 297 muertos en una ofensiva antipandillas en H
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-noche.json --link https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss --previo De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia --link https://zetatijuana.com/2026/12/marlen-nieto-alcaldesa-de-malinalco-se-entrega-a-fiscalia-del-edomex-por-presunta-extorsion/ --previo  --reserva https://lopezdoriga.com/nacional/detienen-en-veracruz-a-silem-garcia-exvocero-de-la-luz-del-mundo/ --reserva https://news.google.com/rss/articles/CBMipgFBVV95cUxPY01EeC0ydjN2U0hnNjc1OEEzX19VcGdXdmRfaHNfbzA5TGxkMHNGemN5a254ZWtNdUxrTjNFdlRrczZPVFJMa3M5amlFVW0yWXJKNVIxU015eUFYenAtMWdMM19yTG9LbGJPN09CVm1TMktYRXpiVUY4Qm84RDZBT2VEd0dmTjVybnRabHphVVdaVUkyemIwSUlsYXNtZmMtUmkxVFpB?oc=5
+  (6.5 s)
+ material nota 2: 471 palabras de https://zetatijuana.com/2026/12/marlen-nieto-alcaldesa-de-ma
+--- GUION (ia) · 2 nota(s) · 186 palabras ~ 69 s ---
+
+TITULO YOUTUBE: De la Espriella rompe con Cuba y Nicaragua y da 24 horas a diplomáticos
+GANCHO: Colombia les da 24 horas a los diplomáticos de Cuba y Nicaragua para salir del país.
+
+[MUNDO] El presidente de Colombia, Abelardo de la Espriella, anunció la ruptura de relaciones con Cuba y Nicaragua. Dio a los diplomáticos de ambos países 24 horas para abandonar territorio colombiano, contadas desde la notificación oficial. Acusó a esos gobiernos de violar derechos humanos y de refugiar a criminales. Cuba respondió que Bogotá se pliega a intereses de Estados Unidos, y Nicaragua exigió que Colombia cumpla dos fallos de la Corte Internacional de Justicia. De la Espriella ya había cerrado las embajadas colombianas en La Habana y Managua al asumir el poder.
+
+[JUSTICIA] Marlén Nieto, presidenta municipal con licencia de Malinalco, se entregó a la Fiscalía del Estado de México por una orden de aprehensión por presunta extorsión, derivada de la Operación Enjambre. Horas antes, en un video, se declaró inocente y pidió a la gobernadora Delfina Gómez revisar su caso. La Fiscalía la vincula con los líderes de La Nueva Familia Michoacana, a quienes se presentaba como enlace. No hay sentencia firme.
+
+CIERRE: Esto es El Ahorita; nos vemos en la próxima.
+
+  fuente: De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus di (8 medios)
+  fuente: Marlén Nieto, alcaldesa de Malinalco, se entrega a Fiscalía del EDOMEX (8 medios)
+  foto nota 1: sin foto libre nueva para 'Abelardo de la Espriella'
+  foto2 nota 1: La Habana -> RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Malinalco -> Juanma1950 (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 2: Fiscalía General de Justicia del Estado de México -> Dondor12 (CC BY 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-noche.json
+  (11.0 s)
+guion 2026-12-15-noche.json · 186 palabras · proveedor elevenlabs
+
+  gancho     5.52 s  [elevenlabs]  16 palabras con tiempo  Colombia les da 24 horas a los diplomáticos …
+  nota1     35.60 s  [elevenlabs]  91 palabras con tiempo  El presidente de Colombia, Abelardo de la Es…
+  nota2     26.16 s  [elevenlabs]  70 palabras con tiempo  Marlén Nieto, presidenta municipal con licen…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita; nos vemos en la próxima.…
+
+total voz: 71.44 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-15-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-15-noche.json
+  (97.5 s)
+  diapositiva 00-gancho.png · tomas: principal(5.8)
+  diapositiva 01-nota1.png · tomas: principal(4.4) foto2(4.4) dato(3.0) principal(4.0) foto2(4.0) principal(4.0) foto2(4.0) principal(4.0) dato(4.0)
+  diapositiva 02-nota2.png · tomas: principal(4.9) limpia(4.9) dato(3.0) foto2(4.1) principal(4.1) limpia(4.1) dato(1.5)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 7 tomas
+  video cierre: 1 tomas
+subtitulos: 178 estados · 1072 cuadros · 71.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-15-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-noche-portada.jpg
+duracion: 71.4 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-15-noche.mp4
+  titulo: De la Espriella rompe con Cuba y Nicaragua y da 24 horas a diplomáticos
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/KlkWr__Mr7s
+

@@ -1,26 +1,4 @@
 {
- "2026-12-09": [
-  {
-   "hora": "05:02",
-   "id": "DWjpBeJpzqQ",
-   "titulo": "Alcaldesa de Valle de Bravo es vinculada a proceso por extorsión"
-  },
-  {
-   "hora": "12:12",
-   "id": "CS9fcdBZPok",
-   "titulo": "El Supremo de España confirma la absolución de Dani Alves"
-  },
-  {
-   "hora": "15:02",
-   "id": "ebKi4g4sOMc",
-   "titulo": "Sheinbaum acuerda IMMEX 4.0 en medio de la disputa por el IVA a maquiladoras"
-  },
-  {
-   "hora": "20:03",
-   "id": "_FrVow7MyLk",
-   "titulo": "Nvidia baja a 1 dólar el salario de Jensen Huang hasta 2028"
-  }
- ],
  "2026-12-10": [
   {
    "hora": "05:03",
@@ -156,6 +134,13 @@
    "hora": "20:02",
    "id": "KlkWr__Mr7s",
    "titulo": "De la Espriella rompe con Cuba y Nicaragua y da 24 horas a diplomáticos"
+  }
+ ],
+ "2026-12-16": [
+  {
+   "hora": "05:03",
+   "id": "QBwo1NGR9BU",
+   "titulo": "Detienen en Xalapa a Silem García Peña, exvocero de La Luz del Mundo"
   }
  ]
 }

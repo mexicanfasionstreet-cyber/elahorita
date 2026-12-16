@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-12T20:03:19-08:00",
-  "origen": "franja-noche",
-  "titulo": "Detienen en Tecámac al “Apa” o “Balak”, presunto jefe regional del CJNG en el Edomex",
-  "link": "https://lopezdoriga.com/nacional/detienen-en-tecamac-al-apa-o-balak-presunto-jefe-regional-del-cjng-en-el-edomex/",
-  "entidades": [
-   "apa",
-   "balak",
-   "cjng",
-   "detienen",
-   "edomex",
-   "tecamac"
-  ],
-  "video": "https://youtube.com/shorts/R3QKliaq5gw"
- },
- {
   "cuando": "2026-12-13T05:03:47-08:00",
   "origen": "franja-madrugada",
   "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
@@ -211,5 +196,36 @@
    "nieto"
   ],
   "video": "https://youtube.com/shorts/KlkWr__Mr7s"
+ },
+ {
+  "cuando": "2026-12-16T05:03:32-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Policía Estatal detiene en Xalapa a Silem García Peña, exvocero de La Luz del Mundo",
+  "link": "https://zetatijuana.com/2026/12/policia-estatal-detiene-en-xalapa-a-silem-garcia-pena-exvocero-de-la-luz-del-mundo/",
+  "entidades": [
+   "estatal",
+   "garcia",
+   "luz",
+   "mundo",
+   "pena",
+   "policia",
+   "silem",
+   "xalapa"
+  ],
+  "video": "https://youtube.com/shorts/QBwo1NGR9BU"
+ },
+ {
+  "cuando": "2026-12-16T05:03:32-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+  "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "kushner",
+   "russia",
+   "ukraine",
+   "us",
+   "witkoff"
+  ],
+  "video": "https://youtube.com/shorts/QBwo1NGR9BU"
  }
 ]

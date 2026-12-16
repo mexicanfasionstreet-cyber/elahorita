@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-12T04:01:16+00:00",
-  "archivo": "gadi_eisenkot_2_(cropped2).jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
-  "cuando": "2026-12-12T04:01:16+00:00",
-  "archivo": "barack_obama_with_benjamin_netanyahu_in_the_oval_office_5-18-09_2.jpg",
-  "termino": "Benjamín Netanyahu"
- },
- {
-  "cuando": "2026-12-12T13:01:10+00:00",
-  "archivo": "beograd_collage.jpg",
-  "termino": "Belgrado"
- },
- {
-  "cuando": "2026-12-12T13:01:10+00:00",
-  "archivo": "јп_скц_обреновац_из_ваздуха.jpg",
-  "termino": "Obrenovac"
- },
- {
   "cuando": "2026-12-12T20:01:03+00:00",
   "archivo": "samuel_garcía_en_2022_-_cropped.jpg",
   "termino": "Samuel García"
@@ -183,5 +163,20 @@
   "cuando": "2026-12-16T04:01:06+00:00",
   "archivo": "fgjem.jpg",
   "termino": "Fiscalía General de Justicia del Estado de México"
+ },
+ {
+  "cuando": "2026-12-16T13:01:24+00:00",
+  "archivo": "xalapa_montage.jpg",
+  "termino": "Xalapa"
+ },
+ {
+  "cuando": "2026-12-16T13:01:25+00:00",
+  "archivo": "templo_la_luz_de_mundo.jpg",
+  "termino": "La Luz del Mundo"
+ },
+ {
+  "cuando": "2026-12-16T13:01:26+00:00",
+  "archivo": "a_swearing-in_ceremony_for_senior_adviser_and_special_envoy_steve_witkoff,_may_6,_2025_(cropped).jpg",
+  "termino": "Steve Witkoff"
  }
 ]

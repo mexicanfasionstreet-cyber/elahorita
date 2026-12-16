@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 175,
+ "segundos_estimados": 64.8,
+ "historias": [
+  {
+   "titulo": "Policía Estatal detiene en Xalapa a Silem García Peña, exvocero de La Luz del Mundo",
+   "link": "https://zetatijuana.com/2026/12/policia-estatal-detiene-en-xalapa-a-silem-garcia-pena-exvocero-de-la-luz-del-mundo/",
+   "seccion": "seguridad",
+   "medios": 8,
+   "score": 94.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Xalapa_montage.jpg/1280px-Xalapa_montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "El Sombrerero",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Xalapa_montage.jpg",
+    "credito": "El Sombrerero (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Xalapa",
+    "archivo": "Xalapa_montage.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Templo_La_Luz_de_Mundo.JPG/1280px-Templo_La_Luz_de_Mundo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Axel mora",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Templo_La_Luz_de_Mundo.JPG",
+    "credito": "Axel mora (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "La Luz del Mundo",
+    "archivo": "Templo_La_Luz_de_Mundo.JPG"
+   }
+  },
+  {
+   "titulo": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 86.1,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff%2C_May_6%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "The White House",
+    "pagina": "https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff,_May_6,_2025_(cropped).jpg",
+    "credito": "The White House (Public domain), Wikimedia Commons",
+    "termino": "Steve Witkoff",
+    "archivo": "A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff,_May_6,_2025_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen en Xalapa a Silem García Peña, exvocero de La Luz del Mundo",
+  "gancho": "Lo buscaba una orden internacional desde Nueva York y lo encontraron en una colonia de Xalapa.",
+  "gancho_pantalla": "DETENCIÓN EN XALAPA",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen a exvocero de La Luz del Mundo",
+    "texto": "La Policía Estatal de Veracruz detuvo a Silem García Peña, exvocero y apoderado legal de La Luz del Mundo y exregidor de Xalapa. La aprehensión ocurrió el 15 de diciembre en la colonia Rubí Ánimas, según el Registro Nacional de Detenciones. El abogado estaba prófugo desde que un tribunal federal de Nueva York giró una orden de captura internacional, con ficha roja de INTERPOL.",
+    "foto": "Xalapa",
+    "foto2": "La Luz del Mundo",
+    "datos": [
+     "Detenido el 15 de diciembre",
+     "Orden de Nueva York e INTERPOL",
+     "Hasta 20 años de prisión"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Segundo día de intercambio Rusia-Ucrania",
+    "texto": "En Bielorrusia continúa el segundo día del mayor intercambio de prisioneros de la guerra entre Rusia y Ucrania. El martes se intercambiaron 500 prisioneros por cada lado y este miércoles se esperan cientos más. Los enviados especiales de Estados Unidos, Steve Witkoff y Jared Kushner, están presentes. Kushner dijo que en total se intercambiarían 3 mil 404 personas, aunque no está claro si se alcanzaría ese número este miércoles. La agencia rusa Tass reportó que otros 700 militares se intercambiarían antes de que termine el año.",
+    "foto": "Bielorrusia",
+    "foto2": "Steve Witkoff",
+    "datos": [
+     "500 prisioneros por lado",
+     "3 mil 404 en total",
+     "700 militares más este año"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en la próxima."
+ }
+}

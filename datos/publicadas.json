@@ -1,28 +1,5 @@
 [
  {
-  "cuando": "2026-12-13T15:02:28-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
-  "link": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
-  "entidades": [
-   "lee",
-   "majors",
-   "muere"
-  ],
-  "video": "https://youtube.com/shorts/uFkp0yoPJiY"
- },
- {
-  "cuando": "2026-12-13T15:02:28-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Trump y el nuevo primer ministro de Israel se reunirán la próxima semana",
-  "link": "https://lopezdoriga.com/internacional/trump-y-el-nuevo-primer-ministro-de-israel-se-reuniran-la-proxima-semana/",
-  "entidades": [
-   "israel",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/uFkp0yoPJiY"
- },
- {
   "cuando": "2026-12-13T20:02:34-08:00",
   "origen": "franja-noche",
   "titulo": "Canada's former Prime Minister Paul Martin dies aged 88",
@@ -207,5 +184,16 @@
    "rentas"
   ],
   "video": "https://youtube.com/shorts/P7hKSSPyomo"
+ },
+ {
+  "cuando": "2026-12-16T15:02:47-08:00",
+  "origen": "franja-tarde",
+  "titulo": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
+  "link": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
+  "entidades": [
+   "onu",
+   "siria"
+  ],
+  "video": "https://youtube.com/shorts/FfXF28cHHAo"
  }
 ]

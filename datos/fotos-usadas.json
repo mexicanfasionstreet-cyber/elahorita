@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-12T23:01:17+00:00",
-  "archivo": "breadvbravo.jpg",
-  "termino": "Valle de Bravo"
- },
- {
   "cuando": "2026-12-12T23:01:18+00:00",
   "archivo": "palacio_municipal_n3.jpg",
   "termino": "Almoloya de Juárez"
@@ -183,5 +178,15 @@
   "cuando": "2026-12-16T20:01:28+00:00",
   "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
   "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-16T23:01:17+00:00",
+  "archivo": "gllsprng_335wp.jpg",
+  "termino": "Monte Hermón"
+ },
+ {
+  "cuando": "2026-12-16T23:01:17+00:00",
+  "archivo": "undof_map_june_2011.jpg",
+  "termino": "Fuerza de las Naciones Unidas de Observación de la Separación"
  }
 ]

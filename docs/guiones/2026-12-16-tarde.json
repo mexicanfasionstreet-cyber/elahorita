@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 183,
+ "segundos_estimados": 67.8,
+ "historias": [
+  {
+   "titulo": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
+   "link": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
+   "seccion": "mundo",
+   "medios": 7,
+   "score": 92.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/GllSprng_335wp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Beivushtang at en.wikipedia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:GllSprng_335wp.jpg",
+    "credito": "Beivushtang at en.wikipedia (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Monte Hermón",
+    "archivo": "GllSprng_335wp.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/UNDOF_map_june_2011.jpg/1280px-UNDOF_map_june_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "United Nations",
+    "pagina": "https://commons.wikimedia.org/wiki/File:UNDOF_map_june_2011.jpg",
+    "credito": "United Nations (Public domain), Wikimedia Commons",
+    "termino": "Fuerza de las Naciones Unidas de Observación de la Separación",
+    "archivo": "UNDOF_map_june_2011.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ejército israelí mata a dos cascos azules de la ONU en el sur de Siria",
+  "gancho": "Israel dice que fue un error, pero el proyectil cayó sobre una instalación de la ONU y mató a dos cascos azules.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Dos cascos azules muertos en ataque israelí en Siria",
+    "texto": "El Ejército israelí atacó con un proyectil de artillería una instalación de la ONU en el sur de Siria. Dos cascos azules murieron y otros quince resultaron heridos. El ejército asegura que el bombardeo fue por error y dice que ofreció asistencia médica y apoyo para evacuar a los heridos, que fueron trasladados a hospitales de Israel. Las víctimas forman parte del contingente nepalí de la misión de la ONU que desde 1974 supervisa el alto el fuego entre Israel y Siria. El ataque ocurrió cerca del monte Hermón, durante una operación militar israelí en la zona de seguridad del sur de Siria. Tras la caída de Bachar el Asad en diciembre de 2024, Israel ocupó parte de la zona desmilitarizada que separa los altos del Golán del resto del territorio sirio. Siria ha pedido repetidamente que el ejército se repliegue, y las fuerzas israelíes dicen que investigarán el incidente de manera inmediata y exhaustiva.",
+    "foto": "Monte Hermón",
+    "foto2": "Fuerza de las Naciones Unidas de Observación de la Separación",
+    "datos": [
+     "Dos cascos azules muertos",
+     "15 heridos",
+     "Contingente nepalí de la ONU"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, mantente informado.",
+  "gancho_pantalla": "ERROR QUE MATÓ A DOS"
+ }
+}

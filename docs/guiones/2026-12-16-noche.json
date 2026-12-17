@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 102,
+ "segundos_estimados": 37.8,
+ "historias": [
+  {
+   "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas",
+   "link": "https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-avala-en-lo-general-la-ley-de-rentas-justas-va-discusion-de-reservas-de-articulos/",
+   "seccion": "politica",
+   "medios": 9,
+   "score": 83.0,
+   "sensible": "",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas: tope a aumentos de renta",
+  "gancho": "El aumento de la renta en la capital ya tiene un límite anual y no puede rebasar la inflación.",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "texto": "El Congreso de la Ciudad de México aprobó la Ley de Rentas Justas. La regla central es sencilla: la renta pactada en moneda nacional solo podrá incrementarse una vez al año, y ese aumento no puede exceder la inflación. Con eso, el ajuste anual queda atado al indicador y ya no a lo que se negocie en cada contrato. No se conocen más detalles de cómo se aplicará ni de cuándo empieza a operar.",
+    "foto": "Congreso de la Ciudad de México",
+    "foto2": "",
+    "datos": [
+     "Aumento una vez al año",
+     "Tope: la inflación",
+     "Solo rentas en pesos"
+    ],
+    "pantalla": "Congreso de la CDMX aprueba Ley de Rentas Justas"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "RENTAS CON TOPE EN CDMX"
+ }
+}

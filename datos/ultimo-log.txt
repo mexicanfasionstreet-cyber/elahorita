@@ -1,3 +1,74 @@
-2026-12-16 19:55 Tijuana · franja pendiente: ninguna
+2026-12-16 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (23.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 48
+
+1230 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+401 nuevas, 53243 en 30 dias)
+
+  secciones revisadas con IA: 11 cambio(s)
+  157 historias desde 16 15:00
+    83.0 peso  34.0 · Congreso de la CDMX aprueba Ley de Rentas Justas
+    81.0 peso  17.5 · Telefónica cierra la venta de su filial en México a Melissa por 420 mi
+    77.6 peso  14.0 · ONU no logra consenso para elegir al sucesor de António Guterres
+    75.6 peso  10.0 · Diputada Paola Gárate renuncia al PRI; acusa que se le impidió contend
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-noche.json --link https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLTNfQWZZSjRCbEMxRHdLRUk0akZWYVJuc1dxdjhmSXJpeU9MV19ZM0FlbDNubDhUV0F6U3oxTm4tYWw3STJydUc0bTR3VC1jaVZ5cHhYdXBIMVR0LXd0cjYyWUtScWtNSmh3d1RpOFUtVV9wZjVZNGtVUjVNNGVjaFRfOWFmMWFhVGtzNFRoa0pXZzdNaHZENnFsWFdnaXpfdHNKRnNyV3p3c0ZEZUNUQVViMkZpUzZ4VHRsZVVvWFZfczNXQ1pLSW9TM29aZjRsYTlnd2JoNNIB6wFBVV95cUxPalJHMU1PQTluVGs2a2poSWlBdmZZdDJ6QWtyejA2RzRXQU9sYW52eVBMTDFyRUNsTnBzQXphdVBrN2QzUE1KT0MyNzVnallZSjJUSVVsZU10Z1kyaTg0SDlGYTB1bEUyQnVVanhmY2JUNGU0NmNwMmtKcUVzdTE1VGRXaUpqVVU3aUt4TkI1bVhxeVRrdnEyc2xhblRFMk9IYzc4MzJFNW9hMnVmXzZsLTYtVEE3cGx5Tm9UOVJtd2VDUFZhNUd6eEFBRldxc29sN1g1YkpzcHNvM192enRjam1GX0lXZGRnUFFr?oc=5 --previo Aprueba Congreso de la CDMX Ley de Rentas Justas --link https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html --previo  --reserva https://24-horas.mx/mundo/onu-sin-consenso-sucesor-antonio-guterres-rebeca-grynspan/ --reserva https://www.eluniversal.com.mx/nacion/diputada-paola-garate-renuncia-al-pri-acusa-que-se-le-impidio-contender-por-la-gubernatura-de-sinaloa/
+  (19.3 s)
+  material nota 1: 0 palabras de https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-av
+  material nota 2: 0 palabras de https://cincodias.elpais.com/companias/2026-12-16/telefonica
+aviso: la nota 1 tiene poco material (14 palabras); se quita
+aviso: la nota 2 tiene poco material (36 palabras); se quita
+  material nota 1: 0 palabras de https://24-horas.mx/mundo/onu-sin-consenso-sucesor-antonio-g
+  material nota 1: 0 palabras de https://www.eluniversal.com.mx/nacion/diputada-paola-garate-
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 102 palabras ~ 38 s ---
+
+TITULO YOUTUBE: Congreso de la CDMX aprueba Ley de Rentas Justas: tope a aumentos de renta
+GANCHO: El aumento de la renta en la capital ya tiene un límite anual y no puede rebasar la inflación.
+
+[POLITICA] El Congreso de la Ciudad de México aprobó la Ley de Rentas Justas. La regla central es sencilla: la renta pactada en moneda nacional solo podrá incrementarse una vez al año, y ese aumento no puede exceder la inflación. Con eso, el ajuste anual queda atado al indicador y ya no a lo que se negocie en cada contrato. No se conocen más detalles de cómo se aplicará ni de cuándo empieza a operar.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Congreso de la CDMX aprueba Ley de Rentas Justas (9 medios)
+  foto nota 1: sin foto libre nueva para 'Congreso de la Ciudad de México'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-noche.json
+  (6.0 s)
+guion 2026-12-16-noche.json · 102 palabras · proveedor elevenlabs
+
+  gancho     5.52 s  [elevenlabs]  19 palabras con tiempo  El aumento de la renta en la capital ya tien…
+  nota1     24.24 s  [elevenlabs]  74 palabras con tiempo  El Congreso de la Ciudad de México aprobó la…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 33.64 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-16-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-16-noche.json
+  (40.1 s)
+  diapositiva 00-gancho.png · tomas: principal(5.8)
+  diapositiva 01-nota1.png · tomas: principal(3.8) principal(3.8) principal(3.8) dato(3.0) principal(3.4) principal(3.4) principal(3.4)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 7 tomas
+  video cierre: 1 tomas
+subtitulos: 94 estados · 505 cuadros · 33.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-16-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-noche-portada.jpg
+duracion: 33.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-16-noche.mp4
+  titulo: Congreso de la CDMX aprueba Ley de Rentas Justas: tope a aumentos de renta
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/vjjTTEYp3nU
+

@@ -1,33 +1,5 @@
 [
  {
-  "cuando": "2026-12-13T20:02:34-08:00",
-  "origen": "franja-noche",
-  "titulo": "Canada's former Prime Minister Paul Martin dies aged 88",
-  "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "canada",
-   "martin",
-   "minister",
-   "paul",
-   "prime"
-  ],
-  "video": "https://youtube.com/shorts/Egcc1cMq9YQ"
- },
- {
-  "cuando": "2026-12-13T20:02:34-08:00",
-  "origen": "franja-noche",
-  "titulo": "Sheinbaum presenta oportunidades del Plan México a líderes empresariales de Estados Unidos",
-  "link": "https://lopezdoriga.com/economia-y-finanzas/sheinbaum-presenta-oportunidades-del-plan-mexico-a-lideres-empresariales-de-estados-unidos/",
-  "entidades": [
-   "estados",
-   "mexico",
-   "plan",
-   "sheinbaum",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/Egcc1cMq9YQ"
- },
- {
   "cuando": "2026-12-14T05:02:47-08:00",
   "origen": "franja-madrugada",
   "titulo": "Se termina la leyenda de El hombre nuclear; Lee Majors falleció a los 87 años",
@@ -209,5 +181,17 @@
    "rentas"
   ],
   "video": "https://youtube.com/shorts/vjjTTEYp3nU"
+ },
+ {
+  "cuando": "2026-12-17T05:02:38-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+  "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "congress",
+   "epstein",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/6MbySndGUvo"
  }
 ]

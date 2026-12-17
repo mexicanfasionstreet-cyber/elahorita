@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 174,
+ "segundos_estimados": 64.4,
+ "historias": [
+  {
+   "titulo": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 90.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/170120-D-PB383-016.jpg/1280px-170120-D-PB383-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released",
+    "pagina": "https://commons.wikimedia.org/wiki/File:170120-D-PB383-016.jpg",
+    "credito": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "170120-D-PB383-016.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Trump veta ley de archivos de Epstein y el Congreso de EU busca anularlo",
+  "gancho": "Trump bloqueó la ley de archivos de Epstein a 20 minutos del plazo, y el Congreso de EU quiere pasarle por encima.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "La Cámara de Representantes de Estados Unidos vota este jueves si anula el veto de Donald Trump a la ley que obligaría a su gobierno a liberar más archivos de Jeffrey Epstein. Trump vetó el proyecto el miércoles, apenas 20 minutos antes del plazo, con el argumento de que pondría en riesgo la privacidad de las víctimas y expondría a funcionarios a ataques legales. La ley había tenido apoyo bipartidista abrumador en el Congreso, y legisladores de ambos partidos criticaron su intervención; un republicano la llamó una decisión repugnante. Para anular el veto se necesita el respaldo de dos tercios de ambas cámaras, y no está claro cuándo lo vería el Senado. Si se convierte en ley, se llamaría Epstein Files Transparency Act II y permitiría a víctimas, legisladores y estados demandar al Departamento de Justicia por documentos retenidos.",
+    "pantalla": "Cámara de Representantes vota anular veto de Trump",
+    "foto": "Donald Trump",
+    "foto2": "Cámara de Representantes de Estados Unidos",
+    "datos": [
+     "Veto 20 minutos antes del plazo",
+     "Dos tercios para anular el veto",
+     "Epstein Files Transparency Act II"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos pendientes de lo que pase en el Congreso.",
+  "gancho_pantalla": "CONGRESO DE EU CONTRA TRUMP"
+ }
+}

@@ -1,31 +1,4 @@
 {
- "2026-12-10": [
-  {
-   "hora": "05:03",
-   "id": "tCuJ-QHRcOw",
-   "titulo": "Nvidia paga 1 dólar a Jensen Huang y su CFO recibe bono de 15 millones"
-  },
-  {
-   "hora": "12:02",
-   "id": "xKrjwO-o8JQ",
-   "titulo": "Sheinbaum responde a Marco Rubio por el control de los carteles"
-  },
-  {
-   "hora": "15:03",
-   "id": "7MBsU_r_7TY",
-   "titulo": "Gadi Eisenkot jura como primer ministro de Israel y releva a Netanyahu"
-  },
-  {
-   "hora": "16:17",
-   "id": "zdBcx2MxA0w",
-   "titulo": "Netanyahu deja el poder en Israel y Eisenkot es primer ministro"
-  },
-  {
-   "hora": "20:03",
-   "id": "_Q_4uJ5ocPg",
-   "titulo": "Sheinbaum y Julio Menchaca revisan pendientes de Hidalgo"
-  }
- ],
  "2026-12-11": [
   {
    "hora": "05:02",
@@ -156,6 +129,13 @@
    "hora": "20:02",
    "id": "vjjTTEYp3nU",
    "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas: tope a aumentos de renta"
+  }
+ ],
+ "2026-12-17": [
+  {
+   "hora": "05:02",
+   "id": "6MbySndGUvo",
+   "titulo": "Trump veta ley de archivos de Epstein y el Congreso de EU busca anularlo"
   }
  ]
 }

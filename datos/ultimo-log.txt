@@ -1,3 +1,69 @@
-2026-12-17 04:55 Tijuana · franja pendiente: ninguna
+2026-12-17 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (23.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 60
+
+1221 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+572 nuevas, 53815 en 30 dias)
+
+  secciones revisadas con IA: 6 cambio(s)
+  255 historias desde 16 20:00
+    90.9 peso  21.0 · Congress to vote on overriding Trump after he vetoes new Epstein bill
+    74.5 peso  16.0 · Philippines votes to impeach Vice President Sara Duterte
+    73.3 peso   9.0 · La Corte Penal Internacional ordena arrestar a 2 altos mandos militare
+    73.2 peso  14.0 · Cae “El Ruso”, señalado como operador del CJNG en Jalisco
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-madrugada.json --link https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss --previo  --reserva https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss --reserva https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss
+  (6.3 s)
+  material nota 1: 491 palabras de https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=
+--- GUION (ia) · 1 nota(s) · 174 palabras ~ 64 s ---
+
+TITULO YOUTUBE: Trump veta ley de archivos de Epstein y el Congreso de EU busca anularlo
+GANCHO: Trump bloqueó la ley de archivos de Epstein a 20 minutos del plazo, y el Congreso de EU quiere pasarle por encima.
+
+[MUNDO] La Cámara de Representantes de Estados Unidos vota este jueves si anula el veto de Donald Trump a la ley que obligaría a su gobierno a liberar más archivos de Jeffrey Epstein. Trump vetó el proyecto el miércoles, apenas 20 minutos antes del plazo, con el argumento de que pondría en riesgo la privacidad de las víctimas y expondría a funcionarios a ataques legales. La ley había tenido apoyo bipartidista abrumador en el Congreso, y legisladores de ambos partidos criticaron su intervención; un republicano la llamó una decisión repugnante. Para anular el veto se necesita el respaldo de dos tercios de ambas cámaras, y no está claro cuándo lo vería el Senado. Si se convierte en ley, se llamaría Epstein Files Transparency Act II y permitiría a víctimas, legisladores y estados demandar al Departamento de Justicia por documentos retenidos.
+
+CIERRE: Esto es El Ahorita, seguimos pendientes de lo que pase en el Congreso.
+
+  fuente: Congress to vote on overriding Trump after he vetoes new Epstein bill (5 medios)
+  foto nota 1: Donald Trump -> DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Cámara de Representantes de Estados Unidos'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-madrugada.json
+  (11.5 s)
+guion 2026-12-17-madrugada.json · 174 palabras · proveedor elevenlabs
+
+  gancho     7.68 s  [elevenlabs]  22 palabras con tiempo  Trump bloqueó la ley de archivos de Epstein …
+  nota1     51.36 s  [elevenlabs]  139 palabras con tiempo  La Cámara de Representantes de Estados Unido…
+  cierre     4.40 s  [elevenlabs]  13 palabras con tiempo  Esto es El Ahorita, seguimos pendientes de l…
+
+total voz: 64.28 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-17-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-madrugada.json
+  (73.6 s)
+  diapositiva 00-gancho.png · tomas: principal(8.0)
+  diapositiva 01-nota1.png · tomas: principal(4.2) limpia(4.2) principal(4.2) dato(3.0) limpia(4.9) principal(4.9) limpia(4.9) principal(4.9) dato(3.0) limpia(4.4) dato(3.0) principal(3.0) limpia(3.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 162 estados · 964 cuadros · 64.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-17-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-madrugada-portada.jpg
+duracion: 64.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-madrugada.mp4
+  titulo: Trump veta ley de archivos de Epstein y el Congreso de EU busca anularlo
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/6MbySndGUvo
+

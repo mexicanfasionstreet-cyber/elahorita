@@ -1,3 +1,81 @@
-2026-12-17 14:55 Tijuana · franja pendiente: ninguna
+2026-12-17 15:01 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (17.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 27
+  ! Gob.mx: HTTPError: HTTP Error 429: Too Many Requests
+  ! Milenio: HTTPError: HTTP Error 429: Too Many Requests
+  ! Sismologico: feed vacio
+  ! AP: HTTPError: HTTP Error 429: Too Many Requests
+  ! EFE: HTTPError: HTTP Error 429: Too Many Requests
+  ! DW es: HTTPError: HTTP Error 429: Too Many Requests
+  ! N+: HTTPError: HTTP Error 429: Too Many Requests
+  ! Sin Embargo: HTTPError: HTTP Error 429: Too Many Requests
+  ! El Imparcial: HTTPError: HTTP Error 429: Too Many Requests
+
+951 noticias · 33/42 fuentes · 9 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+277 nuevas, 54725 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  102 historias desde 17 12:00
+    91.1 peso  25.0 · Renuncia el dirigente de Morena en Michoacán tras agredir a un periodi
+    83.3 peso  16.0 · Samuel García se atrinchera en el Gobierno de Nuevo León para evadir l
+    81.8 peso  16.0 · UK Leader Burnham Vows to Abolish House of Lords and Replace With Elec
+    75.5 peso  12.0 · El Banco de México mantiene la tasa en 6,25% pese a las presiones infl
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-tarde.json --link https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html --previo  --link https://elpais.com/mexico/2026-12-17/samuel-garcia-se-atrinchera-en-el-gobierno-de-nuevo-leon-para-evadir-la-notificacion-de-la-asf.html --previo  --reserva https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html --reserva https://elpais.com/mexico/economia/2026-12-17/el-banco-de-mexico-mantiene-la-tasa-en-625-pese-a-las-presiones-inflacionarias.html
+  (10.0 s)
+  material nota 1: 389 palabras de https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-d
+  material nota 2: 0 palabras de https://elpais.com/mexico/2026-12-17/samuel-garcia-se-atrinc
+aviso: la nota 2 tiene poco material (37 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 126 palabras ~ 47 s ---
+
+TITULO YOUTUBE: Renuncia el líder de Morena en Michoacán tras agredir a un periodista
+GANCHO: Un video en un bar de Morelia le costó el cargo al dirigente de Morena en Michoacán.
+
+[POLÍTICA] Jesús Mora González renunció a la presidencia del comité ejecutivo estatal de Morena en Michoacán. Lo anunció en un video en sus redes sociales, después de que se difundiera otro video donde aparece agrediendo al reportero Leovigildo González a la salida de un bar en Morelia. Mora le pidió disculpas al periodista y al gremio, y reconoció que actuó mal y que asume su responsabilidad. Llevaba al frente del partido en el estado desde noviembre de 2024. El gobernador Alfredo Ramírez Bedolla calificó la renuncia como muy responsable y dijo que era necesaria, a unos meses de las elecciones estatales.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Renuncia el dirigente de Morena en Michoacán tras agredir a un periodi (6 medios)
+  foto nota 1: Morelia -> TonyRaw (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Morena'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-tarde.json
+  (9.8 s)
+guion 2026-12-17-tarde.json · 126 palabras · proveedor elevenlabs
+
+  gancho     4.96 s  [elevenlabs]  17 palabras con tiempo  Un video en un bar de Morelia le costó el ca…
+  nota1     36.64 s  [elevenlabs]  100 palabras con tiempo  Jesús Mora González renunció a la presidenci…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 45.56 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-17-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-tarde.json
+  (55.4 s)
+  diapositiva 00-gancho.png · tomas: principal(5.2)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) principal(4.1) dato(3.0) limpia(3.5) principal(3.5) limpia(3.5) dato(3.0) principal(4.0) limpia(4.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 10 tomas
+  video cierre: 1 tomas
+subtitulos: 118 estados · 683 cuadros · 45.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-17-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-tarde-portada.jpg
+duracion: 45.5 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-tarde.mp4
+  titulo: Renuncia el líder de Morena en Michoacán tras agredir a un periodista
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/bNHPVn3cV7A
+
+  aviso: Telegram no acepto el video (URLError: <urlopen error The write operation timed out>); va el texto

@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T15:02:34-08:00",
-  "origen": "franja-tarde",
-  "titulo": "La fiesta celeste sigue: miles celebran el bicampeonato de Cruz Azul en el Ángel",
-  "link": "https://lopezdoriga.com/deportes/la-fiesta-celeste-sigue-miles-celebran-el-bicampeonato-de-cruz-azul-en-el-angel/",
-  "entidades": [
-   "angel",
-   "azul",
-   "cruz"
-  ],
-  "video": "https://youtube.com/shorts/VsivyXQgolw"
- },
- {
   "cuando": "2026-12-14T20:02:15-08:00",
   "origen": "franja-noche",
   "titulo": "Sheinbaum y Trump siguen sin un acuerdo arancelario tras encontrarse en la cumbre del G20",
@@ -181,5 +169,17 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/LwkACObdDoE"
+ },
+ {
+  "cuando": "2026-12-17T15:02:55-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
+  "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
+  "entidades": [
+   "michoacan",
+   "morena",
+   "renuncia"
+  ],
+  "video": "https://youtube.com/shorts/bNHPVn3cV7A"
  }
 ]

@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 126,
+ "segundos_estimados": 46.7,
+ "historias": [
+  {
+   "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
+   "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 91.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Catedral_de_more.jpg/1280px-Catedral_de_more.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "TonyRaw",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_de_more.jpg",
+    "credito": "TonyRaw (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Morelia",
+    "archivo": "Catedral_de_more.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Renuncia el líder de Morena en Michoacán tras agredir a un periodista",
+  "gancho": "Un video en un bar de Morelia le costó el cargo al dirigente de Morena en Michoacán.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "Jesús Mora González renunció a la presidencia del comité ejecutivo estatal de Morena en Michoacán. Lo anunció en un video en sus redes sociales, después de que se difundiera otro video donde aparece agrediendo al reportero Leovigildo González a la salida de un bar en Morelia. Mora le pidió disculpas al periodista y al gremio, y reconoció que actuó mal y que asume su responsabilidad. Llevaba al frente del partido en el estado desde noviembre de 2024. El gobernador Alfredo Ramírez Bedolla calificó la renuncia como muy responsable y dijo que era necesaria, a unos meses de las elecciones estatales.",
+    "pantalla": "Renuncia Jesús Mora tras agredir a periodista",
+    "foto": "Morelia",
+    "foto2": "Morena",
+    "datos": [
+     "Renuncia el dirigente estatal",
+     "Agresión a Leovigildo González",
+     "Dirigente desde noviembre de 2024"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "MORENA MICHOACÁN RENUNCIA"
+ }
+}

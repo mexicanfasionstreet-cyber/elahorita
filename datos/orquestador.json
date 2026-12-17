@@ -123,5 +123,46 @@
  },
  "resumen": "2026-12-16",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-17-manana",
+  "nombre": "manana",
+  "lote": "12171201",
+  "motivo": "sensible",
+  "publica_a": "2026-12-17T12:30:45-08:00",
+  "opciones": [
+   {
+    "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+    "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+    "score": 98.4,
+    "medios": 9,
+    "peso": 38.0,
+    "seguimiento_de": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
+    "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
+    "score": 96.5,
+    "medios": 6,
+    "peso": 24.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
+    "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
+    "score": 96.5,
+    "medios": 6,
+    "peso": 24.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

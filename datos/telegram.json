@@ -2,38 +2,6 @@
  "offset": 135201076,
  "elegidas": [],
  "lotes": {
-  "11250501": {
-   "n1": {
-    "titulo": "Cómo el asesinato de las hermanas Mirabal en República Dominicana dio origen al Día Internacional de la Eliminación de la Violencia contra la Mujer",
-    "link": "https://www.bbc.com/mundo/articles/c94gn8rvjg6xo?at_medium=RSS&at_campaign=rss",
-    "score": 75.7,
-    "medios": 3,
-    "peso": 13.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "Inés Gómez Mont abandona Estados Unidos y diluye los planes de México para desentrañar el negocio de las factureras",
-    "link": "https://elpais.com/mexico/2026-11-25/ines-gomez-mont-abandona-estados-unidos-y-diluye-los-planes-de-mexico-para-desentranar-el-negocio-de-las-factureras.html",
-    "score": 73.0,
-    "medios": 3,
-    "peso": 11.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – Europe live",
-    "link": "https://www.theguardian.com/world/live/2026/nov/25/ukraine-russia-energy-strikes-mark-rutte-donald-trump-friedrich-merz-germany-latest-news-updates",
-    "score": 71.9,
-    "medios": 2,
-    "peso": 8.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "11261201": {
    "n1": {
     "titulo": "Hijo de Francisco Aguirre se solidariza con Ximena Santaolalla tras denuncia pública",
@@ -237,6 +205,33 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12171201": {
+   "n1": {
+    "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+    "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+    "score": 98.4,
+    "medios": 9,
+    "peso": 38.0,
+    "seguimiento_de": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n2": {
+    "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
+    "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
+    "score": 96.5,
+    "medios": 6,
+    "peso": 24.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
+ },
+ "ultimo_lote": {
+  "id": "12171201",
+  "cuando": "2026-12-17T12:01:08-08:00",
+  "opciones": 2
  }
 }

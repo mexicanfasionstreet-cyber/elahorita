@@ -1,3 +1,20 @@
-2026-12-17 11:55 Tijuana · franja pendiente: ninguna
+2026-12-17 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (20.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 30
+  ! Sismologico: feed vacio
+
+1233 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+633 nuevas, 54448 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  237 historias desde 17 05:00
+    98.4 peso  38.0 · El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley p
+    96.5 peso  24.0 · Renuncia el dirigente de Morena en Michoacán tras agredir a un periodi
+    82.6 peso  18.0 · Mantiene Banxico tasa en 6.25% en su última decisión de 2026
+    78.6 peso  16.5 · UK Leader Burnham Vows to Abolish House of Lords and Replace With Elec
+  tema sensible (sexual_menores): se pregunta

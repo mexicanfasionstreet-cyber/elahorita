@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 160,
+ "segundos_estimados": 59.3,
+ "historias": [
+  {
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+   "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 9,
+   "score": 98.3,
+   "sensible": "sexual_menores",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "El Congreso de EU anula el veto de Trump a la ley de archivos Epstein",
+  "gancho": "El propio partido de Trump le tumbó el veto y ahora el Departamento de Justicia tendrá que entregar más documentos.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "El Congreso de Estados Unidos anuló este jueves, con una votación casi unánime, el veto de Trump a la ley de transparencia de los archivos Epstein. La ley queda en firme y obliga al gobierno a publicar más documentos sobre el caso. Trump había dicho que era inconstitucional y que castigaba a los testigos que colaboraron. Es la primera vez que un Congreso controlado por republicanos bloquea un veto de Trump en su segundo mandato. La ley permitirá a víctimas, legisladores y fiscales estatales demandar al Departamento de Justicia por documentos retenidos. El fiscal general, Todd Blanche, ya anunció que piensa impugnarla en tribunales. El año pasado se publicaron más de tres millones de documentos, pero algunas víctimas acusaron que se expuso su información personal y se ocultó a posibles cómplices.",
+    "foto": "Congreso de los Estados Unidos",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Votación casi unánime",
+     "Primer veto bloqueado en su segundo mandato",
+     "Más de tres millones de documentos"
+    ],
+    "pantalla": "Congreso de EU anula veto de Trump"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "CONGRESO ANULA VETO DE TRUMP"
+ }
+}

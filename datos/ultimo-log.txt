@@ -1,20 +1,68 @@
-2026-12-17 12:00 Tijuana · franja pendiente: manana
-sin novedades
-corriendo la franja manana
-  $ --days 2
-  (20.1 s)
-radar · 42 fuentes · ventana 2 dias
-enlaces de Google News resueltos: 30
-  ! Sismologico: feed vacio
+2026-12-17 12:05 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "publicar",
+  "historia": {
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+   "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+   "score": 98.4,
+   "medios": 9,
+   "peso": 38.0,
+   "seguimiento_de": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+   "tipo": "franja",
+   "sensible": "sexual_menores"
+  },
+  "lote": "12171201"
+ }
+]
+  elegiste: El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley p
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-manana.json --link https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss --previo Congress to vote on overriding Trump after he vetoes new Epstein bill
+  (5.7 s)
+  material nota 1: 495 palabras de https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=R
+--- GUION (ia) · 1 nota(s) · 160 palabras ~ 59 s ---
 
-1233 noticias · 41/42 fuentes · 1 errores
-datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
-archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+633 nuevas, 54448 en 30 dias)
+TITULO YOUTUBE: El Congreso de EU anula el veto de Trump a la ley de archivos Epstein
+GANCHO: El propio partido de Trump le tumbó el veto y ahora el Departamento de Justicia tendrá que entregar más documentos.
 
-  secciones revisadas con IA: 9 cambio(s)
-  237 historias desde 17 05:00
-    98.4 peso  38.0 · El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley p
-    96.5 peso  24.0 · Renuncia el dirigente de Morena en Michoacán tras agredir a un periodi
-    82.6 peso  18.0 · Mantiene Banxico tasa en 6.25% en su última decisión de 2026
-    78.6 peso  16.5 · UK Leader Burnham Vows to Abolish House of Lords and Replace With Elec
-  tema sensible (sexual_menores): se pregunta
+[JUSTICIA] El Congreso de Estados Unidos anuló este jueves, con una votación casi unánime, el veto de Trump a la ley de transparencia de los archivos Epstein. La ley queda en firme y obliga al gobierno a publicar más documentos sobre el caso. Trump había dicho que era inconstitucional y que castigaba a los testigos que colaboraron. Es la primera vez que un Congreso controlado por republicanos bloquea un veto de Trump en su segundo mandato. La ley permitirá a víctimas, legisladores y fiscales estatales demandar al Departamento de Justicia por documentos retenidos. El fiscal general, Todd Blanche, ya anunció que piensa impugnarla en tribunales. El año pasado se publicaron más de tres millones de documentos, pero algunas víctimas acusaron que se expuso su información personal y se ocultó a posibles cómplices.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley p (9 medios)
+  foto nota 1: tema sensible, fondo de diseño
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-manana.json
+  (9.7 s)
+guion 2026-12-17-manana.json · 160 palabras · proveedor elevenlabs
+
+  gancho     6.96 s  [elevenlabs]  20 palabras con tiempo  El propio partido de Trump le tumbó el veto …
+  nota1     49.36 s  [elevenlabs]  131 palabras con tiempo  El Congreso de Estados Unidos anuló este jue…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 60.28 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-17-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-17-manana.json
+  (63.4 s)
+  diapositiva 00-gancho.png · tomas: principal(7.2)
+  diapositiva 01-nota1.png · tomas: principal(3.0) dato(3.0) principal(4.6) principal(4.6) principal(4.6) principal(4.6) principal(4.6) principal(4.6) principal(4.6) principal(4.6) dato(3.0) principal(4.1)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 152 estados · 904 cuadros · 60.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-17-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-manana-portada.jpg
+duracion: 60.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-17-manana.mp4
+  titulo: El Congreso de EU anula el veto de Trump a la ley de archivos Epstein
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/LwkACObdDoE
+

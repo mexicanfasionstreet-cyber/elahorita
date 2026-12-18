@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T13:01:24+00:00",
-  "archivo": "britt_ekland_lee_majors_six_million_dollar_man_1973.jpg",
-  "termino": "Lee Majors"
- },
- {
-  "cuando": "2026-12-14T13:01:24+00:00",
-  "archivo": "lee_majors_six_million_dollar_man_composite_1975.jpg",
-  "termino": "The Six Million Dollar Man"
- },
- {
   "cuando": "2026-12-14T20:05:50+00:00",
   "archivo": "instituto_politecnico_nacional_-_panoramio.jpg",
   "termino": "Instituto Politécnico Nacional"
@@ -133,5 +123,25 @@
   "cuando": "2026-12-18T04:06:00+00:00",
   "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
   "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-18T13:36:01+00:00",
+  "archivo": "puente_río_fuerte_-_panoramio_(1).jpg",
+  "termino": "Sinaloa"
+ },
+ {
+  "cuando": "2026-12-18T13:36:01+00:00",
+  "archivo": "catedral_de_culiacán.jpg",
+  "termino": "Culiacán"
+ },
+ {
+  "cuando": "2026-12-18T13:36:02+00:00",
+  "archivo": "yorkshire_wildlife_park_-_geograph.org.uk_-_3145807.jpg",
+  "termino": "Yorkshire Wildlife Park"
+ },
+ {
+  "cuando": "2026-12-18T13:36:02+00:00",
+  "archivo": "doncaster_skyline.jpeg",
+  "termino": "Doncaster"
  }
 ]

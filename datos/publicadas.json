@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-15T05:02:38-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-  "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "colombia",
-   "cuba",
-   "espriella",
-   "nicaragua"
-  ],
-  "video": "https://youtube.com/shorts/MmckLJFNc6k"
- },
- {
   "cuando": "2026-12-15T12:02:35-08:00",
   "origen": "franja-manana",
   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
@@ -181,5 +168,27 @@
    "onu"
   ],
   "video": "https://youtube.com/shorts/LwKsHwIRHrY"
+ },
+ {
+  "cuando": "2026-12-18T05:38:33-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
+  "link": "https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/",
+  "entidades": [
+   "asesinatos",
+   "mexico"
+  ],
+  "video": "https://youtube.com/shorts/6dSnolbw2tM"
+ },
+ {
+  "cuando": "2026-12-18T05:38:33-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
+  "entidades": [
+   "parents",
+   "uk"
+  ],
+  "video": "https://youtube.com/shorts/6dSnolbw2tM"
  }
 ]

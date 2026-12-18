@@ -1,26 +1,4 @@
 {
- "2026-12-11": [
-  {
-   "hora": "05:02",
-   "id": "quFE4NqiCws",
-   "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel y saca a Netanyahu"
-  },
-  {
-   "hora": "12:03",
-   "id": "iJYHY3Q-wU8",
-   "titulo": "Muere Punch, el mono viral del peluche, en un zoológico de Japón"
-  },
-  {
-   "hora": "15:02",
-   "id": "n0r-Aw5BkHg",
-   "titulo": "Putin y Zelenskyy aceptan alto el fuego navideño en Ucrania"
-  },
-  {
-   "hora": "20:01",
-   "id": "ES7Wwa3gygw",
-   "titulo": "Gadi Eisenkot gana la votación y será primer ministro de Israel"
-  }
- ],
  "2026-12-12": [
   {
    "hora": "05:02",
@@ -151,6 +129,13 @@
    "hora": "20:06",
    "id": "LwKsHwIRHrY",
    "titulo": "México logra respaldo de la ONU contra la pena de muerte"
+  }
+ ],
+ "2026-12-18": [
+  {
+   "hora": "05:38",
+   "id": "6dSnolbw2tM",
+   "titulo": "México baja 33.3% los asesinatos por violencia política, pero Sinaloa sigue al frente"
   }
  ]
 }

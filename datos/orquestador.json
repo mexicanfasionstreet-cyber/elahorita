@@ -122,70 +122,10 @@
   "2026-12-17-madrugada": "automatica 05:02",
   "2026-12-17-manana": "elegiste 12:06",
   "2026-12-17-tarde": "automatica 15:07",
-  "2026-12-17-noche": "elegiste 20:06"
+  "2026-12-17-noche": "elegiste 20:06",
+  "2026-12-18-madrugada": "sin respuesta 05:38"
  },
  "resumen": "2026-12-17",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-18-madrugada",
-  "nombre": "madrugada",
-  "lote": "12180502",
-  "motivo": "sensible",
-  "publica_a": "2026-12-18T05:31:20-08:00",
-  "opciones": [
-   {
-    "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
-    "link": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-    "score": 74.2,
-    "medios": 3,
-    "peso": 12.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   {
-    "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
-    "link": "https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/",
-    "score": 66.5,
-    "medios": 1,
-    "peso": 3.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-    "score": 64.5,
-    "medios": 1,
-    "peso": 3.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
-    "link": "https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/",
-    "score": 66.5,
-    "medios": 1,
-    "peso": 3.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-    "score": 64.5,
-    "medios": 1,
-    "peso": 3.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

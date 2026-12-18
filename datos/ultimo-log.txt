@@ -1,4 +1,64 @@
-2026-12-18 05:30 Tijuana · franja pendiente: ninguna
+2026-12-18 05:35 Tijuana · franja pendiente: ninguna
 sin novedades
-  esperando tu eleccion para madrugada hasta 05:31
-sin novedades
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-madrugada.json --link https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/ --previo  --link https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park --previo 
+  (10.0 s)
+ras de https://www.theguardian.com/uk-news/2026/dec/18/unauthorised
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 184 palabras ~ 68 s ---
+
+TITULO YOUTUBE: México baja 33.3% los asesinatos por violencia política, pero Sinaloa sigue al frente
+GANCHO: Los asesinatos por violencia política cayeron un tercio, pero seis estados siguen concentrando la mayoría de los casos.
+
+[SEGURIDAD] Data Cívica documentó 196 asesinatos por violencia político-criminal entre enero y noviembre de 2026. Son 33.3% menos que los 294 del mismo periodo de 2025. El informe Votar entre Balas registró 334 episodios de violencia político-criminal en esos once meses. Los asesinatos fueron 58.7% del total, y también hubo 46 ataques armados y 38 amenazas. Seis estados concentraron 57% de las agresiones: Sinaloa encabezó la lista con 48 casos, seguido de Guerrero con 36, Oaxaca con 30, Veracruz con 28, Michoacán con 24 y Guanajuato con 23.
+
+[SEGURIDAD] En Reino Unido, los padres de William Chapman, de 24 años, dijeron tener una profunda decepción tras saberse que dos médicos revisaron sin autorización el cuerpo de su hijo. Chapman murió el 10 de octubre atacado por un tigre de Amur llamado Altai, después de entrar a un encierro en el Yorkshire Wildlife Park. La revelación se dio en una audiencia previa a la investigación, en la corte de Doncaster.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Asesinatos por violencia política en México bajan 33.3%; seis estados  (1 medios)
+  fuente: Parents criticise ‘unauthorised viewing’ of body of man killed by tige (1 medios)
+  foto nota 1: Sinaloa -> panza.rayada (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Culiacán -> Edgar (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Yorkshire Wildlife Park -> roger geach (CC BY-SA 2.0), Wikimedia Commons
+  foto2 nota 2: Doncaster -> Harleyamber ( talk ) (CC BY 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-madrugada.json
+  (27.6 s)
+guion 2026-12-18-madrugada.json · 184 palabras · proveedor elevenlabs
+
+  gancho     7.60 s  [elevenlabs]  18 palabras con tiempo  Los asesinatos por violencia política cayero…
+  nota1     49.04 s  [elevenlabs]  87 palabras con tiempo  Data Cívica documentó 196 asesinatos por vio…
+  nota2     25.52 s  [elevenlabs]  70 palabras con tiempo  En Reino Unido, los padres de William Chapma…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 86.32 s (4 segmentos)
+aviso: pasa de 78 s; conviene recortar el guion
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-18-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-madrugada.json
+  (121.4 s)
+  diapositiva 00-gancho.png · tomas: principal(7.9)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(3.3) dato(3.0) foto2(4.5) principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) dato(3.0) foto2(3.8) principal(3.8)
+  diapositiva 02-nota2.png · tomas: principal(4.0) limpia(4.0) dato(4.4) dato(3.0) principal(3.2) limpia(3.2) dato(4.0)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video nota2: 7 tomas
+  video cierre: 1 tomas
+subtitulos: 176 estados · 1295 cuadros · 86.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-18-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-madrugada-portada.jpg
+duracion: 86.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-madrugada.mp4
+  titulo: México baja 33.3% los asesinatos por violencia política, pero Sinaloa sigue al frente
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/6dSnolbw2tM
+

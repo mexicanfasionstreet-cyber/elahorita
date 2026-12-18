@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T04:01:07+00:00",
-  "archivo": "paul_martin_in_2006_(3x4).jpg",
-  "termino": "Paul Martin"
- },
- {
-  "cuando": "2026-12-14T04:01:07+00:00",
-  "archivo": "mark_carney_argentina_v_spain_19_july_2026-303_(3x4_close_up_cropped).jpg",
-  "termino": "Mark Carney"
- },
- {
-  "cuando": "2026-12-14T04:01:08+00:00",
-  "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-14T04:01:08+00:00",
-  "archivo": "atlantiscondominium.jpg",
-  "termino": "Miami"
- },
- {
   "cuando": "2026-12-14T13:01:24+00:00",
   "archivo": "britt_ekland_lee_majors_six_million_dollar_man_1973.jpg",
   "termino": "Lee Majors"
@@ -143,5 +123,15 @@
   "cuando": "2026-12-17T23:01:47+00:00",
   "archivo": "catedral_de_more.jpg",
   "termino": "Morelia"
+ },
+ {
+  "cuando": "2026-12-18T04:06:00+00:00",
+  "archivo": "organización_de_las_naciones_unidas_(onu),_1945-2016.jpg",
+  "termino": "Organización de las Naciones Unidas"
+ },
+ {
+  "cuando": "2026-12-18T04:06:00+00:00",
+  "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
+  "termino": "Ciudad de México"
  }
 ]

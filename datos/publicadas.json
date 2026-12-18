@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T20:02:15-08:00",
-  "origen": "franja-noche",
-  "titulo": "Sheinbaum y Trump siguen sin un acuerdo arancelario tras encontrarse en la cumbre del G20",
-  "link": "https://lopezdoriga.com/internacional/sheinbaum-y-trump-siguen-sin-un-acuerdo-arancelario-tras-encontrarse-en-la-cumbre-del-g20/",
-  "entidades": [
-   "sheinbaum",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/M3ViJRkfIdc"
- },
- {
   "cuando": "2026-12-15T05:02:38-08:00",
   "origen": "franja-madrugada",
   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
@@ -181,5 +170,16 @@
    "renuncia"
   ],
   "video": "https://youtube.com/shorts/bNHPVn3cV7A"
+ },
+ {
+  "cuando": "2026-12-17T20:06:51-08:00",
+  "origen": "franja-noche",
+  "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
+  "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
+  "entidades": [
+   "mexico",
+   "onu"
+  ],
+  "video": "https://youtube.com/shorts/LwKsHwIRHrY"
  }
 ]

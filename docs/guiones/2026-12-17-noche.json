@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 73,
+ "segundos_estimados": 27.0,
+ "historias": [
+  {
+   "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
+   "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
+   "seccion": "politica",
+   "medios": 3,
+   "score": 78.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Organizaci%C3%B3n_de_las_Naciones_Unidas_%28ONU%29%2C_1945-2016.jpg/1280px-Organizaci%C3%B3n_de_las_Naciones_Unidas_%28ONU%29%2C_1945-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Centro Nacional de Información Geográfica",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Organizaci%C3%B3n_de_las_Naciones_Unidas_(ONU),_1945-2016.jpg",
+    "credito": "Centro Nacional de Información Geográfica (CC BY 4.0), Wikimedia Commons",
+    "archivo": "Organización_de_las_Naciones_Unidas_(ONU),_1945-2016.jpg",
+    "termino": "Organización de las Naciones Unidas"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg/1280px-5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Pedro Villegas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg",
+    "credito": "Pedro Villegas (Public domain), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "México logra respaldo de la ONU contra la pena de muerte",
+  "gancho": "México llevó a la ONU dos resoluciones y 131 países le dijeron sí.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "La ONU aprobó dos resoluciones que promovió México: una sobre la pena de muerte y otra sobre drogas. El documento recibió el apoyo de 131 países. El texto exhorta a las naciones a detener las ejecuciones. No se conocen más detalles de cómo se aplicará ni qué sigue en cada país.",
+    "foto": "Organización de las Naciones Unidas",
+    "foto2": "Ciudad de México",
+    "datos": [
+     "131 países apoyaron",
+     "Pena de muerte y drogas",
+     "Exhorta a detener ejecuciones"
+    ],
+    "pantalla": "ONU aprueba resoluciones promovidas por México"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "MÉXICO Y LA ONU"
+ }
+}

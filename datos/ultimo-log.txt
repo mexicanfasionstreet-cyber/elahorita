@@ -1,3 +1,43 @@
-2026-12-18 04:56 Tijuana · franja pendiente: ninguna
+2026-12-18 05:01 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (52.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 0
+  ! El Universal: HTTPError: HTTP Error 429: Too Many Requests
+  ! Gob.mx: HTTPError: HTTP Error 503: Service Unavailable
+  ! Milenio: HTTPError: HTTP Error 503: Service Unavailable
+  ! Reuters: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sismologico: HTTPError: HTTP Error 503: Service Unavailable
+  ! AP: HTTPError: HTTP Error 429: Too Many Requests
+  ! AP: HTTPError: HTTP Error 503: Service Unavailable
+  ! CNN es: HTTPError: HTTP Error 503: Service Unavailable
+  ! EFE: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Financiero: HTTPError: HTTP Error 503: Service Unavailable
+  ! Proceso: HTTPError: HTTP Error 503: Service Unavailable
+  ! Aristegui: HTTPError: HTTP Error 429: Too Many Requests
+  ! DW es: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
+  ! Expansion: HTTPError: HTTP Error 429: Too Many Requests
+  ! N+: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sin Embargo: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Debate: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Imparcial: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Informador: HTTPError: HTTP Error 503: Service Unavailable
+  ! Forbes MX: HTTPError: HTTP Error 503: Service Unavailable
+  ! Diario de Juarez: HTTPError: HTTP Error 503: Service Unavailable
+  ! La Silla Rota: HTTPError: HTTP Error 503: Service Unavailable
+  ! SDP: HTTPError: HTTP Error 503: Service Unavailable
+
+422 noticias · 18/42 fuentes · 24 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+270 nuevas, 53636 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  165 historias desde 17 20:00
+    74.2 peso  12.0 · Trump dice que no tiene "nada que ocultar" después de que el Congreso 
+    66.5 peso   3.0 · Asesinatos por violencia política en México bajan 33.3%; seis estados 
+    64.5 peso   3.5 · Parents criticise ‘unauthorised viewing’ of body of man killed by tige
+    62.4 peso   4.5 · Taxi driver accused of spying for Iran to face trial
+  tema sensible (sexual_menores): se pregunta

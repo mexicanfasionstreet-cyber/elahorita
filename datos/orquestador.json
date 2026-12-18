@@ -125,5 +125,66 @@
  },
  "resumen": "2026-12-16",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-17-noche",
+  "nombre": "noche",
+  "lote": "12172001",
+  "motivo": "sensible",
+  "publica_a": "2026-12-17T20:30:42-08:00",
+  "opciones": [
+   {
+    "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+    "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+    "score": 89.7,
+    "medios": 6,
+    "peso": 25.0,
+    "seguimiento_de": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "score": 81.6,
+    "medios": 5,
+    "peso": 21.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
+    "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
+    "score": 78.3,
+    "medios": 3,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "score": 81.6,
+    "medios": 5,
+    "peso": 21.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
+    "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
+    "score": 78.3,
+    "medios": 3,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

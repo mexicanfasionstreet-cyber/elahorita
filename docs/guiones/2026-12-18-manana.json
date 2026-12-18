@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 179,
+ "segundos_estimados": 66.3,
+ "historias": [
+  {
+   "titulo": "Detenida María del Carmen Albarrán Gabriel, alcaldesa de Donato Guerra en el Estado de México",
+   "link": "https://elpais.com/mexico/2026-12-18/detenida-maria-del-carmen-albarran-gabriel-alcaldesa-de-donato-guerra-en-el-estado-de-mexico.html",
+   "seccion": "seguridad",
+   "medios": 5,
+   "score": 95.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DonatoGuerratombDoloresDF.JPG/1280px-DonatoGuerratombDoloresDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Thelmadatter",
+    "pagina": "https://commons.wikimedia.org/wiki/File:DonatoGuerratombDoloresDF.JPG",
+    "credito": "Thelmadatter (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Donato Guerra",
+    "archivo": "DonatoGuerratombDoloresDF.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ernestina_Godoy_Ramos.jpg/1280px-Ernestina_Godoy_Ramos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "EneasMx",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ernestina_Godoy_Ramos.jpg",
+    "credito": "EneasMx (CC BY 4.0), Wikimedia Commons",
+    "termino": "Fiscalía General de la República",
+    "archivo": "Ernestina_Godoy_Ramos.jpg"
+   }
+  },
+  {
+   "titulo": "UIF bloquea más de mil 800 mdp a cuatro personas, por presuntos desvíos en Nuevo León",
+   "link": "https://zetatijuana.com/2026/12/uif-bloquea-mas-de-mil-800-mdo-a-cuatro-personas-por-presuntos-desvios-en-nuevo-leon/",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 89.7,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Skyline_de_Monterrey.jpg/1280px-Skyline_de_Monterrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Daniel Escobedo",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Skyline_de_Monterrey.jpg",
+    "credito": "Daniel Escobedo (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nuevo León",
+    "archivo": "Skyline_de_Monterrey.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Detienen a alcaldesa de Donato Guerra por peculado y UIF bloquea 1,800 mdp en Nuevo León",
+  "gancho": "Cae una alcaldesa de Morena en el Estado de México y la UIF congela más de mil 800 millones de pesos en Nuevo León.",
+  "gancho_pantalla": "DETENCIÓN Y BLOQUEO FINANCIERO",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen a alcaldesa de Donato Guerra por peculado",
+    "texto": "La Fiscalía General de la República informó este viernes la detención de María del Carmen Albarrán Gabriel, presidenta municipal de Donato Guerra, en el Estado de México. Está acusada de peculado y ya quedó a disposición judicial en la cárcel de máxima seguridad del Altiplano. La Agencia de Investigación Criminal reunió datos que la Fiscalía califica como suficientes e idóneos contra la funcionaria, militante de Morena.",
+    "foto": "Donato Guerra",
+    "foto2": "Fiscalía General de la República",
+    "datos": [
+     "Alcaldesa de Donato Guerra detenida",
+     "Acusada de peculado",
+     "Cárcel del Altiplano"
+    ]
+   },
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "UIF bloquea 1,800 mdp por desvíos en Nuevo León",
+    "texto": "La Unidad de Inteligencia Financiera informó que inmovilizó recursos por más de mil 800 millones de pesos de cuatro personas vinculadas con presuntas irregularidades en el ejercicio de recursos públicos en Nuevo León. Los implicados fueron incorporados a la Lista de Personas Bloqueadas a solicitud de la Auditoría Superior de la Federación. La medida suspende de inmediato retiros, transferencias, créditos, inversiones y remesas. La dependencia aclara que el bloqueo es preventivo y precautorio, y que no determina una responsabilidad definitiva.",
+    "foto": "Unidad de Inteligencia Financiera",
+    "foto2": "Nuevo León",
+    "datos": [
+     "Más de 1,800 mdp bloqueados",
+     "Cuatro personas implicadas",
+     "Lista de Personas Bloqueadas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

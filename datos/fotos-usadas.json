@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T20:05:50+00:00",
-  "archivo": "instituto_politecnico_nacional_-_panoramio.jpg",
-  "termino": "Instituto Politécnico Nacional"
- },
- {
-  "cuando": "2026-12-14T20:05:51+00:00",
-  "archivo": "33rd_apec_economic_leaders'_meeting_(apec_china_2026)_group_photo.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
   "cuando": "2026-12-14T23:01:14+00:00",
   "archivo": "angel_de_la_independencia170409.jpg",
   "termino": "Ángel de la Independencia"
@@ -158,5 +148,20 @@
   "cuando": "2026-12-18T20:01:20+00:00",
   "archivo": "skyline_de_monterrey.jpg",
   "termino": "Nuevo León"
+ },
+ {
+  "cuando": "2026-12-18T23:01:02+00:00",
+  "archivo": "merged_cctv_of_suspect_in_thompson's_murder_(no_watermark_or_cursor).jpg",
+  "termino": "Luigi Mangione"
+ },
+ {
+  "cuando": "2026-12-18T23:01:02+00:00",
+  "archivo": "view_of_empire_state_building_from_rockefeller_center_new_york_city_dllu_(cropped).jpg",
+  "termino": "Nueva York"
+ },
+ {
+  "cuando": "2026-12-18T23:01:03+00:00",
+  "archivo": "isla_mexcaltitan.jpg",
+  "termino": "Nayarit"
  }
 ]

@@ -1,3 +1,80 @@
-2026-12-18 14:55 Tijuana · franja pendiente: ninguna
+2026-12-18 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (17.9 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 43
+
+1245 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+313 nuevas, 54738 en 30 dias)
+
+  secciones revisadas con IA: 8 cambio(s)
+  136 historias desde 18 12:00
+    90.6 peso  33.0 · "Un joven mimado y narcisista": condenan a Luigi Mangione a más de 35 
+    86.5 peso  18.5 · Detienen a Hilario ‘Layín’ Ramírez, exalcalde de San Blas, Nayarit
+    84.0 peso  32.0 · Terremoto de magnitud 7.2 sacude el norte de Japón | Video
+    82.6 peso  16.5 · Trump dice que no tiene "nada que ocultar" después de que el Congreso 
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-tarde.json --link https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss --previo  --link https://lopezdoriga.com/nacional/detienen-hilario-ramirez-layin-exalcalde-san-blas-nayarit/ --previo  --reserva https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1JDMnljaml2N0FRdGdDU3Q1eGItcjB5eTkxV291VUJfMXQ5a2NLc092YXdETFlHNEMwbEd6TTU3NWNpUFJRRGU0Nko1SFVlazBSUGRENkl5QUI2Szk0QU9yZ1oyZHNxZl9KT2M4eVpXem1ESUozUFotLUJTcWJmR2dEdnByZFlmQVQxbzFBeTBlQdIBkgFBVV95cUxQVFQ3YXBLOThLQWVuaGRIUkZETWoySWFvd0haSGVGM216Ql9FaDlIbERoQ1owa3hJS2dwbjBBWVZPNmlBWGZsYmpvTHVCQURUMXZkOFJRcWUwZU5hczJKV3piVGFCZ2V1YnAwbUFHSml2M1pTVXdWR3ZWU3BJOWFsVVRSQkpXTUFfWG1LX185NjVnZw?oc=5 --reserva https://lopezdoriga.com/nacional/amnistia-internacional-exige-a-mexico-a-proteger-a-las-mujeres-buscadoras-de-desaparecidos/
+  (6.3 s)
+les/cwyvdv4m885po?at_medium=R
+  material nota 2: 303 palabras de https://lopezdoriga.com/nacional/detienen-hilario-ramirez-la
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 184 palabras ~ 68 s ---
+
+TITULO YOUTUBE: Condenan a Luigi Mangione a más de 35 años por matar al CEO de UnitedHealthcare
+GANCHO: La jueza lo llamó un joven brillante que cometió un acto de profunda maldad moral.
+
+[JUSTICIA] Luigi Mangione fue condenado este viernes por un tribunal federal a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de Estados Unidos. Mangione mató a Thompson frente a un hotel en Nueva York el 4 de diciembre de 2024, y la policía lo arrestó seis días después en Pensilvania. La jueza Margaret Garnett dictó 425 meses de prisión y 5 años de libertad vigilada, y describió el caso como una historia trágica de dos personas.
+
+[SEGURIDAD] Hilario Layín Ramírez, exalcalde de San Blas, Nayarit, fue detenido por la Fiscalía General del Estado por el delito de despojo de inmueble en agravio de un particular. También enfrenta señalamientos de adeudo de pensión alimenticia y tiene un largo historial de señalamientos en su contra. Ramírez fue presidente municipal de San Blas en dos ocasiones: de 2008 a 2011 por el PAN y de 2014 a 2017 como candidato independiente.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: "Un joven mimado y narcisista": condenan a Luigi Mangione a más de 35  (9 medios)
+  fuente: Detienen a Hilario ‘Layín’ Ramírez, exalcalde de San Blas, Nayarit (5 medios)
+  foto nota 1: Luigi Mangione -> Surveillance camera in a subway (Public domain), Wikimedia Commons
+  foto2 nota 1: Nueva York -> Dllu (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: sin foto libre nueva para 'San Blas'
+  foto2 nota 2: Nayarit -> Luis Méndez Covarrubias (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-tarde.json
+  (12.5 s)
+guion 2026-12-18-tarde.json · 184 palabras · proveedor elevenlabs
+
+  gancho     5.20 s  [elevenlabs]  15 palabras con tiempo  La jueza lo llamó un joven brillante que com…
+  nota1     34.96 s  [elevenlabs]  89 palabras con tiempo  Luigi Mangione fue condenado este viernes po…
+  nota2     27.36 s  [elevenlabs]  71 palabras con tiempo  Hilario Layín Ramírez, exalcalde de San Blas…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 71.68 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-18-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-tarde.json
+  (70.9 s)
+  diapositiva 00-gancho.png · tomas: principal(5.5)
+  diapositiva 01-nota1.png · tomas: principal(4.3) limpia(4.3) foto2(4.3) principal(4.3) limpia(4.3) foto2(4.3) dato(3.0) principal(3.1) limpia(3.1)
+  diapositiva 02-nota2.png · tomas: principal(4.6) foto2(4.6) principal(4.6) foto2(4.6) principal(4.6) foto2(4.6)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 176 estados · 1075 cuadros · 71.7 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-18-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-tarde-portada.jpg
+duracion: 71.7 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-tarde.mp4
+  titulo: Condenan a Luigi Mangione a más de 35 años por matar al CEO de UnitedHealthcare
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/oTLQ3Cvq93g
+

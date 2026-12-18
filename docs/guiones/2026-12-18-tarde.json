@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 184,
+ "segundos_estimados": 68.1,
+ "historias": [
+  {
+   "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+   "link": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 9,
+   "score": 90.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Surveillance camera in a subway",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Merged_CCTV_of_suspect_in_Thompson%27s_murder_(no_watermark_or_cursor).jpg",
+    "credito": "Surveillance camera in a subway (Public domain), Wikimedia Commons",
+    "termino": "Luigi Mangione",
+    "archivo": "Merged_CCTV_of_suspect_in_Thompson's_murder_(no_watermark_or_cursor).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/1280px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Dllu",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "credito": "Dllu (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nueva York",
+    "archivo": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg"
+   }
+  },
+  {
+   "titulo": "Detienen a Hilario ‘Layín’ Ramírez, exalcalde de San Blas, Nayarit",
+   "link": "https://lopezdoriga.com/nacional/detienen-hilario-ramirez-layin-exalcalde-san-blas-nayarit/",
+   "seccion": "seguridad",
+   "medios": 5,
+   "score": 86.5,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Isla_Mexcaltitan.jpg/1280px-Isla_Mexcaltitan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Luis Méndez Covarrubias",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Isla_Mexcaltitan.jpg",
+    "credito": "Luis Méndez Covarrubias (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nayarit",
+    "archivo": "Isla_Mexcaltitan.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Condenan a Luigi Mangione a más de 35 años por matar al CEO de UnitedHealthcare",
+  "gancho": "La jueza lo llamó un joven brillante que cometió un acto de profunda maldad moral.",
+  "gancho_pantalla": "MANGIONE CONDENADO A 35 AÑOS",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Mangione, condenado a más de 35 años",
+    "texto": "Luigi Mangione fue condenado este viernes por un tribunal federal a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de Estados Unidos. Mangione mató a Thompson frente a un hotel en Nueva York el 4 de diciembre de 2024, y la policía lo arrestó seis días después en Pensilvania. La jueza Margaret Garnett dictó 425 meses de prisión y 5 años de libertad vigilada, y describió el caso como una historia trágica de dos personas.",
+    "foto": "Luigi Mangione",
+    "foto2": "Nueva York",
+    "datos": [
+     "425 meses de prisión",
+     "Arrestado 6 días después",
+     "Arma hecha con impresora 3D"
+    ]
+   },
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen a Layín Ramírez en Nayarit",
+    "texto": "Hilario Layín Ramírez, exalcalde de San Blas, Nayarit, fue detenido por la Fiscalía General del Estado por el delito de despojo de inmueble en agravio de un particular. También enfrenta señalamientos de adeudo de pensión alimenticia y tiene un largo historial de señalamientos en su contra. Ramírez fue presidente municipal de San Blas en dos ocasiones: de 2008 a 2011 por el PAN y de 2014 a 2017 como candidato independiente.",
+    "foto": "San Blas",
+    "foto2": "Nayarit",
+    "datos": [
+     "Dos veces alcalde de San Blas",
+     "Robé poquito, dijo en 2014",
+     "Terreno vendido en 12 millones"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

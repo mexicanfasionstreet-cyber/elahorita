@@ -206,5 +206,32 @@
    "uif"
   ],
   "video": "https://youtube.com/shorts/Yz3WfiQ3qJU"
+ },
+ {
+  "cuando": "2026-12-18T15:02:28-08:00",
+  "origen": "franja-tarde",
+  "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+  "link": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "luigi",
+   "mangione"
+  ],
+  "video": "https://youtube.com/shorts/oTLQ3Cvq93g"
+ },
+ {
+  "cuando": "2026-12-18T15:02:28-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Detienen a Hilario ‘Layín’ Ramírez, exalcalde de San Blas, Nayarit",
+  "link": "https://lopezdoriga.com/nacional/detienen-hilario-ramirez-layin-exalcalde-san-blas-nayarit/",
+  "entidades": [
+   "blas",
+   "detienen",
+   "hilario",
+   "layin",
+   "nayarit",
+   "ramirez",
+   "san"
+  ],
+  "video": "https://youtube.com/shorts/oTLQ3Cvq93g"
  }
 ]

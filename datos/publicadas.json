@@ -1,51 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T05:03:32-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Policía Estatal detiene en Xalapa a Silem García Peña, exvocero de La Luz del Mundo",
-  "link": "https://zetatijuana.com/2026/12/policia-estatal-detiene-en-xalapa-a-silem-garcia-pena-exvocero-de-la-luz-del-mundo/",
-  "entidades": [
-   "estatal",
-   "garcia",
-   "luz",
-   "mundo",
-   "pena",
-   "policia",
-   "silem",
-   "xalapa"
-  ],
-  "video": "https://youtube.com/shorts/QBwo1NGR9BU"
- },
- {
-  "cuando": "2026-12-16T05:03:32-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-  "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "kushner",
-   "russia",
-   "ukraine",
-   "us",
-   "witkoff"
-  ],
-  "video": "https://youtube.com/shorts/QBwo1NGR9BU"
- },
- {
-  "cuando": "2026-12-16T12:02:21-08:00",
-  "origen": "franja-manana",
-  "titulo": "Aprueba Congreso de la CDMX Ley de Rentas Justas",
-  "link": "https://www.reforma.com/aprueba-congreso-de-la-cdmx-ley-de-rentas-justas/ar3334275",
-  "entidades": [
-   "aprueba",
-   "cdmx",
-   "congreso",
-   "justas",
-   "ley",
-   "rentas"
-  ],
-  "video": "https://youtube.com/shorts/P7hKSSPyomo"
- },
- {
   "cuando": "2026-12-16T15:02:47-08:00",
   "origen": "franja-tarde",
   "titulo": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
@@ -218,5 +172,17 @@
    "tigres"
   ],
   "video": "https://youtube.com/shorts/3J4cDB9U7ZQ"
+ },
+ {
+  "cuando": "2026-12-19T12:02:33-08:00",
+  "origen": "franja-manana",
+  "titulo": "Rubio says Somali refugees in US without permanent residence status can be deported",
+  "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+  "entidades": [
+   "rubio",
+   "somali",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/2MD9Zr1vJF0"
  }
 ]

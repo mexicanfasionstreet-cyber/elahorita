@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 163,
+ "segundos_estimados": 60.4,
+ "historias": [
+  {
+   "titulo": "Rubio says Somali refugees in US without permanent residence status can be deported",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+   "seccion": "migracion",
+   "medios": 3,
+   "score": 74.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "U.S. Department of State",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio,_January_2025.jpg",
+    "credito": "U.S. Department of State (Public domain), Wikimedia Commons",
+    "termino": "Marco Rubio",
+    "archivo": "Official_portrait_of_Secretary_Marco_Rubio,_January_2025.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/United_States_Department_of_State_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "AgnosticPreachersKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
+    "credito": "AgnosticPreachersKid (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Departamento de Estado de los Estados Unidos",
+    "archivo": "United_States_Department_of_State_headquarters.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Rubio declara amenaza a refugiados somalíes sin residencia en EU",
+  "gancho": "Miles de refugiados somalíes en Estados Unidos podrían ser deportados por una decisión del secretario de Estado.",
+  "notas": [
+   {
+    "kicker": "MIGRACIÓN",
+    "texto": "El secretario de Estado de Estados Unidos, Marco Rubio, determinó que miles de somalíes admitidos en el país que no tienen residencia permanente son una posible amenaza de seguridad nacional. La decisión, tomada el viernes, permite al Departamento de Seguridad Nacional iniciar procesos de deportación contra todos los refugiados somalíes que no hayan obtenido la residencia legal permanente. El departamento no precisó cuántos podrían verse afectados, pero señaló que más de 150 mil somalíes han sido admitidos como refugiados desde 1991 y que unos 4 mil 400 no han calificado para la green card. Según el gobierno, esos refugiados presentan serias consecuencias adversas para la política exterior de Estados Unidos, y agregó que una amenaza terrorista persistente emana del territorio somalí. El departamento también dijo que las condiciones en Somalia hacen imposible verificar debidamente a las personas.",
+    "pantalla": "Rubio abre la puerta a deportar a refugiados somalíes",
+    "foto": "Marco Rubio",
+    "foto2": "Departamento de Estado de los Estados Unidos",
+    "datos": [
+     "Más de 150 mil desde 1991",
+     "Unos 4 mil 400 sin green card",
+     "Decisión tomada el viernes"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "RUBIO Y LOS SOMALÍES"
+ }
+}

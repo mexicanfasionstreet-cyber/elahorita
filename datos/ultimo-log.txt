@@ -1,3 +1,71 @@
-2026-12-19 11:55 Tijuana · franja pendiente: ninguna
+2026-12-19 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (21.4 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 35
+
+1186 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+466 nuevas, 54107 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  198 historias desde 19 05:00
+    81.7 peso  21.0 · Fiscalía CdMx localiza sin vida a Olin Hernando Vargas Ojeda; hay tres
+    74.6 peso  13.0 · Rubio says Somali refugees in US without permanent residence status ca
+    73.0 peso  14.5 · Brian se va de Chivas; pagará New York Red Bull 10 mdd
+    69.6 peso   9.5 · Detienen en Veracruz a Carlos Aguirre Morales, exfuncionario de Javier
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-manana.json --link https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0pGMWVwekY3NlBCNExZYTMtQWp0UlBRLTN3REFNYklNU3RtODhydjR0alhzeXJjSFN2cG1ucTBYWktFX2pHZ0ZHcktKNElEbjdOWjJQWHpvc2pLZUpfUWJtY0RINm1rOFpHTVcyNEJMdXFiWVhYY3dfQlNSSlhGeTVsMVlwS0Zsb3FMVmR6VkRMNGF1Y2pF0gGXAUFVX3lxTFA3SkYxZXB6Rjc2UEI0TFlhMy1BanRSUFEtM3dEQU1iSU1TdG04OHJ2NHRqWHN5cmNIU3ZwbW5xMFhaS0VfakdnRkdyS0o0SURuN05aMlBYem9zaktlSl9RYm1jREg2bWs4WkdNVzI0Qkx1cWJZWFhjd19CU1JKWEZ5NWwxWXBLRmxvcUxWZHpWREw0YXVjakU?oc=5 --previo  --link https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department --previo  --reserva https://www.reforma.com/brian-se-va-de-chivas-pagara-new-york-red-bull-10-mdd/ar3336109 --reserva https://lopezdoriga.com/nacional/detienen-en-veracruz-a-carlos-aguirre-morales-exfuncionario-de-javier-duarte-por-presunto-peculado/
+  (7.2 s)
+  material nota 1: 0 palabras de https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0pGMWV
+  material nota 2: 469 palabras de https://www.theguardian.com/us-news/2026/dec/19/somali-refug
+aviso: la nota 1 tiene poco material (19 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 163 palabras ~ 60 s ---
+
+TITULO YOUTUBE: Rubio declara amenaza a refugiados somalíes sin residencia en EU
+GANCHO: Miles de refugiados somalíes en Estados Unidos podrían ser deportados por una decisión del secretario de Estado.
+
+[MIGRACIÓN] El secretario de Estado de Estados Unidos, Marco Rubio, determinó que miles de somalíes admitidos en el país que no tienen residencia permanente son una posible amenaza de seguridad nacional. La decisión, tomada el viernes, permite al Departamento de Seguridad Nacional iniciar procesos de deportación contra todos los refugiados somalíes que no hayan obtenido la residencia legal permanente. El departamento no precisó cuántos podrían verse afectados, pero señaló que más de 150 mil somalíes han sido admitidos como refugiados desde 1991 y que unos 4 mil 400 no han calificado para la green card. Según el gobierno, esos refugiados presentan serias consecuencias adversas para la política exterior de Estados Unidos, y agregó que una amenaza terrorista persistente emana del territorio somalí. El departamento también dijo que las condiciones en Somalia hacen imposible verificar debidamente a las personas.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Rubio says Somali refugees in US without permanent residence status ca (3 medios)
+  foto nota 1: Marco Rubio -> U.S. Department of State (Public domain), Wikimedia Commons
+  foto2 nota 1: Departamento de Estado de los Estados Unidos -> AgnosticPreachersKid (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-manana.json
+  (9.9 s)
+guion 2026-12-19-manana.json · 163 palabras · proveedor elevenlabs
+
+  gancho     6.56 s  [elevenlabs]  17 palabras con tiempo  Miles de refugiados somalíes en Estados Unid…
+  nota1     59.52 s  [elevenlabs]  137 palabras con tiempo  El secretario de Estado de Estados Unidos, M…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 70.04 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-19-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-manana.json
+  (68.9 s)
+  diapositiva 00-gancho.png · tomas: principal(6.8)
+  diapositiva 01-nota1.png · tomas: principal(4.9) limpia(4.9) foto2(4.9) principal(4.9) limpia(4.9) foto2(4.9) dato(3.0) principal(3.5) dato(3.0) limpia(4.2) foto2(4.2) principal(4.2) limpia(4.2) foto2(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 155 estados · 1051 cuadros · 70.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-19-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-manana-portada.jpg
+duracion: 70.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-manana.mp4
+  titulo: Rubio declara amenaza a refugiados somalíes sin residencia en EU
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/2MD9Zr1vJF0
+

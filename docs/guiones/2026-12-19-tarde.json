@@ -1,0 +1,75 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "Murió conductor del ‘Bebeto’ tras ataque armado en Puebla",
+   "link": "https://lopezdoriga.com/entretenimiento/murio-conductor-del-bebeto-tras-ataque-armado-en-puebla/",
+   "seccion": "seguridad",
+   "medios": 3,
+   "score": 78.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/El_Bebeto.jpg/1280px-El_Bebeto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Gobierno Cholula",
+    "pagina": "https://commons.wikimedia.org/wiki/File:El_Bebeto.jpg",
+    "credito": "Gobierno Cholula (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "El Bebeto",
+    "archivo": "El_Bebeto.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/1280px-Mexico-Popocatepetl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Jakub Hejtmánek",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mexico-Popocatepetl.jpg",
+    "credito": "Jakub Hejtmánek (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Puebla",
+    "archivo": "Mexico-Popocatepetl.jpg"
+   }
+  },
+  {
+   "titulo": "Three survivors rescued after US boat strike in Pacific",
+   "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "seccion": "seguridad",
+   "medios": 2,
+   "score": 71.5,
+   "sensible": "",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Muere el conductor de El Bebeto tras ataque armado en Puebla",
+  "gancho": "El conductor del autobús de El Bebeto murió cuatro días después de que balearan la unidad en Puebla.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Muere el conductor de El Bebeto tras ataque en Puebla",
+    "texto": "Miguel Heriberto Castro Cabanillas, conductor del autobús oficial de El Bebeto, murió tras cuatro días hospitalizado por las heridas de un ataque armado en Puebla. La agresión ocurrió la madrugada del martes 15 de diciembre en el Periférico Ecológico, a la altura de Cuautlancingo. La unidad regresaba de una presentación privada en San Andrés Cholula con 27 integrantes del equipo, rumbo a Sinaloa. Sujetos armados interceptaron el vehículo y abrieron fuego; otro colaborador, Luis Alberto, de 34 años, resultó herido en el abdomen, y el cantante salió ileso.",
+    "foto": "El Bebeto",
+    "foto2": "Puebla",
+    "datos": [
+     "Cuatro días hospitalizado",
+     "27 integrantes del equipo",
+     "Sin detenidos hasta ahora"
+    ]
+   },
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "EU ataca una embarcación en el Pacífico y rescata a tres",
+    "texto": "El Comando Sur de Estados Unidos informó que un ataque contra una embarcación pequeña en el Pacífico oriental dejó tres sobrevivientes. Según el comando, la lancha operaba en rutas de tráfico de drogas y su inteligencia confirmó su participación en el narcotráfico. La Guardia Costera activó el rescate: un buque comercial, el Polar Chile, los localizó en el agua y los trasladó al cutter Spencer, que coordinará con Colombia su destino.",
+    "foto": "Comando Sur de los Estados Unidos",
+    "foto2": "Guardia Costera de Estados Unidos",
+    "datos": [
+     "Tres sobrevivientes rescatados",
+     "Al menos 253 muertos",
+     "Quinto ataque en tres semanas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ATAQUE AL AUTOBÚS DE EL BEBETO"
+ }
+}

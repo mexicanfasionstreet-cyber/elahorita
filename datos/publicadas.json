@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T15:02:47-08:00",
-  "origen": "franja-tarde",
-  "titulo": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
-  "link": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
-  "entidades": [
-   "onu",
-   "siria"
-  ],
-  "video": "https://youtube.com/shorts/FfXF28cHHAo"
- },
- {
   "cuando": "2026-12-16T20:02:26-08:00",
   "origen": "franja-noche",
   "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas",
@@ -184,5 +173,29 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/2MD9Zr1vJF0"
+ },
+ {
+  "cuando": "2026-12-19T15:03:06-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Murió conductor del ‘Bebeto’ tras ataque armado en Puebla",
+  "link": "https://lopezdoriga.com/entretenimiento/murio-conductor-del-bebeto-tras-ataque-armado-en-puebla/",
+  "entidades": [
+   "bebeto",
+   "murio",
+   "puebla"
+  ],
+  "video": "https://youtube.com/shorts/Ef95v3mYC7Q"
+ },
+ {
+  "cuando": "2026-12-19T15:03:06-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Three survivors rescued after US boat strike in Pacific",
+  "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+  "entidades": [
+   "pacific",
+   "three",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/Ef95v3mYC7Q"
  }
 ]

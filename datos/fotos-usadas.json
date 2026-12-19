@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-15T20:01:13+00:00",
-  "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(close_crop).jpg",
-  "termino": "Abelardo de la Espriella"
- },
- {
-  "cuando": "2026-12-15T20:01:13+00:00",
-  "archivo": "2017_bogotá_basílica_del_señor_caído_de_monserrate.jpg",
-  "termino": "Bogotá"
- },
- {
-  "cuando": "2026-12-15T23:01:14+00:00",
-  "archivo": "minneapoliscollage.jpg",
-  "termino": "Minneapolis"
- },
- {
   "cuando": "2026-12-16T04:01:06+00:00",
   "archivo": "dji_0197_crp_wiki.jpg",
   "termino": "La Habana"
@@ -153,5 +138,15 @@
   "cuando": "2026-12-19T20:01:12+00:00",
   "archivo": "united_states_department_of_state_headquarters.jpg",
   "termino": "Departamento de Estado de los Estados Unidos"
+ },
+ {
+  "cuando": "2026-12-19T23:01:14+00:00",
+  "archivo": "el_bebeto.jpg",
+  "termino": "El Bebeto"
+ },
+ {
+  "cuando": "2026-12-19T23:01:15+00:00",
+  "archivo": "mexico-popocatepetl.jpg",
+  "termino": "Puebla"
  }
 ]

@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-15T13:01:15+00:00",
-  "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(cropped).jpg",
-  "termino": "Abelardo de la Espriella"
- },
- {
-  "cuando": "2026-12-15T13:01:15+00:00",
-  "archivo": "museo-del-oro-fachada_(27842494739).jpg",
-  "termino": "Bogotá"
- },
- {
   "cuando": "2026-12-15T20:01:13+00:00",
   "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(close_crop).jpg",
   "termino": "Abelardo de la Espriella"
@@ -148,5 +138,10 @@
   "cuando": "2026-12-19T04:01:24+00:00",
   "archivo": "sede_central_del_instituto_nacional_electoral.jpg",
   "termino": "Instituto Nacional Electoral"
+ },
+ {
+  "cuando": "2026-12-19T13:01:26+00:00",
+  "archivo": "lostigresdelnorte.jpg",
+  "termino": "Los Tigres del Norte"
  }
 ]

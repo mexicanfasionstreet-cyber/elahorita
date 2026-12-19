@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 190,
+ "segundos_estimados": 70.4,
+ "historias": [
+  {
+   "titulo": "Los Tigres del Norte recibirán homenaje en México por sus cinco décadas de carrera",
+   "link": "https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-recibiran-homenaje-en-mexico-por-sus-cinco-decadas-de-carrera/",
+   "seccion": "cultura",
+   "medios": 8,
+   "score": 85.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/LosTigresdelNorte.jpg/1280px-LosTigresdelNorte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Alterna2 http://www.alterna2.com",
+    "pagina": "https://commons.wikimedia.org/wiki/File:LosTigresdelNorte.jpg",
+    "credito": "Alterna2 http://www.alterna2.com (CC BY 2.0), Wikimedia Commons",
+    "termino": "Los Tigres del Norte",
+    "archivo": "LosTigresdelNorte.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum anuncia homenaje a Los Tigres del Norte en 2027 por sus 50 años",
+  "gancho": "Cinco décadas cantándole a los migrantes y el homenaje llega desde Palacio Nacional.",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "texto": "La presidenta Claudia Sheinbaum anunció que en 2027 habrá varias actividades para homenajear a Los Tigres del Norte por sus 50 años de trayectoria musical. Dijo que el reconocimiento también es por representar a la comunidad mexicana que vive en Estados Unidos. El anuncio lo hizo en su conferencia matutina, en el Día Internacional del Migrante. Sheinbaum señaló que la agrupación ya ha recibido reconocimientos en Estados Unidos y otros países, y que por eso consideró necesario rendirle un homenaje en México. Adelantó que las actividades se extenderán durante varios días. En el encuentro, los integrantes respaldaron el reconocimiento a los mexicanos que radican fuera del país. Jorge Hernández dijo que su música acompaña a los migrantes; Hernán Hernández, que sus canciones buscan darles aliento. Eduardo Hernández habló de la discriminación que enfrentan esas comunidades, y Luis Hernández de su orgullo por representar a quienes mantienen sus raíces. En Palacio Nacional interpretaron a capela fragmentos de Somos más americanos, México sigue de pie y La jaula de oro.",
+    "foto": "Los Tigres del Norte",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "50 años de trayectoria",
+     "Homenaje en 2027",
+     "Día Internacional del Migrante"
+    ],
+    "pantalla": "Sheinbaum anuncia homenaje a Los Tigres del Norte"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "TIGRES DEL NORTE HOMENAJEADOS"
+ }
+}

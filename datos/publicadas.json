@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-15T20:02:56-08:00",
-  "origen": "franja-noche",
-  "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-  "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "colombia",
-   "cuba",
-   "espriella",
-   "nicaragua"
-  ],
-  "video": "https://youtube.com/shorts/KlkWr__Mr7s"
- },
- {
-  "cuando": "2026-12-15T20:02:56-08:00",
-  "origen": "franja-noche",
-  "titulo": "Marlén Nieto, alcaldesa de Malinalco, se entrega a Fiscalía del EDOMEX, por presunta extorsión",
-  "link": "https://zetatijuana.com/2026/12/marlen-nieto-alcaldesa-de-malinalco-se-entrega-a-fiscalia-del-edomex-por-presunta-extorsion/",
-  "entidades": [
-   "edomex",
-   "fiscalia",
-   "malinalco",
-   "marlen",
-   "nieto"
-  ],
-  "video": "https://youtube.com/shorts/KlkWr__Mr7s"
- },
- {
   "cuando": "2026-12-16T05:03:32-08:00",
   "origen": "franja-madrugada",
   "titulo": "Policía Estatal detiene en Xalapa a Silem García Peña, exvocero de La Luz del Mundo",
@@ -233,5 +206,17 @@
    "taddei"
   ],
   "video": "https://youtube.com/shorts/4KcnnELz5xE"
+ },
+ {
+  "cuando": "2026-12-19T05:03:04-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Los Tigres del Norte recibirán homenaje en México por sus cinco décadas de carrera",
+  "link": "https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-recibiran-homenaje-en-mexico-por-sus-cinco-decadas-de-carrera/",
+  "entidades": [
+   "mexico",
+   "norte",
+   "tigres"
+  ],
+  "video": "https://youtube.com/shorts/3J4cDB9U7ZQ"
  }
 ]

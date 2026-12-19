@@ -1,3 +1,72 @@
-2026-12-19 04:55 Tijuana · franja pendiente: ninguna
+2026-12-19 05:01 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (13.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 34
+  ! El Universal: HTTPError: HTTP Error 429: Too Many Requests
+  ! Aristegui: HTTPError: HTTP Error 429: Too Many Requests
+  ! France24 Espanol: HTTPError: HTTP Error 403: Forbidden
+
+1133 noticias · 39/42 fuentes · 3 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+468 nuevas, 53641 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  194 historias desde 18 20:00
+    85.1 peso  28.5 · Los Tigres del Norte recibirán homenaje en México por sus cinco década
+    70.9 peso  17.0 · Suma INE 174 bajas tras salida de Taddei
+    69.1 peso  11.5 · Un juez declara ilegal el plan de Trump para retener migrantes en Guan
+    67.6 peso   9.5 · US says thousands of Somali refugees could be deported
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-madrugada.json --link https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-recibiran-homenaje-en-mexico-por-sus-cinco-decadas-de-carrera/ --previo  --reserva https://www.jornada.com.mx/2026/12/19/politica/010n1pol --reserva https://lopezdoriga.com/internacional/un-juez-declara-ilegal-el-plan-de-trump-para-retener-migrantes-en-guantanamo/
+  (4.7 s)
+  material nota 1: 327 palabras de https://lopezdoriga.com/entretenimiento/los-tigres-del-norte
+--- GUION (ia) · 1 nota(s) · 190 palabras ~ 70 s ---
+
+TITULO YOUTUBE: Sheinbaum anuncia homenaje a Los Tigres del Norte en 2027 por sus 50 años
+GANCHO: Cinco décadas cantándole a los migrantes y el homenaje llega desde Palacio Nacional.
+
+[CULTURA] La presidenta Claudia Sheinbaum anunció que en 2027 habrá varias actividades para homenajear a Los Tigres del Norte por sus 50 años de trayectoria musical. Dijo que el reconocimiento también es por representar a la comunidad mexicana que vive en Estados Unidos. El anuncio lo hizo en su conferencia matutina, en el Día Internacional del Migrante. Sheinbaum señaló que la agrupación ya ha recibido reconocimientos en Estados Unidos y otros países, y que por eso consideró necesario rendirle un homenaje en México. Adelantó que las actividades se extenderán durante varios días. En el encuentro, los integrantes respaldaron el reconocimiento a los mexicanos que radican fuera del país. Jorge Hernández dijo que su música acompaña a los migrantes; Hernán Hernández, que sus canciones buscan darles aliento. Eduardo Hernández habló de la discriminación que enfrentan esas comunidades, y Luis Hernández de su orgullo por representar a quienes mantienen sus raíces. En Palacio Nacional interpretaron a capela fragmentos de Somos más americanos, México sigue de pie y La jaula de oro.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Los Tigres del Norte recibirán homenaje en México por sus cinco década (8 medios)
+  foto nota 1: Los Tigres del Norte -> Alterna2 http://www.alterna2.com (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Palacio Nacional'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-madrugada.json
+  (12.5 s)
+guion 2026-12-19-madrugada.json · 190 palabras · proveedor elevenlabs
+
+  gancho     5.04 s  [elevenlabs]  13 palabras con tiempo  Cinco décadas cantándole a los migrantes y e…
+  nota1     66.88 s  [elevenlabs]  168 palabras con tiempo  La presidenta Claudia Sheinbaum anunció que …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 75.88 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-19-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-19-madrugada.json
+  (83.8 s)
+  diapositiva 00-gancho.png · tomas: principal(5.3)
+  diapositiva 01-nota1.png · tomas: principal(3.7) limpia(3.7) dato(3.0) principal(4.5) limpia(4.5) dato(3.0) principal(5.0) limpia(5.0) principal(5.0) limpia(5.0) principal(5.0) limpia(5.0) principal(5.0) limpia(5.0) principal(5.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 15 tomas
+  video cierre: 1 tomas
+subtitulos: 182 estados · 1138 cuadros · 75.9 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-19-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-madrugada-portada.jpg
+duracion: 75.9 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-19-madrugada.mp4
+  titulo: Sheinbaum anuncia homenaje a Los Tigres del Norte en 2027 por sus 50 años
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/3J4cDB9U7ZQ
+

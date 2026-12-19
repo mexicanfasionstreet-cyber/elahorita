@@ -1,26 +1,4 @@
 {
- "2026-12-12": [
-  {
-   "hora": "05:02",
-   "id": "TIn8wMK8Ols",
-   "titulo": "Serbia: explosiones en fábrica de explosivos dejan muertos y 700 heridos"
-  },
-  {
-   "hora": "12:02",
-   "id": "bV0H4GzM7S8",
-   "titulo": "La ASF pide bloquear cuentas de Rocha, Samuel García y Taddei"
-  },
-  {
-   "hora": "15:03",
-   "id": "ExrabK_q7hM",
-   "titulo": "Michelle N, exalcaldesa de Valle de Bravo, vinculada por secuestro exprés"
-  },
-  {
-   "hora": "20:03",
-   "id": "R3QKliaq5gw",
-   "titulo": "Detienen al \"Apa\", presunto jefe del CJNG en el Edomex"
-  }
- ],
  "2026-12-13": [
   {
    "hora": "05:03",
@@ -151,6 +129,13 @@
    "hora": "20:02",
    "id": "4KcnnELz5xE",
    "titulo": "INE registra 174 bajas de personal tras la salida de Guadalupe Taddei"
+  }
+ ],
+ "2026-12-19": [
+  {
+   "hora": "05:03",
+   "id": "3J4cDB9U7ZQ",
+   "titulo": "Sheinbaum anuncia homenaje a Los Tigres del Norte en 2027 por sus 50 años"
   }
  ]
 }

@@ -126,7 +126,8 @@
   "2026-12-18-madrugada": "sin respuesta 05:38",
   "2026-12-18-manana": "automatica 12:02",
   "2026-12-18-tarde": "automatica 15:02",
-  "2026-12-18-noche": "automatica 20:02"
+  "2026-12-18-noche": "automatica 20:02",
+  "2026-12-19-madrugada": "automatica 05:03"
  },
  "resumen": "2026-12-18",
  "comandos": 2,

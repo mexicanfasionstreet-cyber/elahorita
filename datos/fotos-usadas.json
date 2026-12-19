@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-14T23:01:14+00:00",
-  "archivo": "angel_de_la_independencia170409.jpg",
-  "termino": "Ángel de la Independencia"
- },
- {
-  "cuando": "2026-12-14T23:01:14+00:00",
-  "archivo": "vista_aérea_del_paseo_de_la_reforma_desde_el_castillo_de_chapultepec.jpg",
-  "termino": "Paseo de la Reforma"
- },
- {
-  "cuando": "2026-12-15T04:01:06+00:00",
-  "archivo": "claudia_sheinbaum_mark_carney_argentina_v_spain_19_july_2026-282.jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-15T04:01:06+00:00",
-  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-15T13:01:15+00:00",
   "archivo": "colombian_presidential_candidate_abelardo_de_la_espriella_(cropped).jpg",
   "termino": "Abelardo de la Espriella"
@@ -163,5 +143,10 @@
   "cuando": "2026-12-18T23:01:03+00:00",
   "archivo": "isla_mexcaltitan.jpg",
   "termino": "Nayarit"
+ },
+ {
+  "cuando": "2026-12-19T04:01:24+00:00",
+  "archivo": "sede_central_del_instituto_nacional_electoral.jpg",
+  "termino": "Instituto Nacional Electoral"
  }
 ]

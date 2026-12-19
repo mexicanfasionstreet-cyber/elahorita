@@ -1,3 +1,77 @@
-2026-12-18 19:56 Tijuana · franja pendiente: ninguna
+2026-12-18 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (25.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 34
+  ! Sismologico: feed vacio
+
+1216 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+368 nuevas, 53173 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  149 historias desde 18 15:00
+    77.3 peso  18.0 · INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron 
+    75.4 peso  20.5 · Sheinbaum convierte la mañanera en homenaje a Los Tigres del Norte y a
+    74.1 peso   9.5 · Terremoto en Japón: revisan plantas en Hokkaido y Aomori
+    74.0 peso  11.0 · Caso Olin Hernando Vargas: qué se sabe del alumno de la UNAM hallado s
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-noche.json --link https://24-horas.mx/mexico/ine-registra-174-bajas-tras-la-salida-de-guadalupe-taddei-127-fueron-por-renuncia/ --previo  --link https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZzljaFNnc0dyZkRUZzBpUHZ5bm00ZEZIVkVYalkwdkZrbk80Nm9vUVh2NnRlb09McmxsS2ZnTkhGOWk1Z1BHTmd3SFFmek9yX2tNY0J1X3BiTDdEZWNpNk5SX1ZWX19LekJISGhCUUxlTHVUOEVrSUtfOG5fMDRFemV1bkJNMXZ4RFJXb3MzOU14YXZwOWZ5bEY1aTM2SDQ0ajF1TGdMS0pBNVFidEZXSGVjY1JtQVNWeTdfMFBxazZfV3lkdy00NjJZNDBDX2tlaWNnZTQ3XzBuTDQ?oc=5 --previo  --reserva https://www.milenio.com/videos/internacional/sismo-7-2-alerta-terremoto-ocurre-japon --reserva https://24-horas.mx/cdmx/caso-olin-hernando-vargas-que-se-sabe-del-alumno-de-la-unam-hallado-sin-vida-en-cdmx/
+  (14.0 s)
+  aviso: sin foto para https://www.proceso.com.mx/nacional/2026/12/18/sheinbaum-con
+  material nota 1: 0 palabras de https://24-horas.mx/mexico/ine-registra-174-bajas-tras-la-sa
+  material nota 2: 0 palabras de https://www.proceso.com.mx/nacional/2026/12/18/sheinbaum-con
+aviso: la nota 1 tiene poco material (38 palabras); se quita
+aviso: la nota 2 tiene poco material (3 palabras); se quita
+  material nota 1: 0 palabras de https://www.milenio.com/videos/internacional/sismo-7-2-alert
+  material nota 1: 0 palabras de https://24-horas.mx/cdmx/caso-olin-hernando-vargas-que-se-sa
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 108 palabras ~ 40 s ---
+
+TITULO YOUTUBE: INE registra 174 bajas de personal tras la salida de Guadalupe Taddei
+GANCHO: El INE registró 174 bajas de personal entre el 26 de octubre y el 16 de diciembre, periodo que inició con la renuncia de Guadalupe Taddei Zavala.
+
+[POLÍTICA] El Instituto Nacional Electoral registró 174 bajas de personal en sus oficinas centrales. El periodo va del 26 de octubre al 16 de diciembre. Ese lapso arrancó con la renuncia de Guadalupe Taddei Zavala a la presidencia del INE. De esas 174 bajas, 127 fueron por renuncia. El dato cubre solo oficinas centrales, no el resto de la estructura del instituto. No se conocen más detalles sobre las causas de cada salida.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron  (5 medios)
+  foto nota 1: Instituto Nacional Electoral -> ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Guadalupe Taddei Zavala'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-noche.json
+  (7.3 s)
+guion 2026-12-18-noche.json · 108 palabras · proveedor elevenlabs
+
+  gancho    10.08 s  [elevenlabs]  27 palabras con tiempo  El INE registró 174 bajas de personal entre …
+  nota1     29.04 s  [elevenlabs]  72 palabras con tiempo  El Instituto Nacional Electoral registró 174…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 43.08 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-18-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-18-noche.json
+  (43.3 s)
+  diapositiva 00-gancho.png · tomas: principal(10.4)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(4.2) principal(4.2) limpia(4.2) dato(3.0) principal(4.3) limpia(4.3)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 100 estados · 646 cuadros · 43.1 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-18-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-noche-portada.jpg
+duracion: 43.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-18-noche.mp4
+  titulo: INE registra 174 bajas de personal tras la salida de Guadalupe Taddei
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/4KcnnELz5xE
+

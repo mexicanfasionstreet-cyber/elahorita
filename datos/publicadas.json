@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-15T15:02:40-08:00",
-  "origen": "franja-tarde",
-  "titulo": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-  "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-  "entidades": [
-   "alex",
-   "pretti",
-   "us"
-  ],
-  "video": "https://youtube.com/shorts/p6J2rhyQ_eY"
- },
- {
   "cuando": "2026-12-15T20:02:56-08:00",
   "origen": "franja-noche",
   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
@@ -233,5 +221,17 @@
    "san"
   ],
   "video": "https://youtube.com/shorts/oTLQ3Cvq93g"
+ },
+ {
+  "cuando": "2026-12-18T20:02:18-08:00",
+  "origen": "franja-noche",
+  "titulo": "INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron por renuncia",
+  "link": "https://24-horas.mx/mexico/ine-registra-174-bajas-tras-la-salida-de-guadalupe-taddei-127-fueron-por-renuncia/",
+  "entidades": [
+   "guadalupe",
+   "ine",
+   "taddei"
+  ],
+  "video": "https://youtube.com/shorts/4KcnnELz5xE"
  }
 ]

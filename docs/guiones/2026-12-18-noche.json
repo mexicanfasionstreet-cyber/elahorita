@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 108,
+ "segundos_estimados": 40.0,
+ "historias": [
+  {
+   "titulo": "INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron por renuncia",
+   "link": "https://24-horas.mx/mexico/ine-registra-174-bajas-tras-la-salida-de-guadalupe-taddei-127-fueron-por-renuncia/",
+   "seccion": "politica",
+   "medios": 5,
+   "score": 77.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Instituto Nacional Electoral",
+    "archivo": "Sede_central_del_Instituto_Nacional_Electoral.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "INE registra 174 bajas de personal tras la salida de Guadalupe Taddei",
+  "gancho": "El INE registró 174 bajas de personal entre el 26 de octubre y el 16 de diciembre, periodo que inició con la renuncia de Guadalupe Taddei Zavala.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "El Instituto Nacional Electoral registró 174 bajas de personal en sus oficinas centrales. El periodo va del 26 de octubre al 16 de diciembre. Ese lapso arrancó con la renuncia de Guadalupe Taddei Zavala a la presidencia del INE. De esas 174 bajas, 127 fueron por renuncia. El dato cubre solo oficinas centrales, no el resto de la estructura del instituto. No se conocen más detalles sobre las causas de cada salida.",
+    "pantalla": "INE registra 174 bajas tras salida de Taddei",
+    "foto": "Instituto Nacional Electoral",
+    "foto2": "Guadalupe Taddei Zavala",
+    "datos": [
+     "174 bajas en oficinas centrales",
+     "127 fueron por renuncia",
+     "Del 26 de octubre al 16 de diciembre"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "174 BAJAS EN EL INE"
+ }
+}

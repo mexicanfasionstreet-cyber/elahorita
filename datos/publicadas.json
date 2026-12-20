@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-17T12:06:56-08:00",
-  "origen": "franja-manana",
-  "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-  "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "congreso",
-   "epstein",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/LwkACObdDoE"
- },
- {
   "cuando": "2026-12-17T15:02:55-08:00",
   "origen": "franja-tarde",
   "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
@@ -209,5 +197,17 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/BtjsY9DKxho"
+ },
+ {
+  "cuando": "2026-12-20T15:02:23-08:00",
+  "origen": "franja-tarde",
+  "titulo": "“No queremos morir todos”: Timothée Chalamet pide “medidas de seguridad” en la IA",
+  "link": "https://lopezdoriga.com/entretenimiento/no-queremos-morir-todos-timothee-chalamet-pide-medidas-de-seguridad-ia/",
+  "entidades": [
+   "chalamet",
+   "ia",
+   "timothee"
+  ],
+  "video": "https://youtube.com/shorts/g4tvVrgAz5c"
  }
 ]

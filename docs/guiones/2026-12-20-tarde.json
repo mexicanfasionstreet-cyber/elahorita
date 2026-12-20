@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 159,
+ "segundos_estimados": 58.9,
+ "historias": [
+  {
+   "titulo": "“No queremos morir todos”: Timothée Chalamet pide “medidas de seguridad” en la IA",
+   "link": "https://lopezdoriga.com/entretenimiento/no-queremos-morir-todos-timothee-chalamet-pide-medidas-de-seguridad-ia/",
+   "seccion": "ciencia",
+   "medios": 5,
+   "score": 80.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Timoth%C3%A9e_Chalamet_in_London_2025_%28cropped%29.jpg/1280px-Timoth%C3%A9e_Chalamet_in_London_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Amy Martin Photography",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet_in_London_2025_(cropped).jpg",
+    "credito": "Amy Martin Photography (CC BY 4.0), Wikimedia Commons",
+    "termino": "Timothée Chalamet",
+    "archivo": "Timothée_Chalamet_in_London_2025_(cropped).jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Timothée Chalamet pide medidas de seguridad en la IA en Saturday Night Live",
+  "gancho": "El actor no es experto en inteligencia artificial, pero aprovechó la televisión en vivo para pedir que le pongan freno.",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "pantalla": "Chalamet pide medidas de seguridad en la IA",
+    "texto": "Timothée Chalamet cerró un episodio de Saturday Night Live con un mensaje sobre inteligencia artificial. Dijo que no es experto y que no tiene ni idea del tema, pero que quienes sí saben dicen que hacen falta medidas de seguridad. Por eso les pidió a los que tienen el poder en este ámbito que pongan algo, porque, según él, no queremos morir todos. En el programa también estuvieron Anya Taylor-Joy, Jason Momoa y Charli xcx. El contexto: en septiembre, el investigador Jacob Coxon dejó Anthropic y acusó a esa empresa y a OpenAI de ir en carrera hacia una IA superinteligente. Ejecutivos como Dario Amodei, Sam Altman y Elon Musk también han advertido de riesgos y pedido más regulación. Donald Trump, en cambio, se ha opuesto a regular el sector.",
+    "foto": "Timothée Chalamet",
+    "foto2": "Saturday Night Live",
+    "datos": [
+     "No es experto en IA",
+     "Pidió medidas de seguridad",
+     "Expertos alertan por riesgos"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "CHALAMET Y LA IA"
+ }
+}

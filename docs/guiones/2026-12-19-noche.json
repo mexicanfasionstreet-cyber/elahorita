@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 162,
+ "segundos_estimados": 60.0,
+ "historias": [
+  {
+   "titulo": "“El infierno de la tierra”: Díaz-Canel advierte sobre la defensa de Cuba ante una invasión",
+   "link": "https://lopezdoriga.com/internacional/el-infierno-de-la-tierra-diaz-canel-advierte-sobre-la-defensa-de-cuba-ante-una-invasion/",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 70.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "El divo de placetas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+    "credito": "El divo de placetas (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Miguel Díaz-Canel",
+    "archivo": "Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "RenaatPeeters",
+    "pagina": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "credito": "RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "DJI_0197_crp_wiki.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Díaz-Canel advierte que Cuba sería \"el infierno\" para un invasor de EU",
+  "gancho": "Cuba dice que ya se prepara para una invasión y que el terreno sería un infierno para quien entre.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El presidente de Cuba, Miguel Díaz-Canel, dijo que la preparación defensiva de la isla fue intensiva este año y que cualquier operación militar terminaría siendo el infierno de la tierra para un invasor. Afirmó que Washington no tiene ningún fundamento militar ni de seguridad para justificar una intervención, y atribuyó las amenazas a un grupo mafioso asentado en el sur de la Florida. Según CNN, que cita a tres funcionarios en activo y a un exfuncionario, Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba. Díaz-Canel insistió en que Cuba no desea la confrontación y que este año hubo comunicación directa con el gobierno estadounidense para buscar un entendimiento sobre la base del diálogo. También denunció una potente guerra comunicacional con reportes sobre una intervención inminente.",
+    "foto": "Miguel Díaz-Canel",
+    "foto2": "La Habana",
+    "datos": [
+     "Preparación defensiva intensiva este año",
+     "Tres funcionarios citados por CNN",
+     "Comunicación directa con EU este año"
+    ],
+    "pantalla": "Díaz-Canel advierte a EU sobre una invasión"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "CUBA Y EU, TENSIÓN"
+ }
+}

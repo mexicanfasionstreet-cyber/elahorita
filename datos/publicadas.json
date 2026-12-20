@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T20:02:26-08:00",
-  "origen": "franja-noche",
-  "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas",
-  "link": "https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-avala-en-lo-general-la-ley-de-rentas-justas-va-discusion-de-reservas-de-articulos/",
-  "entidades": [
-   "cdmx",
-   "congreso",
-   "justas",
-   "ley",
-   "rentas"
-  ],
-  "video": "https://youtube.com/shorts/vjjTTEYp3nU"
- },
- {
   "cuando": "2026-12-17T05:02:38-08:00",
   "origen": "franja-madrugada",
   "titulo": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
@@ -197,5 +183,17 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/Ef95v3mYC7Q"
+ },
+ {
+  "cuando": "2026-12-19T20:03:22-08:00",
+  "origen": "franja-noche",
+  "titulo": "“El infierno de la tierra”: Díaz-Canel advierte sobre la defensa de Cuba ante una invasión",
+  "link": "https://lopezdoriga.com/internacional/el-infierno-de-la-tierra-diaz-canel-advierte-sobre-la-defensa-de-cuba-ante-una-invasion/",
+  "entidades": [
+   "canel",
+   "cuba",
+   "diaz"
+  ],
+  "video": "https://youtube.com/shorts/n8LFIXzZW_0"
  }
 ]

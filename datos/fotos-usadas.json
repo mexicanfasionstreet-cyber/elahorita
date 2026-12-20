@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T04:01:06+00:00",
-  "archivo": "dji_0197_crp_wiki.jpg",
-  "termino": "La Habana"
- },
- {
-  "cuando": "2026-12-16T04:01:06+00:00",
-  "archivo": "iglesia_de_santa_monica_4.jpg",
-  "termino": "Malinalco"
- },
- {
-  "cuando": "2026-12-16T04:01:06+00:00",
-  "archivo": "fgjem.jpg",
-  "termino": "Fiscalía General de Justicia del Estado de México"
- },
- {
   "cuando": "2026-12-16T13:01:24+00:00",
   "archivo": "xalapa_montage.jpg",
   "termino": "Xalapa"
@@ -148,5 +133,15 @@
   "cuando": "2026-12-19T23:01:15+00:00",
   "archivo": "mexico-popocatepetl.jpg",
   "termino": "Puebla"
+ },
+ {
+  "cuando": "2026-12-20T04:01:25+00:00",
+  "archivo": "miguel_diaz-canel_on_july_7,_2025_(cropped).jpg",
+  "termino": "Miguel Díaz-Canel"
+ },
+ {
+  "cuando": "2026-12-20T04:01:25+00:00",
+  "archivo": "dji_0197_crp_wiki.jpg",
+  "termino": "La Habana"
  }
 ]

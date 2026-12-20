@@ -1,3 +1,74 @@
-2026-12-20 04:55 Tijuana · franja pendiente: ninguna
+2026-12-20 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (22.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 42
+
+1115 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+397 nuevas, 53081 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  197 historias desde 19 20:00
+    76.2 peso  29.0 · Van PAN y PRI en alianza por 163 diputaciones
+    76.1 peso  26.5 · Dictan prisión preventiva a la alcaldesa morenista de Donato Guerra
+    70.8 peso  13.0 · US strikes on alleged drug boats kill four people in Caribbean while t
+    67.7 peso  13.5 · Australia's Home Affairs department hit in latest wave of cyber-attack
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-madrugada.json --link https://www.reforma.com/van-pan-y-pri-en-alianza-por-163-diputaciones/ar3336162 --previo  --link https://www.jornada.com.mx/2026/12/20/politica/008n1pol --previo  --reserva https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors --reserva https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss
+  (8.2 s)
+n-pan-y-pri-en-alianza-por-163-dip
+  material nota 2: 0 palabras de https://www.jornada.com.mx/2026/12/20/politica/008n1pol
+aviso: la nota 1 tiene poco material (46 palabras); se quita
+aviso: la nota 2 tiene poco material (38 palabras); se quita
+  material nota 1: 425 palabras de https://www.theguardian.com/us-news/2026/dec/19/us-strike-al
+aviso: se usa la historia de reserva: US strikes on alleged drug boats kill four people in Caribbe
+--- GUION (ia) · 1 nota(s) · 165 palabras ~ 61 s ---
+
+TITULO YOUTUBE: EU ataca dos embarcaciones en el Caribe y el Pacífico: cuatro muertos
+GANCHO: Estados Unidos vuelve a atacar embarcaciones en el mar y ya suman al menos 257 muertos.
+
+[SEGURIDAD] El ejército de Estados Unidos mató a cuatro personas en un ataque a una embarcación pequeña en el Caribe el sábado. En un operativo separado, en el Pacífico oriental, tres personas sobrevivieron. El Comando Sur dijo que las embarcaciones iban por rutas de narcotráfico y que inteligencia confirmada mostró su relación con la droga. Con este ataque, suman al menos 257 personas muertas en estos operativos desde septiembre de 2025. Los tres sobrevivientes fueron hallados por un barco comercial, el Polar Chile, y están en condición estable. La Guardia Costera los trasladó a su cutter Spencer y coordina con Colombia a dónde enviarlos. Un funcionario colombiano dijo que el ataque ocurrió en aguas internacionales. Trump sostiene que hay un conflicto armado con los cárteles y que estos ataques reducen el suministro de droga. Críticos cuestionan su legalidad y su efectividad.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: US strikes on alleged drug boats kill four people in Caribbean while t (3 medios)
+  foto nota 1: Donald Trump -> Daniel Torok (Public domain), Wikimedia Commons
+  foto2 nota 1: Comando Sur de los Estados Unidos -> http://www.presidencia.gob.ec/ (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-madrugada.json
+  (11.0 s)
+guion 2026-12-20-madrugada.json · 165 palabras · proveedor elevenlabs
+
+  gancho     6.88 s  [elevenlabs]  16 palabras con tiempo  Estados Unidos vuelve a atacar embarcaciones…
+  nota1     55.84 s  [elevenlabs]  140 palabras con tiempo  El ejército de Estados Unidos mató a cuatro …
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 66.60 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-20-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-madrugada.json
+  (100.6 s)
+  diapositiva 00-gancho.png · tomas: principal(7.2)
+  diapositiva 01-nota1.png · tomas: principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4) dato(3.0) foto2(3.7) dato(3.0) principal(4.8) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 157 estados · 999 cuadros · 66.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-20-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-madrugada-portada.jpg
+duracion: 66.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-madrugada.mp4
+  titulo: EU ataca dos embarcaciones en el Caribe y el Pacífico: cuatro muertos
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/t5DuY95m1SE
+

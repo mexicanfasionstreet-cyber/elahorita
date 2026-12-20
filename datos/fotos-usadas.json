@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T13:01:24+00:00",
-  "archivo": "xalapa_montage.jpg",
-  "termino": "Xalapa"
- },
- {
   "cuando": "2026-12-16T13:01:25+00:00",
   "archivo": "templo_la_luz_de_mundo.jpg",
   "termino": "La Luz del Mundo"
@@ -143,5 +138,15 @@
   "cuando": "2026-12-20T04:01:25+00:00",
   "archivo": "dji_0197_crp_wiki.jpg",
   "termino": "La Habana"
+ },
+ {
+  "cuando": "2026-12-20T13:01:24+00:00",
+  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-20T13:01:26+00:00",
+  "archivo": "el_presidente_daniel_noboa,_el_enviado_especial_para_las_américas_y_la_comandante_del_comando_sur_de_los_estados_unidos_acordaron_incrementar_la_cooperación_en_seguridad_y_defensa,_22_de_enero_de_2024_-_4.jpg",
+  "termino": "Comando Sur de los Estados Unidos"
  }
 ]

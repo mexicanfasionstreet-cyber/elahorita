@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 165,
+ "segundos_estimados": 61.1,
+ "historias": [
+  {
+   "titulo": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "seccion": "seguridad",
+   "medios": 3,
+   "score": 70.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/EL_PRESIDENTE_DANIEL_NOBOA%2C_EL_ENVIADO_ESPECIAL_PARA_LAS_AM%C3%89RICAS_Y_LA_COMANDANTE_DEL_COMANDO_SUR_DE_LOS_ESTADOS_UNIDOS_ACORDARON_INCREMENTAR_LA_COOPERACI%C3%93N_EN_SEGURIDAD_Y_DEFENSA%2C_22_DE_ENERO_DE_2024_-_4.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "http://www.presidencia.gob.ec/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:EL_PRESIDENTE_DANIEL_NOBOA,_EL_ENVIADO_ESPECIAL_PARA_LAS_AM%C3%89RICAS_Y_LA_COMANDANTE_DEL_COMANDO_SUR_DE_LOS_ESTADOS_UNIDOS_ACORDARON_INCREMENTAR_LA_COOPERACI%C3%93N_EN_SEGURIDAD_Y_DEFENSA,_22_DE_ENERO_DE_2024_-_4.jpg",
+    "credito": "http://www.presidencia.gob.ec/ (Public domain), Wikimedia Commons",
+    "archivo": "EL_PRESIDENTE_DANIEL_NOBOA,_EL_ENVIADO_ESPECIAL_PARA_LAS_AMÉRICAS_Y_LA_COMANDANTE_DEL_COMANDO_SUR_DE_LOS_ESTADOS_UNIDOS_ACORDARON_INCREMENTAR_LA_COOPERACIÓN_EN_SEGURIDAD_Y_DEFENSA,_22_DE_ENERO_DE_2024_-_4.jpg",
+    "termino": "Comando Sur de los Estados Unidos"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "EU ataca dos embarcaciones en el Caribe y el Pacífico: cuatro muertos",
+  "gancho": "Estados Unidos vuelve a atacar embarcaciones en el mar y ya suman al menos 257 muertos.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "El ejército de Estados Unidos mató a cuatro personas en un ataque a una embarcación pequeña en el Caribe el sábado. En un operativo separado, en el Pacífico oriental, tres personas sobrevivieron. El Comando Sur dijo que las embarcaciones iban por rutas de narcotráfico y que inteligencia confirmada mostró su relación con la droga. Con este ataque, suman al menos 257 personas muertas en estos operativos desde septiembre de 2025. Los tres sobrevivientes fueron hallados por un barco comercial, el Polar Chile, y están en condición estable. La Guardia Costera los trasladó a su cutter Spencer y coordina con Colombia a dónde enviarlos. Un funcionario colombiano dijo que el ataque ocurrió en aguas internacionales. Trump sostiene que hay un conflicto armado con los cárteles y que estos ataques reducen el suministro de droga. Críticos cuestionan su legalidad y su efectividad.",
+    "pantalla": "EU mata a cuatro en dos ataques en el mar",
+    "foto": "Donald Trump",
+    "foto2": "Comando Sur de los Estados Unidos",
+    "datos": [
+     "Al menos 257 muertos",
+     "Tres sobrevivientes en el Pacífico",
+     "Rutas de narcotráfico"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ATAQUES EN EL MAR"
+ }
+}

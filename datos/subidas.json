@@ -1,26 +1,4 @@
 {
- "2026-12-13": [
-  {
-   "hora": "05:03",
-   "id": "zHfcUa4sKus",
-   "titulo": "Sheinbaum habla con el papa León XIV y lo invita a México"
-  },
-  {
-   "hora": "12:02",
-   "id": "6IaxMcQ2OTk",
-   "titulo": "Sheinbaum llega a Miami para la Cumbre del G20 y descarta ver a Trump"
-  },
-  {
-   "hora": "15:02",
-   "id": "uFkp0yoPJiY",
-   "titulo": "Muere Lee Majors, estrella de El hombre de los seis millones de dólares"
-  },
-  {
-   "hora": "20:02",
-   "id": "Egcc1cMq9YQ",
-   "titulo": "Muere Paul Martin, ex primer ministro de Canadá, a los 88 años"
-  }
- ],
  "2026-12-14": [
   {
    "hora": "05:02",
@@ -151,6 +129,13 @@
    "hora": "20:03",
    "id": "n8LFIXzZW_0",
    "titulo": "Díaz-Canel advierte que Cuba sería \"el infierno\" para un invasor de EU"
+  }
+ ],
+ "2026-12-20": [
+  {
+   "hora": "05:03",
+   "id": "t5DuY95m1SE",
+   "titulo": "EU ataca dos embarcaciones en el Caribe y el Pacífico: cuatro muertos"
   }
  ]
 }

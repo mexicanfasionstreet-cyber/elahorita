@@ -1,3 +1,71 @@
-2026-12-20 11:55 Tijuana · franja pendiente: ninguna
+2026-12-20 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (19.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 58
+
+1129 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+476 nuevas, 53557 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  203 historias desde 20 05:00
+    92.6 peso  26.5 · Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre
+    91.6 peso  25.0 · Ejecuta FGR aprehensión por lavado a Edil de Valle de Bravo
+    79.1 peso  15.5 · Tens of thousands of Hezbollah supporters stage mass protest in centra
+    77.7 peso  29.0 · PRI y PAN registran alianza ‘México merece más’; van juntos en 163 dis
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-manana.json --link https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html --previo  --link https://www.reforma.com/ejecuta-fgr-aprehension-por-lavado-a-edil-de-valle-de-bravo/ar3336375 --previo  --reserva https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss --reserva https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlBYcU5oaHF0bXdudTExaUUwWVlqblJuLWJUak9ucm9SWm9qb2ZyenQ3UU1Lam9neWVMNHU1OWJZVFR6bWlLZlUzZU1OM0xnR3RpNU1SQXhKOVFMeXZOYkdYeXpJM2c0SFczN211R0lZYmo3QnFMbEhabXFxSXUzT3M5R21PZTFobXNYamRUekU1MUNZOC1z0gGXAUFVX3lxTFB6MXpKT25vZ0JNbUJiMjVxdHVVdEROS3F4X2E1MVphYjFMYjU0N1R0R0ZYbUFaUmFETElrMXNFQXhrZFRIZmpRSzFNemNnT0prY19SXzBTVzJ5VGVFMzJ3S2cyZ29Ydl9OQXJaRkxHemJrUjl4eGdfMncxQXlpUUdDRXdMQmVNYTBicllUcFdLaFZhVXh3eE0?oc=5
+  (12.3 s)
+  material nota 1: 0 palabras de https://elpais.com/internacional/2026-12-20/trump-anuncia-qu
+  material nota 2: 52 palabras de https://www.reforma.com/ejecuta-fgr-aprehension-por-lavado-a
+aviso: la nota 1 tiene poco material (33 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 90 palabras ~ 33 s ---
+
+TITULO YOUTUBE: FGR ejecuta orden de aprehensión contra Michelle Núñez, ex alcaldesa de Valle de Bravo, por lavado
+GANCHO: La Fiscalía General de la República ejecutó una orden de aprehensión contra la ex alcaldesa de Valle de Bravo por lavado de dinero.
+
+[JUSTICIA] La Fiscalía General de la República cumplimentó una orden de aprehensión contra Michelle Núñez, ex presidenta municipal de Valle de Bravo. El delito que se le imputa es operaciones con recursos de procedencia ilícita, es decir, lavado de dinero. La Fiscalía informó de la cumplimentación de la orden a través de un comunicado, sin dar más detalles sobre cómo se ejecutó.
+
+CIERRE: Esto es El Ahorita, mantente informado.
+
+  fuente: Ejecuta FGR aprehensión por lavado a Edil de Valle de Bravo (7 medios)
+  foto nota 1: Fiscalía General de la República -> No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright claims). (CC BY-SA 2.5), Wikimedia Commons
+  foto2 nota 1: Valle de Bravo -> AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-manana.json
+  (4.9 s)
+guion 2026-12-20-manana.json · 90 palabras · proveedor elevenlabs
+
+  gancho     7.36 s  [elevenlabs]  23 palabras con tiempo  La Fiscalía General de la República ejecutó …
+  nota1     21.20 s  [elevenlabs]  61 palabras con tiempo  La Fiscalía General de la República cumplime…
+  cierre     2.96 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita, mantente informado.…
+
+total voz: 32.36 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-20-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-20-manana.json
+  (49.2 s)
+  diapositiva 00-gancho.png · tomas: principal(7.6)
+  diapositiva 01-nota1.png · tomas: principal(4.2) limpia(4.2) foto2(4.2) dato(3.0) principal(2.9) limpia(2.9)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 6 tomas
+  video cierre: 1 tomas
+subtitulos: 80 estados · 485 cuadros · 32.4 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-20-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-manana-portada.jpg
+duracion: 32.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-20-manana.mp4
+  titulo: FGR ejecuta orden de aprehensión contra Michelle Núñez, ex alcaldesa de Valle de Bravo, por…
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/BtjsY9DKxho
+

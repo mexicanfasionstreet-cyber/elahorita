@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T13:01:25+00:00",
-  "archivo": "templo_la_luz_de_mundo.jpg",
-  "termino": "La Luz del Mundo"
- },
- {
-  "cuando": "2026-12-16T13:01:26+00:00",
-  "archivo": "a_swearing-in_ceremony_for_senior_adviser_and_special_envoy_steve_witkoff,_may_6,_2025_(cropped).jpg",
-  "termino": "Steve Witkoff"
- },
- {
   "cuando": "2026-12-16T20:01:28+00:00",
   "archivo": "cámara_de_diputados_2012-09-09_03-36-12.jpg",
   "termino": "Congreso de la Ciudad de México"
@@ -148,5 +138,15 @@
   "cuando": "2026-12-20T13:01:26+00:00",
   "archivo": "el_presidente_daniel_noboa,_el_enviado_especial_para_las_américas_y_la_comandante_del_comando_sur_de_los_estados_unidos_acordaron_incrementar_la_cooperación_en_seguridad_y_defensa,_22_de_enero_de_2024_-_4.jpg",
   "termino": "Comando Sur de los Estados Unidos"
+ },
+ {
+  "cuando": "2026-12-20T20:01:15+00:00",
+  "archivo": "oficinas_centrales_de_la_p._g._r..jpg",
+  "termino": "Fiscalía General de la República"
+ },
+ {
+  "cuando": "2026-12-20T20:01:15+00:00",
+  "archivo": "kioskvallebravo.jpg",
+  "termino": "Valle de Bravo"
  }
 ]

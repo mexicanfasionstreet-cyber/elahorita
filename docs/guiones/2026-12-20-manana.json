@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 90,
+ "segundos_estimados": 33.3,
+ "historias": [
+  {
+   "titulo": "Ejecuta FGR aprehensión por lavado a Edil de Valle de Bravo",
+   "link": "https://www.reforma.com/ejecuta-fgr-aprehension-por-lavado-a-edil-de-valle-de-bravo/ar3336375",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 91.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/OFICINAS_CENTRALES_DE_LA_P._G._R..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright claims).",
+    "pagina": "https://commons.wikimedia.org/wiki/File:OFICINAS_CENTRALES_DE_LA_P._G._R..jpg",
+    "credito": "No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright claims). (CC BY-SA 2.5), Wikimedia Commons",
+    "termino": "Fiscalía General de la República",
+    "archivo": "OFICINAS_CENTRALES_DE_LA_P._G._R..jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/KioskValleBravo.JPG/1280px-KioskValleBravo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "AlejandroLinaresGarcia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:KioskValleBravo.JPG",
+    "credito": "AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "KioskValleBravo.JPG"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "FGR ejecuta orden de aprehensión contra Michelle Núñez, ex alcaldesa de Valle de Bravo, por lavado",
+  "gancho": "La Fiscalía General de la República ejecutó una orden de aprehensión contra la ex alcaldesa de Valle de Bravo por lavado de dinero.",
+  "gancho_pantalla": "DETIENEN A EX ALCALDESA",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "FGR detiene a ex alcaldesa de Valle de Bravo",
+    "texto": "La Fiscalía General de la República cumplimentó una orden de aprehensión contra Michelle Núñez, ex presidenta municipal de Valle de Bravo. El delito que se le imputa es operaciones con recursos de procedencia ilícita, es decir, lavado de dinero. La Fiscalía informó de la cumplimentación de la orden a través de un comunicado, sin dar más detalles sobre cómo se ejecutó.",
+    "foto": "Fiscalía General de la República",
+    "foto2": "Valle de Bravo",
+    "datos": [
+     "Ex alcaldesa de Valle de Bravo",
+     "Lavado de dinero",
+     "Orden de aprehensión cumplida"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, mantente informado."
+ }
+}

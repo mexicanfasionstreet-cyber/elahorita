@@ -1,0 +1,67 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "Muere otro migrante mexicano en custodia del ICE",
+   "link": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
+   "seccion": "migracion",
+   "medios": 5,
+   "score": 86.7,
+   "sensible": "",
+   "foto": {},
+   "foto2": {}
+  },
+  {
+   "titulo": "Claudia Sheinbaum llama a evitar una intervención militar en Cuba y pide poner fin al bloqueo energético contr",
+   "link": "https://www.milenio.com/internacional/sheinbaum-llama-evitar-intervenir-cuba",
+   "seccion": "politica",
+   "medios": 5,
+   "score": 77.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg/1280px-Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum pide no intervenir militarmente en Cuba y critica el bloqueo energético",
+  "gancho": "México marca postura sobre Cuba mientras crece la tensión con Estados Unidos.",
+  "gancho_pantalla": "MÉXICO Y CUBA HOY",
+  "notas": [
+   {
+    "kicker": "MIGRACIÓN",
+    "pantalla": "Muere migrante mexicano bajo custodia del ICE",
+    "texto": "Ricardo Rojas-Morales, de 37 años, murió el 18 de diciembre en un hospital de Tennessee mientras estaba bajo custodia del ICE. La agencia cita como causa preliminar una hemorragia intracerebral hipertensiva. Había sido detenido el 14 de diciembre y trasladado al Centro de Detención del Condado de Knox a la espera de su deportación. Ahí sufrió lo que parecía una convulsión y fue llevado en ambulancia al Centro Médico de la Universidad de Tennessee, donde médicos y familiares decidieron retirar el soporte vital.",
+    "foto": "Servicio de Inmigración y Control de Aduanas de Estados Unidos",
+    "foto2": "Tennessee",
+    "datos": [
+     "37 años",
+     "Detenido el 14 de diciembre",
+     "32 muertes documentadas en 2026"
+    ]
+   },
+   {
+    "kicker": "POLÍTICA",
+    "pantalla": "Sheinbaum llama a evitar intervención militar en Cuba",
+    "texto": "Claudia Sheinbaum hizo un llamado a la no intervención militar en Cuba, después de que medios estadunidenses publicaron que el gobierno de Estados Unidos alista una intervención castrense en la isla. Desde la 13/a Zona Militar, en Tepic, Nayarit, la presidenta dijo que las intervenciones no llevan a nada bueno nunca y que para los problemas está Naciones Unidas y el diálogo. También pidió terminar con los bloqueos a Cuba, como el energético, que tiene a la isla en una situación complicada.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Cuba",
+    "datos": [
+     "Sin intervención militar",
+     "Bloqueo energético",
+     "Apoyo humanitario a Cuba"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

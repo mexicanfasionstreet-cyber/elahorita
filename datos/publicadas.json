@@ -1,56 +1,5 @@
 [
  {
-  "cuando": "2026-12-18T05:38:33-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
-  "link": "https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/",
-  "entidades": [
-   "asesinatos",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/6dSnolbw2tM"
- },
- {
-  "cuando": "2026-12-18T05:38:33-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
-  "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-  "entidades": [
-   "parents",
-   "uk"
-  ],
-  "video": "https://youtube.com/shorts/6dSnolbw2tM"
- },
- {
-  "cuando": "2026-12-18T12:02:42-08:00",
-  "origen": "franja-manana",
-  "titulo": "Detenida María del Carmen Albarrán Gabriel, alcaldesa de Donato Guerra en el Estado de México",
-  "link": "https://elpais.com/mexico/2026-12-18/detenida-maria-del-carmen-albarran-gabriel-alcaldesa-de-donato-guerra-en-el-estado-de-mexico.html",
-  "entidades": [
-   "albarran",
-   "carmen",
-   "detenida",
-   "donato",
-   "estado",
-   "gabriel",
-   "guerra",
-   "maria",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/Yz3WfiQ3qJU"
- },
- {
-  "cuando": "2026-12-18T12:02:42-08:00",
-  "origen": "franja-manana",
-  "titulo": "UIF bloquea más de mil 800 mdp a cuatro personas, por presuntos desvíos en Nuevo León",
-  "link": "https://zetatijuana.com/2026/12/uif-bloquea-mas-de-mil-800-mdo-a-cuatro-personas-por-presuntos-desvios-en-nuevo-leon/",
-  "entidades": [
-   "leon",
-   "uif"
-  ],
-  "video": "https://youtube.com/shorts/Yz3WfiQ3qJU"
- },
- {
   "cuando": "2026-12-18T15:02:28-08:00",
   "origen": "franja-tarde",
   "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
@@ -224,5 +173,28 @@
    "ukraine"
   ],
   "video": "https://youtube.com/shorts/jC_QmnuuNYw"
+ },
+ {
+  "cuando": "2026-12-21T12:03:13-08:00",
+  "origen": "franja-manana",
+  "titulo": "Muere otro migrante mexicano en custodia del ICE",
+  "link": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
+  "entidades": [
+   "ice",
+   "muere"
+  ],
+  "video": "https://youtube.com/shorts/gZm4luQT7Eg"
+ },
+ {
+  "cuando": "2026-12-21T12:03:13-08:00",
+  "origen": "franja-manana",
+  "titulo": "Claudia Sheinbaum llama a evitar una intervención militar en Cuba y pide poner fin al bloqueo energético contr",
+  "link": "https://www.milenio.com/internacional/sheinbaum-llama-evitar-intervenir-cuba",
+  "entidades": [
+   "claudia",
+   "cuba",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/gZm4luQT7Eg"
  }
 ]

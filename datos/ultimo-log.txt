@@ -1,3 +1,79 @@
-2026-12-21 11:55 Tijuana · franja pendiente: ninguna
+2026-12-21 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (25.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 35
+
+1211 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+787 nuevas, 53281 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  269 historias desde 21 05:00
+    86.7 peso  19.0 · Muere otro migrante mexicano en custodia del ICE
+    77.8 peso  19.0 · Claudia Sheinbaum llama a evitar una intervención militar en Cuba y pi
+    76.9 peso  21.0 · Vinculan a proceso a Marlen Nieto, alcaldesa de Malinalco, por extorsi
+    74.5 peso  12.0 · España: Pedro Sánchez indulta al exfiscal general del Estado Álvaro Ga
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-manana.json --link https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html --previo  --link https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2hfZE1tbFNaSXhoeWo3ZlI2LUl3OWF2dlduQ3JIeXMyZ3dfa3JQdlQxNTE1QjJnN1piZGNObVdyR0dLWDZmQkp2OVR0WlZibk56SXQ0Vm5fcGUwd1hyQmloQzVGQ1lEeXN3VXB0ZzBUc0l1bjNfTFNjLTNxMTJyQXV30gGCAUFVX3lxTE9YTFEybWpvRTRWQkZ6TUJBLUc5MExFVV9oeDJYNlQwYlF4YXBoUVZpUGZueVl6eVhpcjRuZ0ZtQlQta05UZTdjRGZnLWxBTmZkY1Y2QzFLZHk2LTVMZFh0R1gwX09Gb0h6a2ZPUXFWenZRc1BfM1pfYlYxUTVmT0FJYmc?oc=5 --previo  --reserva https://www.milenio.com/policia/procesan-marlen-nieto-alcaldesa-malinalco-extorsion-agravada --reserva https://www.france24.com/es/video/20261221-espa%C3%B1a-pedro-s%C3%A1nchez-indulta-al-exfiscal-general-del-estado-%C3%A1lvaro-garc%C3%ADa-ortiz
+  (7.4 s)
+l nota 2: 321 palabras de https://www.milenio.com/internacional/sheinbaum-llama-evitar
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 186 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Sheinbaum pide no intervenir militarmente en Cuba y critica el bloqueo energético
+GANCHO: México marca postura sobre Cuba mientras crece la tensión con Estados Unidos.
+
+[MIGRACIÓN] Ricardo Rojas-Morales, de 37 años, murió el 18 de diciembre en un hospital de Tennessee mientras estaba bajo custodia del ICE. La agencia cita como causa preliminar una hemorragia intracerebral hipertensiva. Había sido detenido el 14 de diciembre y trasladado al Centro de Detención del Condado de Knox a la espera de su deportación. Ahí sufrió lo que parecía una convulsión y fue llevado en ambulancia al Centro Médico de la Universidad de Tennessee, donde médicos y familiares decidieron retirar el soporte vital.
+
+[POLÍTICA] Claudia Sheinbaum hizo un llamado a la no intervención militar en Cuba, después de que medios estadunidenses publicaron que el gobierno de Estados Unidos alista una intervención castrense en la isla. Desde la 13/a Zona Militar, en Tepic, Nayarit, la presidenta dijo que las intervenciones no llevan a nada bueno nunca y que para los problemas está Naciones Unidas y el diálogo. También pidió terminar con los bloqueos a Cuba, como el energético, que tiene a la isla en una situación complicada.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Muere otro migrante mexicano en custodia del ICE (5 medios)
+  fuente: Claudia Sheinbaum llama a evitar una intervención militar en Cuba y pi (5 medios)
+  foto nota 1: sin foto libre nueva para 'Servicio de Inmigración y Control de Aduanas de Estados Unidos'
+  foto2 nota 1: sin foto libre nueva para 'Tennessee'
+  foto nota 2: Claudia Sheinbaum -> Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: sin foto libre nueva para 'Cuba'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-manana.json
+  (12.4 s)
+guion 2026-12-21-manana.json · 186 palabras · proveedor elevenlabs
+
+  gancho     4.80 s  [elevenlabs]  12 palabras con tiempo  México marca postura sobre Cuba mientras cre…
+  nota1     31.76 s  [elevenlabs]  83 palabras con tiempo  Ricardo Rojas-Morales, de 37 años, murió el …
+  nota2     29.76 s  [elevenlabs]  82 palabras con tiempo  Claudia Sheinbaum hizo un llamado a la no in…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 70.56 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-21-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-manana.json
+  (95.9 s)
+  diapositiva 00-gancho.png · tomas: principal(5.1)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) principal(5.0) principal(5.0) dato(3.0) principal(4.6) principal(4.6) principal(4.6)
+  diapositiva 02-nota2.png · tomas: principal(2.2) dato(3.0) limpia(4.1) principal(4.2) limpia(4.1) principal(4.2) limpia(4.1) dato(4.1)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 178 estados · 1058 cuadros · 70.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-21-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-manana-portada.jpg
+duracion: 70.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-manana.mp4
+  titulo: Sheinbaum pide no intervenir militarmente en Cuba y critica el bloqueo energético
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/gZm4luQT7Eg
+

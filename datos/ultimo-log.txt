@@ -1,3 +1,73 @@
-2026-12-21 14:55 Tijuana · franja pendiente: ninguna
+2026-12-21 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (29.9 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 30
+
+1227 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+338 nuevas, 53619 en 30 dias)
+
+  secciones revisadas con IA: 11 cambio(s)
+  148 historias desde 21 12:00
+    82.9 peso  14.0 · Sheinbaum busca una ley de seguridad interior para Fuerzas Armadas
+    72.5 peso  14.0 · Atacan a aspirante del PAN a Alcaldía de Salamanca
+    70.8 peso  11.5 · Catherine Pollard: una guyanesa recomendada como secretaria general in
+    69.8 peso   9.5 · Israeli strikes in Gaza kill seven, health officials say, after Eisenk
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-tarde.json --link https://www.milenio.com/videos/politica/claudia-sheinbaum-senala-constitucion-establece-retiro-ejercito --previo  --link https://www.reforma.com/atacan-a-aspirante-del-pan-a-alcaldia-de-salamanca/ar3336841 --previo  --reserva https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu --reserva https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss
+  (9.4 s)
+poco material (27 palabras); se quita
+aviso: la nota 2 tiene poco material (58 palabras); se quita
+  material nota 1: 0 palabras de https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-cat
+  material nota 1: 487 palabras de https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=
+aviso: se usa la historia de reserva: Israeli strikes in Gaza kill seven, health officials say, af
+--- GUION (ia) · 1 nota(s) · 183 palabras ~ 68 s ---
+
+TITULO YOUTUBE: Ataques de Israel en Gaza dejan siete muertos tras reunión de Eisenkot
+GANCHO: Los bombardeos siguen en Gaza mientras el nuevo primer ministro israelí busca reactivar el plan de Trump.
+
+[MUNDO] Al menos siete palestinos murieron en ataques israelíes en Gaza, según servicios de emergencia y autoridades de salud. En Ciudad de Gaza, la artillería israelí alcanzó un edificio de la ONU que estaba cerrado y servía de refugio para familias desplazadas. Ahí murieron un niño, una mujer y un hombre. Otras tres personas fallecieron en un ataque distinto en Ciudad de Gaza, y una más en el campamento de Nuseirat. El ejército israelí dijo que los tres ataques iban contra combatientes de Hamás y que tenía reportes de víctimas civiles en Tuffah. Los bombardeos ocurren un día después de que el nuevo primer ministro israelí, Gadi Eisenkot, se reuniera en Jerusalén con miembros del Board of Peace, liderado por EE. UU., para discutir el plan de Trump para terminar la guerra, que está estancado. Desde que Eisenkot asumió hace 11 días, los ataques han matado al menos a 53 personas, según el ministerio de salud de Gaza.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Israeli strikes in Gaza kill seven, health officials say, after Eisenk (2 medios)
+  foto nota 1: Gadi Eisenkot -> יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: Ciudad de Gaza -> Jaber Jehad Badwan (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-tarde.json
+  (13.3 s)
+guion 2026-12-21-tarde.json · 183 palabras · proveedor elevenlabs
+
+  gancho     6.16 s  [elevenlabs]  17 palabras con tiempo  Los bombardeos siguen en Gaza mientras el nu…
+  nota1     57.20 s  [elevenlabs]  157 palabras con tiempo  Al menos siete palestinos murieron en ataque…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 67.32 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-21-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-tarde.json
+  (68.9 s)
+  diapositiva 00-gancho.png · tomas: principal(6.4)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8) dato(4.1)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 13 tomas
+  video cierre: 1 tomas
+subtitulos: 175 estados · 1010 cuadros · 67.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-21-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-tarde-portada.jpg
+duracion: 67.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-tarde.mp4
+  titulo: Ataques de Israel en Gaza dejan siete muertos tras reunión de Eisenkot
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/ebs1mWVeZac
+

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 183,
+ "segundos_estimados": 67.8,
+ "historias": [
+  {
+   "titulo": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 2,
+   "score": 69.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "credito": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Gadi Eisenkot",
+    "archivo": "Gadi_Eisenkot_2_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6060.jpg/1280px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Jaber Jehad Badwan",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6060.jpg",
+    "credito": "Jaber Jehad Badwan (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de Gaza",
+    "archivo": "Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6060.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ataques de Israel en Gaza dejan siete muertos tras reunión de Eisenkot",
+  "gancho": "Los bombardeos siguen en Gaza mientras el nuevo primer ministro israelí busca reactivar el plan de Trump.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Siete muertos en ataques israelíes en Gaza",
+    "texto": "Al menos siete palestinos murieron en ataques israelíes en Gaza, según servicios de emergencia y autoridades de salud. En Ciudad de Gaza, la artillería israelí alcanzó un edificio de la ONU que estaba cerrado y servía de refugio para familias desplazadas. Ahí murieron un niño, una mujer y un hombre. Otras tres personas fallecieron en un ataque distinto en Ciudad de Gaza, y una más en el campamento de Nuseirat. El ejército israelí dijo que los tres ataques iban contra combatientes de Hamás y que tenía reportes de víctimas civiles en Tuffah. Los bombardeos ocurren un día después de que el nuevo primer ministro israelí, Gadi Eisenkot, se reuniera en Jerusalén con miembros del Board of Peace, liderado por EE. UU., para discutir el plan de Trump para terminar la guerra, que está estancado. Desde que Eisenkot asumió hace 11 días, los ataques han matado al menos a 53 personas, según el ministerio de salud de Gaza.",
+    "foto": "Gadi Eisenkot",
+    "foto2": "Ciudad de Gaza",
+    "datos": [
+     "Siete palestinos muertos",
+     "Refugio de la ONU alcanzado",
+     "53 muertos en 11 días"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "GAZA BAJO FUEGO OTRA VEZ"
+ }
+}

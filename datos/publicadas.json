@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-18T15:02:28-08:00",
-  "origen": "franja-tarde",
-  "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
-  "link": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "luigi",
-   "mangione"
-  ],
-  "video": "https://youtube.com/shorts/oTLQ3Cvq93g"
- },
- {
-  "cuando": "2026-12-18T15:02:28-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Detienen a Hilario ‘Layín’ Ramírez, exalcalde de San Blas, Nayarit",
-  "link": "https://lopezdoriga.com/nacional/detienen-hilario-ramirez-layin-exalcalde-san-blas-nayarit/",
-  "entidades": [
-   "blas",
-   "detienen",
-   "hilario",
-   "layin",
-   "nayarit",
-   "ramirez",
-   "san"
-  ],
-  "video": "https://youtube.com/shorts/oTLQ3Cvq93g"
- },
- {
   "cuando": "2026-12-18T20:02:18-08:00",
   "origen": "franja-noche",
   "titulo": "INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron por renuncia",
@@ -196,5 +169,19 @@
    "sheinbaum"
   ],
   "video": "https://youtube.com/shorts/gZm4luQT7Eg"
+ },
+ {
+  "cuando": "2026-12-21T15:02:53-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+  "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "board",
+   "eisenkot",
+   "gaza",
+   "israeli",
+   "peace"
+  ],
+  "video": "https://youtube.com/shorts/ebs1mWVeZac"
  }
 ]

@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-17T15:02:55-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
-  "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
-  "entidades": [
-   "michoacan",
-   "morena",
-   "renuncia"
-  ],
-  "video": "https://youtube.com/shorts/bNHPVn3cV7A"
- },
- {
   "cuando": "2026-12-17T20:06:51-08:00",
   "origen": "franja-noche",
   "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
@@ -209,5 +197,30 @@
    "timothee"
   ],
   "video": "https://youtube.com/shorts/g4tvVrgAz5c"
+ },
+ {
+  "cuando": "2026-12-20T20:03:12-08:00",
+  "origen": "franja-noche",
+  "titulo": "Cumplimentan nueva orden de aprehensión contra Michelle N., exalcaldesa de Valle de Bravo",
+  "link": "https://lopezdoriga.com/nacional/cumplimentan-nueva-orden-de-aprehension-contra-michelle-n-exalcaldesa-de-valle-de-bravo/",
+  "entidades": [
+   "bravo",
+   "cumplimentan",
+   "michelle",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/XtHYXiJ-A78"
+ },
+ {
+  "cuando": "2026-12-20T20:03:12-08:00",
+  "origen": "franja-noche",
+  "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+  "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "beirut",
+   "hezbollah",
+   "tens"
+  ],
+  "video": "https://youtube.com/shorts/XtHYXiJ-A78"
  }
 ]

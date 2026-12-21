@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-16T23:01:17+00:00",
-  "archivo": "gllsprng_335wp.jpg",
-  "termino": "Monte Hermón"
- },
- {
-  "cuando": "2026-12-16T23:01:17+00:00",
-  "archivo": "undof_map_june_2011.jpg",
-  "termino": "Fuerza de las Naciones Unidas de Observación de la Separación"
- },
- {
   "cuando": "2026-12-17T13:01:09+00:00",
   "archivo": "170120-d-pb383-016.jpg",
   "termino": "Donald Trump"
@@ -143,5 +133,15 @@
   "cuando": "2026-12-20T23:01:09+00:00",
   "archivo": "timothée_chalamet_in_london_2025_(cropped).jpg",
   "termino": "Timothée Chalamet"
+ },
+ {
+  "cuando": "2026-12-21T04:01:26+00:00",
+  "archivo": "breadvbravo.jpg",
+  "termino": "Valle de Bravo"
+ },
+ {
+  "cuando": "2026-12-21T04:01:27+00:00",
+  "archivo": "beirut_central_district_collage.jpg",
+  "termino": "Beirut"
  }
 ]

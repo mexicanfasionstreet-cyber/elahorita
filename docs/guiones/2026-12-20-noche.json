@@ -1,0 +1,75 @@
+{
+ "origen": "ia",
+ "palabras": 187,
+ "segundos_estimados": 69.3,
+ "historias": [
+  {
+   "titulo": "Cumplimentan nueva orden de aprehensión contra Michelle N., exalcaldesa de Valle de Bravo",
+   "link": "https://lopezdoriga.com/nacional/cumplimentan-nueva-orden-de-aprehension-contra-michelle-n-exalcaldesa-de-valle-de-bravo/",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 85.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BreadVBravo.JPG/1280px-BreadVBravo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "AlejandroLinaresGarcia",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BreadVBravo.JPG",
+    "credito": "AlejandroLinaresGarcia (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Valle de Bravo",
+    "archivo": "BreadVBravo.JPG"
+   },
+   "foto2": {}
+  },
+  {
+   "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 82.6,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Beirut_Central_District_Collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Brian Dell Bdell555 James Gallagher A.K.Khalifeh Bertil Videt Yoniw",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Beirut_Central_District_Collage.jpg",
+    "credito": "Brian Dell Bdell555 James Gallagher A.K.Khalifeh Bertil Videt Yoniw (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Beirut",
+    "archivo": "Beirut_Central_District_Collage.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Michelle N., exalcaldesa de Valle de Bravo, suma nueva orden de aprehensión",
+  "gancho": "La exalcaldesa de Valle de Bravo ya estaba presa; ahora la FGR le cumple otra orden, esta por lavado de dinero.",
+  "gancho_pantalla": "NUEVA ORDEN CONTRA EXALCALDESA",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Nueva orden de aprehensión contra Michelle N.",
+    "texto": "La Fiscalía General de la República cumplimentó una nueva orden de aprehensión contra Michelle N., exalcaldesa de Valle de Bravo. La detención se formalizó dentro del penal de Santiaguito, en Almoloya de Juárez, donde ya está recluida. El nuevo cargo es por su probable responsabilidad en operaciones con recursos de procedencia ilícita, es decir, lavado de dinero. La exalcaldesa enfrenta causas penales por tres delitos distintos.",
+    "foto": "Valle de Bravo",
+    "foto2": "Fiscalía General de la República",
+    "datos": [
+     "Penal de Santiaguito",
+     "Tres delitos distintos",
+     "20% de las ganancias"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Protesta masiva de Hezbolá en Beirut",
+    "texto": "Decenas de miles de seguidores de Hezbolá marcharon en el centro de Beirut, en medio de un pulso con el gobierno libanés. La agencia AFP reportó, citando a una fuente de seguridad, que más de 150 mil personas participaron. La protesta ocurre tras la decisión del gobierno de desarmar al grupo, su peor confrontación con el Estado en casi dos décadas. También después de un acuerdo entre Líbano e Israel, intermediado por Estados Unidos, que Hezbolá calificó de capitulación. La oficina del presidente libanés rechazó la acusación y la llamó infundada.",
+    "foto": "Naim Qassem",
+    "foto2": "Beirut",
+    "datos": [
+     "Más de 150 mil asistentes",
+     "Peor choque en casi dos décadas",
+     "Una persona muerta"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita; nos vemos en la próxima."
+ }
+}

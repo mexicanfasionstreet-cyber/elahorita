@@ -1,3 +1,98 @@
-2026-12-21 04:56 Tijuana · franja pendiente: ninguna
+2026-12-21 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (43.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 0
+  ! El Universal: HTTPError: HTTP Error 503: Service Unavailable
+  ! Gob.mx: HTTPError: HTTP Error 503: Service Unavailable
+  ! Milenio: HTTPError: HTTP Error 503: Service Unavailable
+  ! Reuters: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sismologico: HTTPError: HTTP Error 503: Service Unavailable
+  ! AP: HTTPError: HTTP Error 503: Service Unavailable
+  ! AP: HTTPError: HTTP Error 503: Service Unavailable
+  ! CNN es: HTTPError: HTTP Error 503: Service Unavailable
+  ! EFE: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Financiero: HTTPError: HTTP Error 429: Too Many Requests
+  ! Proceso: HTTPError: HTTP Error 429: Too Many Requests
+  ! Aristegui: HTTPError: HTTP Error 503: Service Unavailable
+  ! DW es: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Economista: HTTPError: HTTP Error 503: Service Unavailable
+  ! Expansion: HTTPError: HTTP Error 429: Too Many Requests
+  ! N+: HTTPError: HTTP Error 503: Service Unavailable
+  ! Sin Embargo: HTTPError: HTTP Error 429: Too Many Requests
+  ! El Debate: HTTPError: HTTP Error 429: Too Many Requests
+  ! El Imparcial: HTTPError: HTTP Error 503: Service Unavailable
+  ! El Informador: HTTPError: HTTP Error 503: Service Unavailable
+  ! Forbes MX: HTTPError: HTTP Error 503: Service Unavailable
+  ! Diario de Juarez: HTTPError: HTTP Error 429: Too Many Requests
+  ! La Silla Rota: HTTPError: HTTP Error 503: Service Unavailable
+  ! SDP: HTTPError: HTTP Error 503: Service Unavailable
+
+392 noticias · 18/42 fuentes · 24 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+259 nuevas, 52494 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  173 historias desde 20 20:00
+    66.3 peso  11.5 · China Confirms 3 MERS Cases, Its First in More than a Decade
+    63.9 peso   3.5 · GOP-led Congress tackles its last priorities. And, Israel's protests t
+    62.5 peso  12.0 · Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+    61.7 peso   3.5 · A new generation of conservatives face an uncertain future after Trump
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-madrugada.json --link https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html --previo  --link https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent --previo  --reserva https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss --reserva https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump
+  (10.0 s)
+026/12/21/world/asia/china-mers-dis
+  material nota 2: 0 palabras de https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-
+aviso: la nota 1 tiene poco material (16 palabras); se quita
+aviso: la nota 2 tiene poco material (28 palabras); se quita
+  material nota 1: 489 palabras de https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=
+aviso: se usa la historia de reserva: Ukraine says strikes on Putin's Crimean Bridge halted rail t
+--- GUION (ia) · 1 nota(s) · 176 palabras ~ 65 s ---
+
+TITULO YOUTUBE: Ucrania dice que frenó el tráfico ferroviario en el puente de Crimea de Putin
+GANCHO: Ucrania asegura que dejó sin trenes el puente que une Crimea con Rusia; Moscú responde con otro ataque.
+
+[MUNDO] El Estado Mayor de Ucrania aseguró que dejó completamente detenido el tráfico ferroviario hacia Crimea, la península ocupada. Según su reporte, la operación fue en varias etapas y golpeó el arco y la parte ferroviaria del puente de Crimea, también llamado de Kerch. El jefe de la región instalado por Rusia, Sergei Aksyonov, dijo que el ataque incluyó más de 200 drones y misiles. El servicio en el puente está suspendido mientras revisan daños, y el lunes Aksyonov informó que los trenes de corta distancia ya operan, pero los de larga distancia no: los pasajeros bajan antes del puente y cruzan el estrecho de Kerch en ferry. Ucrania reportó más de 20 impactos en la sección ferroviaria. Moscú, por su parte, difundió imágenes de lo que llamó un ataque exitoso contra un puente sobre el río Dniéper, en Zaporiyia; Ucrania no ha comentado ese reporte.
+
+CIERRE: Esto es El Ahorita; seguimos pendientes de lo que pasa en el mundo.
+
+  fuente: Ukraine says strikes on Putin's Crimean Bridge halted rail traffic (3 medios)
+  foto nota 1: Puente de Crimea -> Росавтодор (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: Sergei Aksyonov -> Пресс-служба Главы Республики Крым (CC BY 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-madrugada.json
+  (14.2 s)
+guion 2026-12-21-madrugada.json · 176 palabras · proveedor elevenlabs
+
+  gancho     6.96 s  [elevenlabs]  18 palabras con tiempo  Ucrania asegura que dejó sin trenes el puent…
+  nota1     53.84 s  [elevenlabs]  145 palabras con tiempo  El Estado Mayor de Ucrania aseguró que dejó …
+  cierre     4.32 s  [elevenlabs]  13 palabras con tiempo  Esto es El Ahorita; seguimos pendientes de l…
+
+total voz: 65.96 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-21-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-madrugada.json
+  (78.0 s)
+  diapositiva 00-gancho.png · tomas: principal(7.2)
+  diapositiva 01-nota1.png · tomas: principal(4.3) limpia(4.3) foto2(4.4) principal(4.3) limpia(4.4) dato(3.0) foto2(3.9) principal(3.9) limpia(4.0) foto2(3.9) dato(3.0) principal(3.5) limpia(3.5) foto2(3.5)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 164 estados · 989 cuadros · 66.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-21-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-madrugada-portada.jpg
+duracion: 66.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-madrugada.mp4
+  titulo: Ucrania dice que frenó el tráfico ferroviario en el puente de Crimea de Putin
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/jC_QmnuuNYw
+

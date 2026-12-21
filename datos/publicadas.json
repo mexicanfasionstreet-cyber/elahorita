@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-17T20:06:51-08:00",
-  "origen": "franja-noche",
-  "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
-  "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
-  "entidades": [
-   "mexico",
-   "onu"
-  ],
-  "video": "https://youtube.com/shorts/LwKsHwIRHrY"
- },
- {
   "cuando": "2026-12-18T05:38:33-08:00",
   "origen": "franja-madrugada",
   "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
@@ -222,5 +211,18 @@
    "tens"
   ],
   "video": "https://youtube.com/shorts/XtHYXiJ-A78"
+ },
+ {
+  "cuando": "2026-12-21T05:03:24-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+  "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "bridge",
+   "crimean",
+   "putin",
+   "ukraine"
+  ],
+  "video": "https://youtube.com/shorts/jC_QmnuuNYw"
  }
 ]

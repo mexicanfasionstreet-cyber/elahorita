@@ -1,26 +1,4 @@
 {
- "2026-12-14": [
-  {
-   "hora": "05:02",
-   "id": "w_TFqIexSgw",
-   "titulo": "Muere Lee Majors, protagonista de El hombre nuclear, a los 87 años"
-  },
-  {
-   "hora": "12:06",
-   "id": "hxQTuzx3efA",
-   "titulo": "Sheinbaum nombra a Guadalupe Silva directora del IPN"
-  },
-  {
-   "hora": "15:02",
-   "id": "VsivyXQgolw",
-   "titulo": "Cruz Azul celebra su bicampeonato en el Ángel de la Independencia"
-  },
-  {
-   "hora": "20:02",
-   "id": "M3ViJRkfIdc",
-   "titulo": "Sheinbaum y Trump no cierran acuerdo arancelario en el G20"
-  }
- ],
  "2026-12-15": [
   {
    "hora": "05:02",
@@ -151,6 +129,13 @@
    "hora": "20:03",
    "id": "XtHYXiJ-A78",
    "titulo": "Michelle N., exalcaldesa de Valle de Bravo, suma nueva orden de aprehensión"
+  }
+ ],
+ "2026-12-21": [
+  {
+   "hora": "05:03",
+   "id": "jC_QmnuuNYw",
+   "titulo": "Ucrania dice que frenó el tráfico ferroviario en el puente de Crimea de Putin"
   }
  ]
 }

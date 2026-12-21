@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 176,
+ "segundos_estimados": 65.2,
+ "historias": [
+  {
+   "titulo": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 62.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Росавтодор",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_(1).jpg",
+    "credito": "Росавтодор (CC BY 4.0), Wikimedia Commons",
+    "termino": "Puente de Crimea",
+    "archivo": "Крымский_мост_13_сентября_2019_года_(1).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sergey_Aksyonov_2024_official_portrait_02_%28cropped%29.jpg/1280px-Sergey_Aksyonov_2024_official_portrait_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Пресс-служба Главы Республики Крым",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sergey_Aksyonov_2024_official_portrait_02_(cropped).jpg",
+    "credito": "Пресс-служба Главы Республики Крым (CC BY 4.0), Wikimedia Commons",
+    "termino": "Sergei Aksyonov",
+    "archivo": "Sergey_Aksyonov_2024_official_portrait_02_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ucrania dice que frenó el tráfico ferroviario en el puente de Crimea de Putin",
+  "gancho": "Ucrania asegura que dejó sin trenes el puente que une Crimea con Rusia; Moscú responde con otro ataque.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "El Estado Mayor de Ucrania aseguró que dejó completamente detenido el tráfico ferroviario hacia Crimea, la península ocupada. Según su reporte, la operación fue en varias etapas y golpeó el arco y la parte ferroviaria del puente de Crimea, también llamado de Kerch. El jefe de la región instalado por Rusia, Sergei Aksyonov, dijo que el ataque incluyó más de 200 drones y misiles. El servicio en el puente está suspendido mientras revisan daños, y el lunes Aksyonov informó que los trenes de corta distancia ya operan, pero los de larga distancia no: los pasajeros bajan antes del puente y cruzan el estrecho de Kerch en ferry. Ucrania reportó más de 20 impactos en la sección ferroviaria. Moscú, por su parte, difundió imágenes de lo que llamó un ataque exitoso contra un puente sobre el río Dniéper, en Zaporiyia; Ucrania no ha comentado ese reporte.",
+    "foto": "Puente de Crimea",
+    "foto2": "Sergei Aksyonov",
+    "datos": [
+     "Más de 200 drones y misiles",
+     "Más de 20 impactos en la vía",
+     "Trenes largos no cruzan"
+    ],
+    "pantalla": "Ucrania frena trenes en el puente de Crimea"
+   }
+  ],
+  "cierre": "Esto es El Ahorita; seguimos pendientes de lo que pasa en el mundo.",
+  "gancho_pantalla": "PUENTE DE CRIMEA ATACADO"
+ }
+}

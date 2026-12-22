@@ -142,5 +142,66 @@
  },
  "resumen": "2026-12-21",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-22-madrugada",
+  "nombre": "madrugada",
+  "lote": "12220501",
+  "motivo": "sensible",
+  "publica_a": "2026-12-22T05:30:48-08:00",
+  "opciones": [
+   {
+    "titulo": "Santiago Baños deja la presidencia del América tras nueve años",
+    "link": "https://www.milenio.com/videos/deportes/santiago-banos-deja-presidencia-america-nueve-anos",
+    "score": 76.6,
+    "medios": 6,
+    "peso": 22.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
+    "link": "https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/",
+    "score": 75.9,
+    "medios": 5,
+    "peso": 17.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "Gobierno de Groenlandia hizo preparativos por si EEUU capturaba a su primer ministro como a Maduro - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTNGWFBJMEZLRVVJZGE5V3BJUm40YW1EWERzWFR5SDE0OTQ1N0NFWGV4azNiZFlDUmRoMkdFMDlUSUZ0NUdsLXlkR0c2MGE5dXlzbEhiWTVoaWxJdHBoSnZ5VVg2eWd6U2tkUDVoYmVJc1EtaGRPVDFGcXNDTVJEVzBURHVjXy1XeHc?oc=5",
+    "score": 74.4,
+    "medios": 4,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Santiago Baños deja la presidencia del América tras nueve años",
+    "link": "https://www.milenio.com/videos/deportes/santiago-banos-deja-presidencia-america-nueve-anos",
+    "score": 76.6,
+    "medios": 6,
+    "peso": 22.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Gobierno de Groenlandia hizo preparativos por si EEUU capturaba a su primer ministro como a Maduro - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTNGWFBJMEZLRVVJZGE5V3BJUm40YW1EWERzWFR5SDE0OTQ1N0NFWGV4azNiZFlDUmRoMkdFMDlUSUZ0NUdsLXlkR0c2MGE5dXlzbEhiWTVoaWxJdHBoSnZ5VVg2eWd6U2tkUDVoYmVJc1EtaGRPVDFGcXNDTVJEVzBURHVjXy1XeHc?oc=5",
+    "score": 74.4,
+    "medios": 4,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

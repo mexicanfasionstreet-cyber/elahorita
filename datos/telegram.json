@@ -2,38 +2,6 @@
  "offset": 135201078,
  "elegidas": [],
  "lotes": {
-  "12010501": {
-   "n1": {
-    "titulo": "Fiscalía mexicana abre investigación por el abuso sexual a la escritora Santaolalla - AP News",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSVM2S25IcTgydTJmNlNJS05vOVA0MnVqUFZSRE9rM0wyc1czUENSNk15bzlxVDBTanduSnh3N1Z0QlIxQmsxSkRCbGVpV01WSFNyVnF1b00xLVZHOTRaaDFwcmZJdnpxalg5cS0yRnZfaXV0a0RsOVdWN0FUSlAxbm96TUhjakdKaXJkaXV6QjZ6aV9fUU9TNXpSUnItb01zb1l3a0J3dzFEdjRGcFVaUnU4YmVLSjNRSW5JbjkxNA?oc=5",
-    "score": 92.0,
-    "medios": 7,
-    "peso": 27.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-    "score": 87.1,
-    "medios": 4,
-    "peso": 18.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "Israeli settlers set fire to three churches in West Bank",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
-    "score": 79.3,
-    "medios": 4,
-    "peso": 17.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12011501": {
    "n1": {
     "titulo": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
@@ -237,11 +205,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12220501": {
+   "n1": {
+    "titulo": "Santiago Baños deja la presidencia del América tras nueve años",
+    "link": "https://www.milenio.com/videos/deportes/santiago-banos-deja-presidencia-america-nueve-anos",
+    "score": 76.6,
+    "medios": 6,
+    "peso": 22.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
+    "link": "https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/",
+    "score": 75.9,
+    "medios": 5,
+    "peso": 17.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n3": {
+    "titulo": "Gobierno de Groenlandia hizo preparativos por si EEUU capturaba a su primer ministro como a Maduro - AP News",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTNGWFBJMEZLRVVJZGE5V3BJUm40YW1EWERzWFR5SDE0OTQ1N0NFWGV4azNiZFlDUmRoMkdFMDlUSUZ0NUdsLXlkR0c2MGE5dXlzbEhiWTVoaWxJdHBoSnZ5VVg2eWd6U2tkUDVoYmVJc1EtaGRPVDFGcXNDTVJEVzBURHVjXy1XeHc?oc=5",
+    "score": 74.4,
+    "medios": 4,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
  },
  "ultimo_lote": {
-  "id": "12180502",
-  "cuando": "2026-12-18T05:02:15-08:00",
+  "id": "12220501",
+  "cuando": "2026-12-22T05:01:16-08:00",
   "opciones": 3
  }
 }

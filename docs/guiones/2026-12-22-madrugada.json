@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 175,
+ "segundos_estimados": 64.8,
+ "historias": [
+  {
+   "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
+   "link": "https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/",
+   "seccion": "justicia",
+   "medios": 5,
+   "score": 75.7,
+   "sensible": "sexual_menores",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Tres mujeres acusan a Manelick de la Parra de abuso sexual infantil",
+  "gancho": "Tres mujeres señalan al escritor Manelick de la Parra por agresiones sexuales durante su niñez y adolescencia.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Tres mujeres acusaron públicamente al escritor y empresario mexicano Manelick de la Parra Vargas de haber abusado sexualmente de ellas durante su niñez y adolescencia. Son las cineastas Katina Medina Mora y Abril Schmucler, y la actriz y pedagoga Lucía Contreras Leyba. Según sus testimonios, publicados por el diario El País, las agresiones ocurrieron entre 1991 y 2002, cuando tenían entre cuatro y 14 años. Las tres mantenían lazos cercanos o familiares con el escritor, de 74 años: era padrino de Medina Mora, amigo de la infancia de la madre de Schmucler y tío político de Contreras Leyba. Los relatos ubican las agresiones en viajes, reuniones familiares y estancias en las viviendas del empresario. Las tres mujeres todavía evalúan presentar una denuncia formal ante las autoridades. Tras la publicación de los testimonios, su hija, la directora de orquesta Alondra de la Parra, expresó su respaldo a las tres denunciantes.",
+    "foto": "Manelick de la Parra",
+    "foto2": "El País",
+    "datos": [
+     "Entre 1991 y 2002",
+     "De 4 a 14 años",
+     "Evalúan denuncia formal"
+    ],
+    "pantalla": "Tres mujeres acusan a Manelick de la Parra"
+   }
+  ],
+  "cierre": "Esto es El Ahorita, nos vemos en la próxima.",
+  "gancho_pantalla": "ACUSACIONES CONTRA ESCRITOR"
+ }
+}

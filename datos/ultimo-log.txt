@@ -1,4 +1,68 @@
-2026-12-22 05:10 Tijuana · franja pendiente: ninguna
-  Telegram no respondio al leer el chat (<urlopen error [Errno 104] Connection reset by peer>); sigo sin ordenes nuevas
-  esperando tu eleccion para madrugada hasta 05:30
-sin novedades
+2026-12-22 05:16 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "publicar",
+  "historia": {
+   "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
+   "link": "https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/",
+   "score": 75.9,
+   "medios": 5,
+   "peso": 17.0,
+   "seguimiento_de": "",
+   "tipo": "franja",
+   "sensible": "sexual_menores"
+  },
+  "lote": "12220501"
+ }
+]
+  elegiste: Tres mujeres acusan de abuso sexual infantil al escritor mexicano Mane
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-madrugada.json --link https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/ --previo 
+  (4.1 s)
+  material nota 1: 378 palabras de https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abus
+--- GUION (ia) · 1 nota(s) · 175 palabras ~ 65 s ---
+
+TITULO YOUTUBE: Tres mujeres acusan a Manelick de la Parra de abuso sexual infantil
+GANCHO: Tres mujeres señalan al escritor Manelick de la Parra por agresiones sexuales durante su niñez y adolescencia.
+
+[JUSTICIA] Tres mujeres acusaron públicamente al escritor y empresario mexicano Manelick de la Parra Vargas de haber abusado sexualmente de ellas durante su niñez y adolescencia. Son las cineastas Katina Medina Mora y Abril Schmucler, y la actriz y pedagoga Lucía Contreras Leyba. Según sus testimonios, publicados por el diario El País, las agresiones ocurrieron entre 1991 y 2002, cuando tenían entre cuatro y 14 años. Las tres mantenían lazos cercanos o familiares con el escritor, de 74 años: era padrino de Medina Mora, amigo de la infancia de la madre de Schmucler y tío político de Contreras Leyba. Los relatos ubican las agresiones en viajes, reuniones familiares y estancias en las viviendas del empresario. Las tres mujeres todavía evalúan presentar una denuncia formal ante las autoridades. Tras la publicación de los testimonios, su hija, la directora de orquesta Alondra de la Parra, expresó su respaldo a las tres denunciantes.
+
+CIERRE: Esto es El Ahorita, nos vemos en la próxima.
+
+  fuente: Tres mujeres acusan de abuso sexual infantil al escritor mexicano Mane (5 medios)
+  foto nota 1: tema sensible, fondo de diseño
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-madrugada.json
+  (12.4 s)
+guion 2026-12-22-madrugada.json · 175 palabras · proveedor elevenlabs
+
+  gancho     6.40 s  [elevenlabs]  17 palabras con tiempo  Tres mujeres señalan al escritor Manelick de…
+  nota1     59.84 s  [elevenlabs]  149 palabras con tiempo  Tres mujeres acusaron públicamente al escrit…
+  cierre     2.88 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita, nos vemos en la próxima.…
+
+total voz: 69.96 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-22-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-madrugada.json
+  (62.7 s)
+  diapositiva 00-gancho.png · tomas: principal(6.7)
+  diapositiva 01-nota1.png · tomas: principal(4.3) principal(4.3) principal(4.3) principal(4.3) principal(4.3) dato(3.0) principal(4.8) principal(4.8) principal(4.8) principal(4.8) principal(4.8) dato(3.0) principal(4.2) principal(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 14 tomas
+  video cierre: 1 tomas
+subtitulos: 167 estados · 1049 cuadros · 70.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-22-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-madrugada-portada.jpg
+duracion: 70.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-madrugada.mp4
+  titulo: Tres mujeres acusan a Manelick de la Parra de abuso sexual infantil
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/Ykh2UnXkxiM
+

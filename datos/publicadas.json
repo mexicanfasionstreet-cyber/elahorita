@@ -1,29 +1,5 @@
 [
  {
-  "cuando": "2026-12-18T20:02:18-08:00",
-  "origen": "franja-noche",
-  "titulo": "INE registra 174 bajas tras la salida de Guadalupe Taddei; 127 fueron por renuncia",
-  "link": "https://24-horas.mx/mexico/ine-registra-174-bajas-tras-la-salida-de-guadalupe-taddei-127-fueron-por-renuncia/",
-  "entidades": [
-   "guadalupe",
-   "ine",
-   "taddei"
-  ],
-  "video": "https://youtube.com/shorts/4KcnnELz5xE"
- },
- {
-  "cuando": "2026-12-19T05:03:04-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Los Tigres del Norte recibirán homenaje en México por sus cinco décadas de carrera",
-  "link": "https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-recibiran-homenaje-en-mexico-por-sus-cinco-decadas-de-carrera/",
-  "entidades": [
-   "mexico",
-   "norte",
-   "tigres"
-  ],
-  "video": "https://youtube.com/shorts/3J4cDB9U7ZQ"
- },
- {
   "cuando": "2026-12-19T12:02:33-08:00",
   "origen": "franja-manana",
   "titulo": "Rubio says Somali refugees in US without permanent residence status can be deported",
@@ -196,5 +172,17 @@
    "salamanca"
   ],
   "video": "https://youtube.com/shorts/or2o_C5udwA"
+ },
+ {
+  "cuando": "2026-12-22T05:17:33-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
+  "link": "https://lopezdoriga.com/nacional/tres-mujeres-acusan-de-abuso-sexual-infantil-al-escritor-mexicano-manelick-de-la-parra/",
+  "entidades": [
+   "manelick",
+   "parra",
+   "tres"
+  ],
+  "video": "https://youtube.com/shorts/Ykh2UnXkxiM"
  }
 ]

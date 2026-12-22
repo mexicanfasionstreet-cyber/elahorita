@@ -1,3 +1,71 @@
-2026-12-21 19:56 Tijuana · franja pendiente: ninguna
+2026-12-21 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (21.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 31
+
+1211 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+357 nuevas, 52497 en 30 dias)
+
+  secciones revisadas con IA: 12 cambio(s)
+  135 historias desde 21 15:00
+    88.7 peso  32.5 · Atacan a aspirante del PAN a Alcaldía de Salamanca
+    82.4 peso  21.5 · Sale Santiago Baños de la presidencia del América
+    78.2 peso  18.5 · Ordenan la liberación de la migrante mexicana detenida por el ICE cuan
+    77.6 peso  15.0 · Venezuela extradita a México a Érika Herrera, la suegra de Carolina Fl
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-noche.json --link https://www.reforma.com/atacan-a-aspirante-del-pan-a-alcaldia-de-salamanca/ar3336841 --previo  --link https://www.reforma.com/sale-santiago-banos-de-la-presidencia-del-america/ar3336939 --previo  --reserva https://elpais.com/us/migracion/2026-12-22/ordenan-la-liberacion-de-la-migrante-mexicana-detenida-por-el-ice-cuando-iba-a-embarcar-en-el-aeropuerto-de-seattle.html --reserva https://elpais.com/mexico/2026-12-21/venezuela-extradita-a-mexico-a-erika-herrera-la-suegra-de-carolina-flores-acusada-de-su-feminicidio.html
+  (5.1 s)
+  material nota 1: 46 palabras de https://www.reforma.com/atacan-a-aspirante-del-pan-a-alcaldi
+  material nota 2: 23 palabras de https://www.reforma.com/sale-santiago-banos-de-la-presidenci
+aviso: la nota 2 tiene poco material (46 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 94 palabras ~ 35 s ---
+
+TITULO YOUTUBE: Atacan a Gerardo Arredondo, aspirante del PAN a Salamanca
+GANCHO: Un aspirante del PAN a la Alcaldía de Salamanca fue atacado afuera de su propio negocio.
+
+[SEGURIDAD] El arquitecto Gerardo Arredondo, aspirante del PAN a la Alcaldía de Salamanca, fue atacado afuera de una tienda de materiales de construcción. El comercio es de su propiedad. El ataque se registró en Guanajuato, México, este 21 de diciembre de 2026. Arredondo es empresario y fue nombrado aspirante al Ayuntamiento de Salamanca. Hasta ahora no se conocen más detalles del ataque ni el estado de salud del aspirante.
+
+CIERRE: Esto es El Ahorita. Seguimos pendientes de lo que sigue.
+
+  fuente: Atacan a aspirante del PAN a Alcaldía de Salamanca (9 medios)
+  foto nota 1: Salamanca -> xiquinhosilva from Cacau (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: Guanajuato -> Tomas Castelazo (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-noche.json
+  (6.0 s)
+guion 2026-12-21-noche.json · 94 palabras · proveedor elevenlabs
+
+  gancho     5.36 s  [elevenlabs]  16 palabras con tiempo  Un aspirante del PAN a la Alcaldía de Salama…
+  nota1     25.76 s  [elevenlabs]  68 palabras con tiempo  El arquitecto Gerardo Arredondo, aspirante d…
+  cierre     3.84 s  [elevenlabs]  10 palabras con tiempo  Esto es El Ahorita. Seguimos pendientes de l…
+
+total voz: 35.80 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-21-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-21-noche.json
+  (53.2 s)
+  diapositiva 00-gancho.png · tomas: principal(5.6)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(3.9) foto2(3.9) dato(3.0) principal(5.0) limpia(5.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 7 tomas
+  video cierre: 1 tomas
+subtitulos: 85 estados · 537 cuadros · 35.8 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-21-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-noche-portada.jpg
+duracion: 35.8 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-21-noche.mp4
+  titulo: Atacan a Gerardo Arredondo, aspirante del PAN a Salamanca
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/or2o_C5udwA
+

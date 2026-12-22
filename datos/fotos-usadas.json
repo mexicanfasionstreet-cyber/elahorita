@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-17T23:01:47+00:00",
-  "archivo": "catedral_de_more.jpg",
-  "termino": "Morelia"
- },
- {
   "cuando": "2026-12-18T04:06:00+00:00",
   "archivo": "organización_de_las_naciones_unidas_(onu),_1945-2016.jpg",
   "termino": "Organización de las Naciones Unidas"
@@ -163,5 +158,15 @@
   "cuando": "2026-12-21T23:01:29+00:00",
   "archivo": "images_of_war_23-25_from_gaza,_by_jaber_badwen,_img_6060.jpg",
   "termino": "Ciudad de Gaza"
+ },
+ {
+  "cuando": "2026-12-22T04:01:11+00:00",
+  "archivo": "68436-salamanca_(49093713952)_edited.jpg",
+  "termino": "Salamanca"
+ },
+ {
+  "cuando": "2026-12-22T04:01:11+00:00",
+  "archivo": "guanaguato_at_night.jpg",
+  "termino": "Guanajuato"
  }
 ]

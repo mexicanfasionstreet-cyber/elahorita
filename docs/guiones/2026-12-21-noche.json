@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 94,
+ "segundos_estimados": 34.8,
+ "historias": [
+  {
+   "titulo": "Atacan a aspirante del PAN a Alcaldía de Salamanca",
+   "link": "https://www.reforma.com/atacan-a-aspirante-del-pan-a-alcaldia-de-salamanca/ar3336841",
+   "seccion": "seguridad",
+   "medios": 9,
+   "score": 88.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/68436-Salamanca_%2849093713952%29_edited.jpg/1280px-68436-Salamanca_%2849093713952%29_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "xiquinhosilva from Cacau",
+    "pagina": "https://commons.wikimedia.org/wiki/File:68436-Salamanca_(49093713952)_edited.jpg",
+    "credito": "xiquinhosilva from Cacau (CC BY 2.0), Wikimedia Commons",
+    "termino": "Salamanca",
+    "archivo": "68436-Salamanca_(49093713952)_edited.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Guanaguato_at_night.jpg/1280px-Guanaguato_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Tomas Castelazo",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Guanaguato_at_night.jpg",
+    "credito": "Tomas Castelazo (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Guanajuato",
+    "archivo": "Guanaguato_at_night.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Atacan a Gerardo Arredondo, aspirante del PAN a Salamanca",
+  "gancho": "Un aspirante del PAN a la Alcaldía de Salamanca fue atacado afuera de su propio negocio.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "texto": "El arquitecto Gerardo Arredondo, aspirante del PAN a la Alcaldía de Salamanca, fue atacado afuera de una tienda de materiales de construcción. El comercio es de su propiedad. El ataque se registró en Guanajuato, México, este 21 de diciembre de 2026. Arredondo es empresario y fue nombrado aspirante al Ayuntamiento de Salamanca. Hasta ahora no se conocen más detalles del ataque ni el estado de salud del aspirante.",
+    "pantalla": "Atacan a aspirante del PAN en Salamanca",
+    "foto": "Salamanca",
+    "foto2": "Guanajuato",
+    "datos": [
+     "Aspirante del PAN a Salamanca",
+     "Afuera de su propio negocio",
+     "21 de diciembre de 2026"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Seguimos pendientes de lo que sigue.",
+  "gancho_pantalla": "ATAQUE A ASPIRANTE DEL PAN"
+ }
+}

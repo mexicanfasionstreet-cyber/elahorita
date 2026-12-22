@@ -1,3 +1,21 @@
-2026-12-22 14:55 Tijuana · franja pendiente: ninguna
+2026-12-22 15:01 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (16.8 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 39
+  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
+  ! El Informador: feed vacio
+
+1171 noticias · 40/42 fuentes · 2 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+330 nuevas, 54000 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  128 historias desde 22 12:00
+    86.7 peso  26.5 · El Supremo confirma la condena a Luis Rubiales por el beso no consenti
+    76.7 peso  12.5 · Trump confirms deal to sell historic building near White House to his 
+    72.4 peso  12.0 · Six members of Maradona's medical team guilty of contributing to his d
+    69.6 peso   7.0 · Detienen a 3 extranjeros por robo a casa habitación en CDMX; uno es bu
+  tema sensible (sexual_menores): se pregunta

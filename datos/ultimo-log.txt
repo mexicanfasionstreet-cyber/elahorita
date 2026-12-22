@@ -1,20 +1,4 @@
-2026-12-22 05:00 Tijuana · franja pendiente: madrugada
+2026-12-22 05:06 Tijuana · franja pendiente: ninguna
 sin novedades
-corriendo la franja madrugada
-  $ --days 2
-  (23.1 s)
-radar · 42 fuentes · ventana 2 dias
-enlaces de Google News resueltos: 41
-  ! France24 Espanol: HTTPError: HTTP Error 403: Forbidden
-
-1207 noticias · 41/42 fuentes · 1 errores
-datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
-archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+558 nuevas, 53055 en 30 dias)
-
-  secciones revisadas con IA: 10 cambio(s)
-  260 historias desde 21 20:00
-    76.6 peso  22.5 · Santiago Baños deja la presidencia del América tras nueve años
-    75.9 peso  17.0 · Tres mujeres acusan de abuso sexual infantil al escritor mexicano Mane
-    74.4 peso  17.5 · Gobierno de Groenlandia hizo preparativos por si EEUU capturaba a su p
-    73.2 peso   9.5 · New Israeli PM Eisenkot to meet Trump for first time, with Iran high o
-  tema sensible (sexual_menores): se pregunta
+  esperando tu eleccion para madrugada hasta 05:30
+sin novedades

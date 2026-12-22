@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-19T12:02:33-08:00",
-  "origen": "franja-manana",
-  "titulo": "Rubio says Somali refugees in US without permanent residence status can be deported",
-  "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-  "entidades": [
-   "rubio",
-   "somali",
-   "us"
-  ],
-  "video": "https://youtube.com/shorts/2MD9Zr1vJF0"
- },
- {
   "cuando": "2026-12-19T15:03:06-08:00",
   "origen": "franja-tarde",
   "titulo": "Murió conductor del ‘Bebeto’ tras ataque armado en Puebla",
@@ -184,5 +172,16 @@
    "tres"
   ],
   "video": "https://youtube.com/shorts/Ykh2UnXkxiM"
+ },
+ {
+  "cuando": "2026-12-22T12:05:15-08:00",
+  "origen": "franja-manana",
+  "titulo": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
+  "link": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "condenan",
+   "maradona"
+  ],
+  "video": "https://youtube.com/shorts/bHzQj0ZGc6M"
  }
 ]

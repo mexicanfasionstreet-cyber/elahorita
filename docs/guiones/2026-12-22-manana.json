@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 183,
+ "segundos_estimados": 67.8,
+ "historias": [
+  {
+   "titulo": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
+   "link": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 94.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Maradona-Mundial_86_con_la_copa.JPG/1280px-Maradona-Mundial_86_con_la_copa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Unknown author Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Maradona-Mundial_86_con_la_copa.JPG",
+    "credito": "Unknown author Unknown author (Public domain), Wikimedia Commons",
+    "termino": "Diego Maradona",
+    "archivo": "Maradona-Mundial_86_con_la_copa.JPG"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Condenan a médicos de Maradona a hasta 10 años de prisión en Argentina",
+  "gancho": "Seis profesionales que lo atendieron en sus últimos días ya tienen sentencia.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "texto": "Un tribunal argentino condenó a seis profesionales de la salud por su rol en la muerte de Diego Armando Maradona, en 2020, a los 60 años. Maradona falleció por un infarto y un edema pulmonar mientras se recuperaba de una cirugía para extraerle un coágulo del cerebro. Tres fueron condenados por homicidio con dolo eventual: actuar o dejar de actuar a sabiendas de que sus decisiones podían provocar la muerte. Leopoldo Luque, su neurocirujano y médico personal, recibió 10 años de prisión e inhabilitación para ejercer la medicina por el mismo periodo. La psiquiatra Agustina Cosachov, 9 años; Nancy Forlini, coordinadora de cuidados domiciliarios, 8. Otros tres recibieron penas menores por homicidio culposo: el psicólogo Carlos Díaz, 4 años; el coordinador de enfermeros Mariano Perroni y el enfermero Ricardo Almirón, 3 años cada uno, con ejecución condicional. Los condenados no ingresarán en prisión de inmediato porque pueden apelar. Un séptimo acusado fue absuelto en octubre y una exenfermera enfrentará juicio por separado.",
+    "foto": "Diego Maradona",
+    "foto2": "Argentina",
+    "datos": [
+     "10 años para Leopoldo Luque",
+     "Tres por dolo eventual",
+     "Pueden apelar la sentencia"
+    ],
+    "pantalla": "Condenan a seis médicos de Maradona"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "SENTENCIA POR MARADONA"
+ }
+}

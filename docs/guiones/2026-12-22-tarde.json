@@ -1,0 +1,36 @@
+{
+ "origen": "ia",
+ "palabras": 73,
+ "segundos_estimados": 27.0,
+ "historias": [
+  {
+   "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+   "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 86.6,
+   "sensible": "sexual_menores",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso a Jenni Hermoso",
+  "gancho": "El Tribunal Supremo español confirma que el beso de Rubiales a Jenni Hermoso fue una agresión sexual.",
+  "gancho_pantalla": "EL SUPREMO CONFIRMA CONDENA",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "El Supremo confirma condena a Luis Rubiales",
+    "texto": "El Tribunal Supremo de España confirmó la condena a Luis Rubiales, expresidente de la Real Federación Española de Fútbol, por el beso no consentido a la jugadora Jenni Hermoso. El beso ocurrió tras la final del Mundial de 2023. El Supremo estableció que debe considerarse una agresión sexual.",
+    "foto": "Luis Rubiales",
+    "foto2": "Jenni Hermoso",
+    "datos": [
+     "Beso tras el Mundial de 2023",
+     "Agresión sexual, según el Supremo"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, la noticia al momento."
+ }
+}

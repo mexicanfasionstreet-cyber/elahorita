@@ -1,21 +1,70 @@
-2026-12-22 15:01 Tijuana · franja pendiente: tarde
-sin novedades
-corriendo la franja tarde
-  $ --days 2
-  (16.8 s)
-radar · 42 fuentes · ventana 2 dias
-enlaces de Google News resueltos: 39
-  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
-  ! El Informador: feed vacio
+2026-12-22 15:05 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "publicar",
+  "historia": {
+   "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+   "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+   "score": 86.7,
+   "medios": 7,
+   "peso": 26.5,
+   "seguimiento_de": "",
+   "tipo": "franja",
+   "sensible": "sexual_menores"
+  },
+  "lote": "12221501"
+ }
+]
+  elegiste: El Supremo confirma la condena a Luis Rubiales por el beso no consenti
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-tarde.json --link https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html --previo 
+  (5.6 s)
+  material nota 1: 0 palabras de https://elpais.com/deportes/2026-12-22/el-supremo-confirma-l
+aviso: la nota 1 tiene poco material (37 palabras); se quita
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 73 palabras ~ 27 s ---
 
-1171 noticias · 40/42 fuentes · 2 errores
-datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
-archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+330 nuevas, 54000 en 30 dias)
+TITULO YOUTUBE: El Supremo confirma la condena a Luis Rubiales por el beso a Jenni Hermoso
+GANCHO: El Tribunal Supremo español confirma que el beso de Rubiales a Jenni Hermoso fue una agresión sexual.
 
-  secciones revisadas con IA: 5 cambio(s)
-  128 historias desde 22 12:00
-    86.7 peso  26.5 · El Supremo confirma la condena a Luis Rubiales por el beso no consenti
-    76.7 peso  12.5 · Trump confirms deal to sell historic building near White House to his 
-    72.4 peso  12.0 · Six members of Maradona's medical team guilty of contributing to his d
-    69.6 peso   7.0 · Detienen a 3 extranjeros por robo a casa habitación en CDMX; uno es bu
-  tema sensible (sexual_menores): se pregunta
+[JUSTICIA] El Tribunal Supremo de España confirmó la condena a Luis Rubiales, expresidente de la Real Federación Española de Fútbol, por el beso no consentido a la jugadora Jenni Hermoso. El beso ocurrió tras la final del Mundial de 2023. El Supremo estableció que debe considerarse una agresión sexual.
+
+CIERRE: Esto es El Ahorita, la noticia al momento.
+
+  fuente: El Supremo confirma la condena a Luis Rubiales por el beso no consenti (7 medios)
+  foto nota 1: tema sensible, fondo de diseño
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-tarde.json
+  (6.1 s)
+guion 2026-12-22-tarde.json · 73 palabras · proveedor elevenlabs
+
+  gancho     6.24 s  [elevenlabs]  17 palabras con tiempo  El Tribunal Supremo español confirma que el …
+  nota1     19.12 s  [elevenlabs]  48 palabras con tiempo  El Tribunal Supremo de España confirmó la co…
+  cierre     3.60 s  [elevenlabs]  8 palabras con tiempo  Esto es El Ahorita, la noticia al momento.…
+
+total voz: 29.80 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-22-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-tarde.json
+  (30.4 s)
+  diapositiva 00-gancho.png · tomas: principal(6.5)
+  diapositiva 01-nota1.png · tomas: principal(4.4) principal(4.4) principal(4.4) dato(4.4) dato(1.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 5 tomas
+  video cierre: 1 tomas
+subtitulos: 66 estados · 447 cuadros · 29.8 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-22-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-tarde-portada.jpg
+duracion: 29.8 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-tarde.mp4
+  titulo: El Supremo confirma la condena a Luis Rubiales por el beso a Jenni Hermoso
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/SdqKRNlkLX0
+

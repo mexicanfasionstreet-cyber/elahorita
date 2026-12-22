@@ -140,70 +140,10 @@
   "2026-12-21-tarde": "automatica 15:02",
   "2026-12-21-noche": "automatica 20:02",
   "2026-12-22-madrugada": "elegiste 05:17",
-  "2026-12-22-manana": "automatica 12:06"
+  "2026-12-22-manana": "automatica 12:06",
+  "2026-12-22-tarde": "elegiste 15:06"
  },
  "resumen": "2026-12-21",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-22-tarde",
-  "nombre": "tarde",
-  "lote": "12221501",
-  "motivo": "sensible",
-  "publica_a": "2026-12-22T15:31:11-08:00",
-  "opciones": [
-   {
-    "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-    "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-    "score": 86.7,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   {
-    "titulo": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "score": 76.7,
-    "medios": 3,
-    "peso": 12.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Six members of Maradona's medical team guilty of contributing to his death",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "score": 72.4,
-    "medios": 3,
-    "peso": 12.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "score": 76.7,
-    "medios": 3,
-    "peso": 12.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Six members of Maradona's medical team guilty of contributing to his death",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "score": 72.4,
-    "medios": 3,
-    "peso": 12.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

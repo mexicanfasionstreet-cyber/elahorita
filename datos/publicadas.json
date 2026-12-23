@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-20T15:02:23-08:00",
-  "origen": "franja-tarde",
-  "titulo": "“No queremos morir todos”: Timothée Chalamet pide “medidas de seguridad” en la IA",
-  "link": "https://lopezdoriga.com/entretenimiento/no-queremos-morir-todos-timothee-chalamet-pide-medidas-de-seguridad-ia/",
-  "entidades": [
-   "chalamet",
-   "ia",
-   "timothee"
-  ],
-  "video": "https://youtube.com/shorts/g4tvVrgAz5c"
- },
- {
   "cuando": "2026-12-20T20:03:12-08:00",
   "origen": "franja-noche",
   "titulo": "Cumplimentan nueva orden de aprehensión contra Michelle N., exalcaldesa de Valle de Bravo",
@@ -185,5 +173,17 @@
    "news"
   ],
   "video": "https://youtube.com/shorts/7xdpnw5XtF0"
+ },
+ {
+  "cuando": "2026-12-23T15:03:07-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+  "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+  "entidades": [
+   "christmas",
+   "russian",
+   "ukraine"
+  ],
+  "video": "https://youtube.com/shorts/0RHHypW3ipA"
  }
 ]

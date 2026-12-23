@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "historias": [
+  {
+   "titulo": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 88.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2017_-_banner_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9F%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0_%D1%82%D0%B0_%D0%9F%D0%BE%D0%B4%D1%96%D0%BB.jpg/1280px-2017_-_banner_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9F%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0_%D1%82%D0%B0_%D0%9F%D0%BE%D0%B4%D1%96%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Moahim",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2017_-_banner_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9F%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0_%D1%82%D0%B0_%D0%9F%D0%BE%D0%B4%D1%96%D0%BB.jpg",
+    "credito": "Moahim (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Kiev",
+    "archivo": "2017_-_banner_-_Київ_-_Поштова_площа_та_Поділ.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/-UNGA_%2848795661648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "The White House from Washington, DC",
+    "pagina": "https://commons.wikimedia.org/wiki/File:-UNGA_(48795661648).jpg",
+    "credito": "The White House from Washington, DC (Public domain), Wikimedia Commons",
+    "termino": "Volodymyr Zelenskyy",
+    "archivo": "-UNGA_(48795661648).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Rusia ataca Ucrania antes del alto al fuego navideño y mata a 20",
+  "gancho": "A horas de que empiece el alto al fuego navideño, Rusia volvió a golpear Ucrania.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Rusia lanzó ataques en varias regiones de Ucrania, incluida la capital, y dejó al menos 20 muertos horas antes de que entrara en vigor un alto al fuego navideño. La Fiscalía de la Ciudad de Kiev reportó al menos seis muertos y 14 heridos en la capital, entre ellos un niño de seis años, en ataques contra infraestructura civil y de transporte. Según la fiscalía, los bombardeos alcanzaron al menos cuatro distritos de Kiev. Zelenskyy dijo que Rusia disparó 36 misiles balísticos, 40 misiles de crucero y más de 240 drones, y aseguró que la falta de interceptores permitió derribar pocos misiles balísticos. El Comité Internacional de la Cruz Roja condenó un ataque con dron contra su sede principal en Kiev, y Canadá convocó al embajador ruso después de que un dron impactara un edificio residencial de su representación diplomática. El alto al fuego fue propuesto por el presidente de Estados Unidos, Donald Trump, semanas atrás.",
+    "pantalla": "Rusia ataca Ucrania antes de la tregua navideña",
+    "foto": "Kiev",
+    "foto2": "Volodymyr Zelenskyy",
+    "datos": [
+     "Al menos 20 muertos",
+     "36 misiles balísticos",
+     "Más de 240 drones"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ALTO AL FUEGO NAVIDEÑO"
+ }
+}

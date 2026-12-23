@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-19T23:01:14+00:00",
-  "archivo": "el_bebeto.jpg",
-  "termino": "El Bebeto"
- },
- {
-  "cuando": "2026-12-19T23:01:15+00:00",
-  "archivo": "mexico-popocatepetl.jpg",
-  "termino": "Puebla"
- },
- {
   "cuando": "2026-12-20T04:01:25+00:00",
   "archivo": "miguel_diaz-canel_on_july_7,_2025_(cropped).jpg",
   "termino": "Miguel Díaz-Canel"
@@ -133,5 +123,15 @@
   "cuando": "2026-12-23T20:05:52+00:00",
   "archivo": "paisaje_agavero_de_jose_cuervo_en_tequila,_jalisco.jpg",
   "termino": "Jalisco"
+ },
+ {
+  "cuando": "2026-12-23T23:01:16+00:00",
+  "archivo": "2017_-_banner_-_київ_-_поштова_площа_та_поділ.jpg",
+  "termino": "Kiev"
+ },
+ {
+  "cuando": "2026-12-23T23:01:17+00:00",
+  "archivo": "-unga_(48795661648).jpg",
+  "termino": "Volodymyr Zelenskyy"
  }
 ]

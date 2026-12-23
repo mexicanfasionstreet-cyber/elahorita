@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-19T20:01:12+00:00",
-  "archivo": "official_portrait_of_secretary_marco_rubio,_january_2025.jpg",
-  "termino": "Marco Rubio"
- },
- {
-  "cuando": "2026-12-19T20:01:12+00:00",
-  "archivo": "united_states_department_of_state_headquarters.jpg",
-  "termino": "Departamento de Estado de los Estados Unidos"
- },
- {
   "cuando": "2026-12-19T23:01:14+00:00",
   "archivo": "el_bebeto.jpg",
   "termino": "El Bebeto"
@@ -133,5 +123,15 @@
   "cuando": "2026-12-23T13:01:52+00:00",
   "archivo": "лавра.jpg",
   "termino": "Kyiv"
+ },
+ {
+  "cuando": "2026-12-23T20:05:51+00:00",
+  "archivo": "velada_de_luto_nacional_por_teuchitlán_en_guadalajara,_jalisco_24.jpg",
+  "termino": "Fiscalía de Jalisco"
+ },
+ {
+  "cuando": "2026-12-23T20:05:52+00:00",
+  "archivo": "paisaje_agavero_de_jose_cuervo_en_tequila,_jalisco.jpg",
+  "termino": "Jalisco"
  }
 ]

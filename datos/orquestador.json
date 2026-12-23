@@ -143,70 +143,10 @@
   "2026-12-22-manana": "automatica 12:06",
   "2026-12-22-tarde": "elegiste 15:06",
   "2026-12-22-noche": "automatica 20:02",
-  "2026-12-23-madrugada": "automatica 05:03"
+  "2026-12-23-madrugada": "automatica 05:03",
+  "2026-12-23-manana": "elegiste 12:06"
  },
  "resumen": "2026-12-22",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-23-manana",
-  "nombre": "manana",
-  "lote": "12231201",
-  "motivo": "especial",
-  "publica_a": "2026-12-23T12:30:57-08:00",
-  "opciones": [
-   {
-    "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1pXZGh5VnVuTnlFTmVBbUZNdUlEaG94SHd5X3BHUFRobWhBZ3l3MDhoakZzWGVsQy05bFZYQng5dkhmMGx0Z3Y5bmtiQUNyRkhTM0dRaUw3b1J2S1BzSkx0bW9naWZjSWZzOVVTVTA2MXZ0OEZrWnhPY25hSHhPd0NOVnBhNnZMTGY0WnF4SHlXYzAwdU44VVFyQnpXN3BOSmR2dEJJeEY3UQ?oc=5",
-    "score": 96.0,
-    "medios": 13,
-    "peso": 46.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "score": 90.4,
-    "medios": 5,
-    "peso": 21.0,
-    "seguimiento_de": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Con Clint Eastwood y un puñado de pesetas por Madrid",
-    "link": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
-    "score": 85.8,
-    "medios": 15,
-    "peso": 58.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1pXZGh5VnVuTnlFTmVBbUZNdUlEaG94SHd5X3BHUFRobWhBZ3l3MDhoakZzWGVsQy05bFZYQng5dkhmMGx0Z3Y5bmtiQUNyRkhTM0dRaUw3b1J2S1BzSkx0bW9naWZjSWZzOVVTVTA2MXZ0OEZrWnhPY25hSHhPd0NOVnBhNnZMTGY0WnF4SHlXYzAwdU44VVFyQnpXN3BOSmR2dEJJeEY3UQ?oc=5",
-    "score": 96.0,
-    "medios": 13,
-    "peso": 46.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "score": 90.4,
-    "medios": 5,
-    "peso": 21.0,
-    "seguimiento_de": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

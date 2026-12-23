@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 52,
+ "segundos_estimados": 19.3,
+ "historias": [
+  {
+   "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
+   "link": "https://apnews.com/article/mexico-proceso-escritor-novela-vampiro-jalisco-529079921705d6f8147330c0f11eeda7",
+   "seccion": "justicia",
+   "medios": 13,
+   "score": 95.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Velada_de_luto_nacional_por_Teuchitl%C3%A1n_en_Guadalajara%2C_Jalisco_24.jpg/1280px-Velada_de_luto_nacional_por_Teuchitl%C3%A1n_en_Guadalajara%2C_Jalisco_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Salvador alc",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Velada_de_luto_nacional_por_Teuchitl%C3%A1n_en_Guadalajara,_Jalisco_24.jpg",
+    "credito": "Salvador alc (CC BY 4.0), Wikimedia Commons",
+    "termino": "Fiscalía de Jalisco",
+    "archivo": "Velada_de_luto_nacional_por_Teuchitlán_en_Guadalajara,_Jalisco_24.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Paisaje_agavero_de_Jose_Cuervo_en_Tequila%2C_Jalisco.jpg/1280px-Paisaje_agavero_de_Jose_Cuervo_en_Tequila%2C_Jalisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "T2O media México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Paisaje_agavero_de_Jose_Cuervo_en_Tequila,_Jalisco.jpg",
+    "credito": "T2O media México (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Jalisco",
+    "archivo": "Paisaje_agavero_de_Jose_Cuervo_en_Tequila,_Jalisco.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Fiscalía de Jalisco se retracta y pide cerrar el proceso contra un escritor",
+  "gancho": "La Fiscalía de Jalisco dio marcha atrás y ahora pide que se cierre el proceso contra un escritor mexicano.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Fiscalía de Jalisco pide cerrar proceso contra escritor",
+    "texto": "La Fiscalía de Jalisco se retractó y pidió que se cierre el proceso penal contra un escritor mexicano, un caso que había generado polémica.",
+    "foto": "Fiscalía de Jalisco",
+    "foto2": "Jalisco",
+    "datos": [
+     "Fiscalía se retracta",
+     "Pide cerrar el proceso",
+     "Caso polémico"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "FISCALÍA DA MARCHA ATRÁS"
+ }
+}

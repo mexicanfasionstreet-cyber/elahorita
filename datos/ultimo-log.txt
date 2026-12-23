@@ -1,3 +1,19 @@
-2026-12-23 11:55 Tijuana · franja pendiente: ninguna
+2026-12-23 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (11.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 37
+
+1227 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+608 nuevas, 54136 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  223 historias desde 23 05:00
+    96.0 peso  46.0 · Fiscalía de Jalisco se retracta y pide cierre de polémico proceso cont
+    90.4 peso  21.0 · Russian strikes kill at least 14 in Ukraine as Christmas ceasefire app
+    85.8 peso  58.5 · Con Clint Eastwood y un puñado de pesetas por Madrid
+    80.1 peso  14.0 · Caso De la Parra Vargas: quién es Manelick y qué se sabe de las acusac
+  caso especial: se pregunta

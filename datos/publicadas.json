@@ -173,5 +173,30 @@
    "supremo"
   ],
   "video": "https://youtube.com/shorts/SdqKRNlkLX0"
+ },
+ {
+  "cuando": "2026-12-22T20:02:56-08:00",
+  "origen": "franja-noche",
+  "titulo": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+  "link": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+  "entidades": [
+   "clint",
+   "eastwood",
+   "hollywood",
+   "muere"
+  ],
+  "video": "https://youtube.com/shorts/CpVkHyehUvo"
+ },
+ {
+  "cuando": "2026-12-22T20:02:56-08:00",
+  "origen": "franja-noche",
+  "titulo": "El motín en la prisión de Acapulco deja un preso muerto, decenas de heridos, dos fugados y al jefe de Seguridad de Guerrero hospitalizado",
+  "link": "https://elpais.com/mexico/2026-12-22/el-motin-en-la-prision-de-acapulco-deja-un-preso-muerto-decenas-de-heridos-y-al-jefe-de-seguridad-de-guerrero-hospitalizado.html",
+  "entidades": [
+   "acapulco",
+   "guerrero",
+   "seguridad"
+  ],
+  "video": "https://youtube.com/shorts/CpVkHyehUvo"
  }
 ]

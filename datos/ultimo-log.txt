@@ -1,3 +1,80 @@
-2026-12-22 19:55 Tijuana · franja pendiente: ninguna
+2026-12-22 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (18.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 41
+
+1211 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+372 nuevas, 53004 en 30 dias)
+
+  secciones revisadas con IA: 6 cambio(s)
+  120 historias desde 22 15:00
+    91.6 peso  27.5 · Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 9
+    85.8 peso  24.5 · El motín en la prisión de Acapulco deja un preso muerto, decenas de he
+    85.2 peso  23.5 · Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de 
+    81.4 peso  15.5 · No immediate plan for further military action in Iran, says Trump afte
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-noche.json --link https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html --previo  --link https://elpais.com/mexico/2026-12-22/el-motin-en-la-prision-de-acapulco-deja-un-preso-muerto-decenas-de-heridos-y-al-jefe-de-seguridad-de-guerrero-hospitalizado.html --previo  --reserva https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss --reserva https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss
+  (7.0 s)
+ de https://elpais.com/us/entretenimiento/2026-12-23/muere-clint
+  material nota 2: 503 palabras de https://elpais.com/mexico/2026-12-22/el-motin-en-la-prision-
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 173 palabras ~ 64 s ---
+
+TITULO YOUTUBE: Muere Clint Eastwood a los 96 años y motín en cárcel de Acapulco deja un muerto
+GANCHO: Se fue el tipo duro que marcó al cine por 70 años, y en Acapulco una cárcel terminó en llamas.
+
+[CULTURA] Murió Clint Eastwood a los 96 años. Falleció en su casa de Carmel, California, por causas naturales, confirmó una portavoz de la familia. Saltó a la fama en el western y fue Harry el sucio, pero también dirigió unas 40 películas, entre ellas Sin perdón y Million Dollar Baby, con las que ganó cuatro premios Óscar. Su trayectoria duró 70 años y apareció en más de 80 películas.
+
+[SEGURIDAD] En Acapulco, un motín en la cárcel dejó un preso muerto, dos fugados y decenas de heridos, entre ellos 23 guardias nacionales. El secretario de Seguridad de Guerrero, Daniel Antonio Ledesma, está hospitalizado. El Gobierno estatal dice que el motín empezó tras un registro en el penal y el traslado de 18 presos a otras cárceles. Las autoridades tardaron casi 20 horas en dar el saldo final, y familiares afuera del penal se quedaron sin información.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 9 (8 medios)
+  fuente: El motín en la prisión de Acapulco deja un preso muerto, decenas de he (6 medios)
+  foto nota 1: Clint Eastwood -> Lance Cpl. Melissa I. Ugalde (Public domain), Wikimedia Commons
+  foto2 nota 1: Hollywood -> Michael E. Arth (CC BY-SA 4.0), Wikimedia Commons
+  foto nota 2: Acapulco -> Eefren (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 2: Guerrero -> Comisión Mexicana de Filmaciones from México D. F., México (CC BY-SA 2.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-noche.json
+  (10.8 s)
+guion 2026-12-22-noche.json · 173 palabras · proveedor elevenlabs
+
+  gancho     6.64 s  [elevenlabs]  20 palabras con tiempo  Se fue el tipo duro que marcó al cine por 70…
+  nota1     24.96 s  [elevenlabs]  68 palabras con tiempo  Murió Clint Eastwood a los 96 años. Falleció…
+  nota2     29.28 s  [elevenlabs]  76 palabras con tiempo  En Acapulco, un motín en la cárcel dejó un p…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 65.04 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-22-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-22-noche.json
+  (84.6 s)
+  diapositiva 00-gancho.png · tomas: principal(6.9)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(4.0) foto2(4.0) principal(4.0) limpia(4.0) dato(3.9)
+  diapositiva 02-nota2.png · tomas: principal(3.0) dato(3.0) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4) dato(3.0) foto2(3.0)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 7 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 165 estados · 976 cuadros · 65.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-22-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-noche-portada.jpg
+duracion: 65.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-22-noche.mp4
+  titulo: Muere Clint Eastwood a los 96 años y motín en cárcel de Acapulco deja un muerto
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/CpVkHyehUvo
+

@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 173,
+ "segundos_estimados": 64.1,
+ "historias": [
+  {
+   "titulo": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+   "link": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+   "seccion": "cultura",
+   "medios": 8,
+   "score": 91.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Lance Cpl. Melissa I. Ugalde",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+    "credito": "Lance Cpl. Melissa I. Ugalde (Public domain), Wikimedia Commons",
+    "termino": "Clint Eastwood",
+    "archivo": "Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_from_behind_Hollywood_Sign_overlooking_LA.jpg/1280px-View_from_behind_Hollywood_Sign_overlooking_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Michael E. Arth",
+    "pagina": "https://commons.wikimedia.org/wiki/File:View_from_behind_Hollywood_Sign_overlooking_LA.jpg",
+    "credito": "Michael E. Arth (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Hollywood",
+    "archivo": "View_from_behind_Hollywood_Sign_overlooking_LA.jpg"
+   }
+  },
+  {
+   "titulo": "El motín en la prisión de Acapulco deja un preso muerto, decenas de heridos, dos fugados y al jefe de Seguridad de Guerrero hospitalizado",
+   "link": "https://elpais.com/mexico/2026-12-22/el-motin-en-la-prision-de-acapulco-deja-un-preso-muerto-decenas-de-heridos-y-al-jefe-de-seguridad-de-guerrero-hospitalizado.html",
+   "seccion": "seguridad",
+   "medios": 6,
+   "score": 85.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Museo_Fuerte_de_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Eefren",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Museo_Fuerte_de_San_Diego.jpg",
+    "credito": "Eefren (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Acapulco",
+    "archivo": "Museo_Fuerte_de_San_Diego.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Zona_Arqueol%C3%B3gica_Tehuacalco%2C_Chilpancingo%2C_Guerrero-_Tehuacalco_Arqueologic_Zone%2C_Guerrero_%2824832596181%29.jpg/1280px-Zona_Arqueol%C3%B3gica_Tehuacalco%2C_Chilpancingo%2C_Guerrero-_Tehuacalco_Arqueologic_Zone%2C_Guerrero_%2824832596181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Comisión Mexicana de Filmaciones from México D. F., México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zona_Arqueol%C3%B3gica_Tehuacalco,_Chilpancingo,_Guerrero-_Tehuacalco_Arqueologic_Zone,_Guerrero_(24832596181).jpg",
+    "credito": "Comisión Mexicana de Filmaciones from México D. F., México (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Guerrero",
+    "archivo": "Zona_Arqueológica_Tehuacalco,_Chilpancingo,_Guerrero-_Tehuacalco_Arqueologic_Zone,_Guerrero_(24832596181).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Clint Eastwood a los 96 años y motín en cárcel de Acapulco deja un muerto",
+  "gancho": "Se fue el tipo duro que marcó al cine por 70 años, y en Acapulco una cárcel terminó en llamas.",
+  "gancho_pantalla": "EASTWOOD Y MOTÍN EN ACAPULCO",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "pantalla": "Muere Clint Eastwood a los 96 años",
+    "texto": "Murió Clint Eastwood a los 96 años. Falleció en su casa de Carmel, California, por causas naturales, confirmó una portavoz de la familia. Saltó a la fama en el western y fue Harry el sucio, pero también dirigió unas 40 películas, entre ellas Sin perdón y Million Dollar Baby, con las que ganó cuatro premios Óscar. Su trayectoria duró 70 años y apareció en más de 80 películas.",
+    "foto": "Clint Eastwood",
+    "foto2": "Hollywood",
+    "datos": [
+     "96 años",
+     "70 años de trayectoria",
+     "Cuatro premios Óscar"
+    ]
+   },
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Motín en la cárcel de Acapulco deja un muerto",
+    "texto": "En Acapulco, un motín en la cárcel dejó un preso muerto, dos fugados y decenas de heridos, entre ellos 23 guardias nacionales. El secretario de Seguridad de Guerrero, Daniel Antonio Ledesma, está hospitalizado. El Gobierno estatal dice que el motín empezó tras un registro en el penal y el traslado de 18 presos a otras cárceles. Las autoridades tardaron casi 20 horas en dar el saldo final, y familiares afuera del penal se quedaron sin información.",
+    "foto": "Acapulco",
+    "foto2": "Guerrero",
+    "datos": [
+     "Un preso muerto",
+     "18 reos trasladados",
+     "Casi 20 horas de silencio"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

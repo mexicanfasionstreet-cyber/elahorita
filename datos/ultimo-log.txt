@@ -1,3 +1,78 @@
-2026-12-23 04:55 Tijuana · franja pendiente: ninguna
+2026-12-23 05:01 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (13.9 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 42
+  ! AP: HTTPError: HTTP Error 429: Too Many Requests
+  ! N+: HTTPError: HTTP Error 429: Too Many Requests
+  ! Sin Embargo: HTTPError: HTTP Error 429: Too Many Requests
+  ! SDP: HTTPError: HTTP Error 429: Too Many Requests
+
+1093 noticias · 38/42 fuentes · 4 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+524 nuevas, 53528 en 30 dias)
+
+  secciones revisadas con IA: 11 cambio(s)
+  246 historias desde 22 20:00
+    85.7 peso  46.5 · El amor (y las deudas) de Clint Eastwood con México
+    78.1 peso  16.0 · Morena CDMX designa a diputada Erika Rosales como abanderada en Xochim
+    77.6 peso  12.0 · Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasef
+    76.5 peso  14.0 · Volaris y Viva tienen margen para ‘esquivar’ el impacto de las condici
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-madrugada.json --link https://elpais.com/mexico/2026-12-23/el-amor-y-las-deudas-de-clint-eastwood-con-mexico.html --previo Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años --link https://24-horas.mx/cdmx/morena-cdmx-designa-a-diputada-erika-rosales-como-abanderada-en-xochimilco-para-2027/ --previo  --reserva https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss --reserva https://elceo.com/negocios/volaris-viva-esquivar-impacto-condiciones-regulador-antimonopolio/
+  (11.1 s)
+  material nota 1: 0 palabras de https://elpais.com/mexico/2026-12-23/el-amor-y-las-deudas-de
+  material nota 2: 0 palabras de https://24-horas.mx/cdmx/morena-cdmx-designa-a-diputada-erik
+aviso: la nota 1 tiene poco material (37 palabras); se quita
+aviso: la nota 2 tiene poco material (39 palabras); se quita
+  material nota 1: 481 palabras de https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=
+aviso: se usa la historia de reserva: Russian strikes kill at least 10 in Ukraine on eve of Christ
+--- GUION (ia) · 1 nota(s) · 145 palabras ~ 54 s ---
+
+TITULO YOUTUBE: Ataques rusos en Ucrania dejan al menos 10 muertos antes del alto al fuego
+GANCHO: Ucrania se prepara para un alto al fuego de 48 horas, pero la noche anterior fue de ataques en tres ciudades.
+
+[MUNDO] Al menos 10 personas murieron y dos docenas resultaron heridas en ataques aéreos rusos sobre Kyiv, Zaporizhzhia y Dnipro, según autoridades ucranianas. En Zaporizhzhia murieron al menos siete personas, entre ellas una madre y sus dos hijas, cuando un dron impactó un edificio de departamentos. En la capital, dos personas murieron y 18 resultaron heridas; los ataques dañaron edificios residenciales, una escuela e infraestructura, y dejaron a 360 mil familias sin luz. Todo ocurre antes del primero de tres altos al fuego de 48 horas que empezarían el miércoles por la noche. El presidente Volodymyr Zelensky acusó a Rusia de cometer otro crimen de guerra antes de Navidad; Ucrania y Rusia niegan atacar a civiles.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasef (3 medios)
+  foto nota 1: Volodymyr Zelensky -> Press Service of the President of Ukraine (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: Kyiv -> Falin (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-madrugada.json
+  (12.2 s)
+guion 2026-12-23-madrugada.json · 145 palabras · proveedor elevenlabs
+
+  gancho     7.12 s  [elevenlabs]  21 palabras con tiempo  Ucrania se prepara para un alto al fuego de …
+  nota1     46.96 s  [elevenlabs]  115 palabras con tiempo  Al menos 10 personas murieron y dos docenas …
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 58.12 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-23-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-madrugada.json
+  (67.1 s)
+  diapositiva 00-gancho.png · tomas: principal(7.4)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(4.6) foto2(4.6) principal(4.6) limpia(4.6) foto2(4.6) dato(3.0) principal(2.9) dato(3.0) limpia(5.0) foto2(5.0)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 137 estados · 872 cuadros · 58.1 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-23-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-madrugada-portada.jpg
+duracion: 58.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-madrugada.mp4
+  titulo: Ataques rusos en Ucrania dejan al menos 10 muertos antes del alto al fuego
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/x_VAld5Wlp8
+

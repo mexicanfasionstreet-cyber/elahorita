@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-19T04:01:24+00:00",
-  "archivo": "sede_central_del_instituto_nacional_electoral.jpg",
-  "termino": "Instituto Nacional Electoral"
- },
- {
-  "cuando": "2026-12-19T13:01:26+00:00",
-  "archivo": "lostigresdelnorte.jpg",
-  "termino": "Los Tigres del Norte"
- },
- {
   "cuando": "2026-12-19T20:01:12+00:00",
   "archivo": "official_portrait_of_secretary_marco_rubio,_january_2025.jpg",
   "termino": "Marco Rubio"
@@ -133,5 +123,15 @@
   "cuando": "2026-12-23T04:01:19+00:00",
   "archivo": "zona_arqueológica_tehuacalco,_chilpancingo,_guerrero-_tehuacalco_arqueologic_zone,_guerrero_(24832596181).jpg",
   "termino": "Guerrero"
+ },
+ {
+  "cuando": "2026-12-23T13:01:52+00:00",
+  "archivo": "volodymyr_zelensky_2022_official_portrait_(cropped).jpg",
+  "termino": "Volodymyr Zelensky"
+ },
+ {
+  "cuando": "2026-12-23T13:01:52+00:00",
+  "archivo": "лавра.jpg",
+  "termino": "Kyiv"
  }
 ]

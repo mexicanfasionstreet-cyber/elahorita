@@ -1,26 +1,4 @@
 {
- "2026-12-16": [
-  {
-   "hora": "05:03",
-   "id": "QBwo1NGR9BU",
-   "titulo": "Detienen en Xalapa a Silem García Peña, exvocero de La Luz del Mundo"
-  },
-  {
-   "hora": "12:02",
-   "id": "P7hKSSPyomo",
-   "titulo": "Congreso de la CDMX aprueba la Ley de Rentas Justas en su última sesión"
-  },
-  {
-   "hora": "15:02",
-   "id": "FfXF28cHHAo",
-   "titulo": "Ejército israelí mata a dos cascos azules de la ONU en el sur de Siria"
-  },
-  {
-   "hora": "20:02",
-   "id": "vjjTTEYp3nU",
-   "titulo": "Congreso de la CDMX aprueba Ley de Rentas Justas: tope a aumentos de renta"
-  }
- ],
  "2026-12-17": [
   {
    "hora": "05:02",
@@ -151,6 +129,13 @@
    "hora": "20:02",
    "id": "CpVkHyehUvo",
    "titulo": "Muere Clint Eastwood a los 96 años y motín en cárcel de Acapulco deja un muerto"
+  }
+ ],
+ "2026-12-23": [
+  {
+   "hora": "05:03",
+   "id": "x_VAld5Wlp8",
+   "titulo": "Ataques rusos en Ucrania dejan al menos 10 muertos antes del alto al fuego"
   }
  ]
 }

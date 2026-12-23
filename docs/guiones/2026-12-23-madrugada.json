@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 145,
+ "segundos_estimados": 53.7,
+ "historias": [
+  {
+   "titulo": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 77.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Press Service of the President of Ukraine",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+    "credito": "Press Service of the President of Ukraine (CC BY 4.0), Wikimedia Commons",
+    "termino": "Volodymyr Zelensky",
+    "archivo": "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg/1280px-%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Falin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+    "credito": "Falin (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Kyiv",
+    "archivo": "Лавра.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ataques rusos en Ucrania dejan al menos 10 muertos antes del alto al fuego",
+  "gancho": "Ucrania se prepara para un alto al fuego de 48 horas, pero la noche anterior fue de ataques en tres ciudades.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Al menos 10 personas murieron y dos docenas resultaron heridas en ataques aéreos rusos sobre Kyiv, Zaporizhzhia y Dnipro, según autoridades ucranianas. En Zaporizhzhia murieron al menos siete personas, entre ellas una madre y sus dos hijas, cuando un dron impactó un edificio de departamentos. En la capital, dos personas murieron y 18 resultaron heridas; los ataques dañaron edificios residenciales, una escuela e infraestructura, y dejaron a 360 mil familias sin luz. Todo ocurre antes del primero de tres altos al fuego de 48 horas que empezarían el miércoles por la noche. El presidente Volodymyr Zelensky acusó a Rusia de cometer otro crimen de guerra antes de Navidad; Ucrania y Rusia niegan atacar a civiles.",
+    "foto": "Volodymyr Zelensky",
+    "foto2": "Kyiv",
+    "datos": [
+     "Al menos 10 muertos",
+     "360 mil familias sin luz",
+     "Alto al fuego de 48 horas"
+    ],
+    "pantalla": "Ataques rusos dejan 10 muertos en Ucrania"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "ATAQUES ANTES DEL ALTO AL FUEGO"
+ }
+}

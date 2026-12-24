@@ -1,3 +1,75 @@
-2026-12-24 11:55 Tijuana · franja pendiente: ninguna
+2026-12-24 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (19.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 38
+
+1185 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+559 nuevas, 54014 en 30 dias)
+
+  secciones revisadas con IA: 13 cambio(s)
+  210 historias desde 24 05:00
+    86.8 peso  21.0 · Rubio rebaja las expectativas sobre una operación inminente en Cuba y 
+    86.8 peso  41.0 · La Fiscalía de Ciudad de México abre una investigación de oficio tras 
+    82.8 peso  20.5 · Grecia Quiroz da el primer paso para disputar Michoacán por la vía ind
+    81.9 peso  24.5 · Vinculada a proceso por peculado la alcaldesa del municipio mexiquense
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-manana.json --link https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html --previo  --link https://elpais.com/mexico/2026-12-24/la-fiscalia-de-ciudad-de-mexico-abre-una-investigacion-de-oficio-tras-las-acusaciones-contra-manelick-de-la-parra-vargas.html --previo La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas --reserva https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html --reserva https://elpais.com/mexico/2026-12-24/vinculada-a-proceso-por-peculado-la-alcaldesa-del-municipio-mexiquense-de-donato-guerra.html
+  (12.5 s)
+  material nota 1: 0 palabras de https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativ
+  material nota 2: 0 palabras de https://elpais.com/mexico/2026-12-24/la-fiscalia-de-ciudad-d
+aviso: la nota 1 tiene poco material (34 palabras); se quita
+aviso: la nota 2 tiene poco material (37 palabras); se quita
+  material nota 1: 0 palabras de https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-pri
+  material nota 1: 0 palabras de https://elpais.com/mexico/2026-12-24/vinculada-a-proceso-por
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 105 palabras ~ 39 s ---
+
+TITULO YOUTUBE: Rubio baja las expectativas de una operación en Cuba y Trump dice que no tiene petróleo
+GANCHO: Trump pide opciones para presionar a Cuba, pero su propio secretario de Estado le baja el tono a la operación.
+
+[MUNDO] Donald Trump sopesa nuevas opciones para forzar un cambio político en Cuba y pidió propuestas distintas a su equipo. Su secretario de Estado, Marco Rubio, rebajó las expectativas sobre una operación inminente en la isla. Trump, por su parte, aseguró que Cuba no tiene petróleo. No se conocen detalles de las propuestas que pidió el presidente. Lo que sigue es ver cuáles de esas opciones llegan a su escritorio y cuáles se quedan en el aire.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Rubio rebaja las expectativas sobre una operación inminente en Cuba y  (6 medios)
+  foto nota 1: Marco Rubio -> U.S. Department of State (Public domain), Wikimedia Commons
+  foto2 nota 1: Donald Trump -> Daniel Torok (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-manana.json
+  (5.8 s)
+guion 2026-12-24-manana.json · 105 palabras · proveedor elevenlabs
+
+  gancho     6.64 s  [elevenlabs]  20 palabras con tiempo  Trump pide opciones para presionar a Cuba, p…
+  nota1     26.80 s  [elevenlabs]  76 palabras con tiempo  Donald Trump sopesa nuevas opciones para for…
+  cierre     3.20 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 37.48 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-24-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-manana.json
+  (53.0 s)
+  diapositiva 00-gancho.png · tomas: principal(6.9)
+  diapositiva 01-nota1.png · tomas: principal(3.4) limpia(3.4) foto2(3.4) dato(3.0) principal(3.5) dato(3.0) limpia(3.7) foto2(3.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 97 estados · 562 cuadros · 37.5 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-24-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-manana-portada.jpg
+duracion: 37.5 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-manana.mp4
+  titulo: Rubio baja las expectativas de una operación en Cuba y Trump dice que no tiene petróleo
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/gOMsoaAfJNo
+

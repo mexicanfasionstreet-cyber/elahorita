@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-20T23:01:09+00:00",
-  "archivo": "timothée_chalamet_in_london_2025_(cropped).jpg",
-  "termino": "Timothée Chalamet"
- },
- {
   "cuando": "2026-12-21T04:01:26+00:00",
   "archivo": "breadvbravo.jpg",
   "termino": "Valle de Bravo"
@@ -153,5 +148,15 @@
   "cuando": "2026-12-24T20:01:19+00:00",
   "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-24T23:01:22+00:00",
+  "archivo": "vista_a_la_ciudad_de_uruapan_michoacán_..jpg",
+  "termino": "Uruapan"
+ },
+ {
+  "cuando": "2026-12-24T23:01:23+00:00",
+  "archivo": "cerro_patamban.jpg",
+  "termino": "Instituto Electoral de Michoacán"
  }
 ]

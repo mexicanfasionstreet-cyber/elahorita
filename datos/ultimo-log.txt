@@ -1,3 +1,75 @@
-2026-12-24 14:55 Tijuana · franja pendiente: ninguna
+2026-12-24 15:01 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (10.9 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 40
+  ! Forbes MX: HTTPError: HTTP Error 429: Too Many Requests
+
+1162 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+289 nuevas, 54303 en 30 dias)
+
+  secciones revisadas con IA: 13 cambio(s)
+  96 historias desde 24 12:00
+    91.0 peso  20.0 · Muere joven tras explosión de pirotecnia en GAM
+    90.2 peso  19.5 · Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU
+    88.5 peso  28.0 · Grecia Quiroz da el primer paso para disputar Michoacán por la vía ind
+    87.6 peso  19.5 · México detiene a un sacerdote extraditado por España y acusado de abus
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-tarde.json --link https://www.reforma.com/muere-joven-tras-explosion-de-pirotecnia-en-gam/ar3338519 --previo  --link https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527 --previo  --reserva https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html --reserva https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027
+  (5.3 s)
+  material nota 1: 24 palabras de https://www.reforma.com/muere-joven-tras-explosion-de-pirote
+  material nota 2: 24 palabras de https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recu
+aviso: la nota 1 tiene poco material (49 palabras); se quita
+aviso: la nota 2 tiene poco material (46 palabras); se quita
+  material nota 1: 489 palabras de https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-pri
+aviso: se usa la historia de reserva: Grecia Quiroz da el primer paso para disputar Michoacán por 
+--- GUION (ia) · 1 nota(s) · 131 palabras ~ 49 s ---
+
+TITULO YOUTUBE: Grecia Quiroz se registra para disputar Michoacán como independiente
+GANCHO: La alcaldesa de Uruapan quiere gobernar Michoacán y su primer obstáculo son 80 mil firmas.
+
+[POLÍTICA] Grecia Quiroz, presidenta municipal de Uruapan, se registró ante el Instituto Electoral de Michoacán como aspirante independiente a la gubernatura para 2027. Es el primer paso administrativo de una apuesta que tomó forma después del asesinato de su esposo, Carlos Manzo, ocurrido el 1 de noviembre de 2025. Horas después regresó al organismo electoral acompañada por cientos de simpatizantes del Movimiento del Sombrero, el movimiento que fundó Manzo. Ahí dijo: “Va por ti, Carlos Manzo, por nuestros hijos y por todo Michoacán”. Ahora tiene de frente reunir 80.000 firmas para convertirse en una alternativa electoral frente a Morena y la oposición.
+
+CIERRE: En El Ahorita seguimos la ruta rumbo a 2027. Nos vemos aquí, en un momento.
+
+  fuente: Grecia Quiroz da el primer paso para disputar Michoacán por la vía ind (7 medios)
+  foto nota 1: Uruapan -> Simbioikos (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Instituto Electoral de Michoacán -> Mauricio C. (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-tarde.json
+  (9.1 s)
+guion 2026-12-24-tarde.json · 131 palabras · proveedor elevenlabs
+
+  gancho     6.08 s  [elevenlabs]  15 palabras con tiempo  La alcaldesa de Uruapan quiere gobernar Mich…
+  nota1     41.68 s  [elevenlabs]  101 palabras con tiempo  Grecia Quiroz, presidenta municipal de Uruap…
+  cierre     5.44 s  [elevenlabs]  15 palabras con tiempo  En El Ahorita seguimos la ruta rumbo a 2027.…
+
+total voz: 54.04 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-24-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-24-tarde.json
+  (63.5 s)
+  diapositiva 00-gancho.png · tomas: principal(6.4)
+  diapositiva 01-nota1.png · tomas: principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) foto2(4.5) principal(4.5) limpia(4.5) dato(3.0) foto2(3.1)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 10 tomas
+  video cierre: 1 tomas
+subtitulos: 117 estados · 811 cuadros · 54.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-24-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-tarde-portada.jpg
+duracion: 54.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-24-tarde.mp4
+  titulo: Grecia Quiroz se registra para disputar Michoacán como independiente
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/nwu53Wwa-70
+

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 131,
+ "segundos_estimados": 48.5,
+ "historias": [
+  {
+   "titulo": "Grecia Quiroz da el primer paso para disputar Michoacán por la vía independiente",
+   "link": "https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html",
+   "seccion": "politica",
+   "medios": 7,
+   "score": 88.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vista_a_la_ciudad_de_Uruapan_Michoac%C3%A1n_..JPG/1280px-Vista_a_la_ciudad_de_Uruapan_Michoac%C3%A1n_..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Simbioikos",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vista_a_la_ciudad_de_Uruapan_Michoac%C3%A1n_..JPG",
+    "credito": "Simbioikos (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Uruapan",
+    "archivo": "Vista_a_la_ciudad_de_Uruapan_Michoacán_..JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cerro_Patamban.jpg/1280px-Cerro_Patamban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Mauricio C.",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cerro_Patamban.jpg",
+    "credito": "Mauricio C. (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Instituto Electoral de Michoacán",
+    "archivo": "Cerro_Patamban.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Grecia Quiroz se registra para disputar Michoacán como independiente",
+  "gancho": "La alcaldesa de Uruapan quiere gobernar Michoacán y su primer obstáculo son 80 mil firmas.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "Grecia Quiroz, presidenta municipal de Uruapan, se registró ante el Instituto Electoral de Michoacán como aspirante independiente a la gubernatura para 2027. Es el primer paso administrativo de una apuesta que tomó forma después del asesinato de su esposo, Carlos Manzo, ocurrido el 1 de noviembre de 2025. Horas después regresó al organismo electoral acompañada por cientos de simpatizantes del Movimiento del Sombrero, el movimiento que fundó Manzo. Ahí dijo: “Va por ti, Carlos Manzo, por nuestros hijos y por todo Michoacán”. Ahora tiene de frente reunir 80.000 firmas para convertirse en una alternativa electoral frente a Morena y la oposición.",
+    "pantalla": "Grecia Quiroz arranca su camino independiente en Michoacán",
+    "foto": "Uruapan",
+    "foto2": "Instituto Electoral de Michoacán",
+    "datos": [
+     "80.000 firmas",
+     "Elecciones de 2027",
+     "Movimiento del Sombrero"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita seguimos la ruta rumbo a 2027. Nos vemos aquí, en un momento.",
+  "gancho_pantalla": "QUIROZ Y MICHOACÁN 2027"
+ }
+}

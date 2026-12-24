@@ -1,28 +1,5 @@
 [
  {
-  "cuando": "2026-12-21T12:03:13-08:00",
-  "origen": "franja-manana",
-  "titulo": "Muere otro migrante mexicano en custodia del ICE",
-  "link": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
-  "entidades": [
-   "ice",
-   "muere"
-  ],
-  "video": "https://youtube.com/shorts/gZm4luQT7Eg"
- },
- {
-  "cuando": "2026-12-21T12:03:13-08:00",
-  "origen": "franja-manana",
-  "titulo": "Claudia Sheinbaum llama a evitar una intervención militar en Cuba y pide poner fin al bloqueo energético contr",
-  "link": "https://www.milenio.com/internacional/sheinbaum-llama-evitar-intervenir-cuba",
-  "entidades": [
-   "claudia",
-   "cuba",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/gZm4luQT7Eg"
- },
- {
   "cuando": "2026-12-21T15:02:53-08:00",
   "origen": "franja-tarde",
   "titulo": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -212,5 +189,17 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/gOMsoaAfJNo"
+ },
+ {
+  "cuando": "2026-12-24T15:02:37-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Grecia Quiroz da el primer paso para disputar Michoacán por la vía independiente",
+  "link": "https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html",
+  "entidades": [
+   "grecia",
+   "michoacan",
+   "quiroz"
+  ],
+  "video": "https://youtube.com/shorts/nwu53Wwa-70"
  }
 ]

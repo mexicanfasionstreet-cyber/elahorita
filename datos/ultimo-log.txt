@@ -1,3 +1,79 @@
-2026-12-23 19:55 Tijuana · franja pendiente: ninguna
+2026-12-23 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (22.1 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 55
+
+1215 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+366 nuevas, 52963 en 30 dias)
+
+  secciones revisadas con IA: 11 cambio(s)
+  122 historias desde 23 15:00
+    88.3 peso  26.5 · La Asamblea General de la ONU aprueba el nombramiento de Catherine Pol
+    88.2 peso  22.5 · Estados Unidos y China acuerdan extender la tregua comercial durante o
+    78.2 peso  13.5 · Trump compra sede de la Cruz Roja por 25 millones
+    77.9 peso  23.5 · Musk's SpaceX says it restricted Starlink in Ukraine over drone use
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-noche.json --link https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html --previo  --link https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html --previo  --reserva https://www.milenio.com/videos/internacional/trump-compra-sede-cruz-roja-25-millones-cabe-bloqueo --reserva https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
+  (8.9 s)
+tps://elpais.com/us/2026-12-23/estados-unidos-y-china-acue
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 180 palabras ~ 67 s ---
+
+TITULO YOUTUBE: ONU nombra a Catherine Pollard secretaria general interina y EU extiende tregua con China
+GANCHO: La ONU tiene nueva jefa por solo dos meses, y Estados Unidos y China se dan seis más de respiro comercial.
+
+[MUNDO] La Asamblea General de la ONU aprobó por aclamación el nombramiento de la guayanesa Catherine Pollard como secretaria general interina. Estará del 1 de enero a finales de febrero, dos meses, porque las grandes potencias no se pusieron de acuerdo en un sustituto permanente de Antonio Guterres. Pollard tiene 66 años, trabaja en la ONU desde 1989 y será la primera mujer al frente del organismo en sus 81 años de historia.
+
+[ECONOMIA] Estados Unidos y China acordaron prorrogar seis meses más la tregua comercial que vencía el 10 de enero. El secretario del Tesoro, Scott Bessent, lo anunció en X: el Acuerdo de Busan se extiende hasta el 10 de julio de 2027. Con eso, Washington suspende los aranceles altos a China y Pekín pausa los controles a la exportación de tierras raras, minerales clave para la tecnología. China, además, se compromete a comprar más soja y productos agrícolas estadounidenses.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: La Asamblea General de la ONU aprueba el nombramiento de Catherine Pol (7 medios)
+  fuente: Estados Unidos y China acuerdan extender la tregua comercial durante o (6 medios)
+  foto nota 1: Catherine Pollard -> Dean Calma / IAEA (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: Sede de la Organización de las Naciones Unidas -> https://www.flickr.com/people/flickr4jazz/ (CC BY 2.0), Wikimedia Commons
+  foto nota 2: Scott Bessent -> U.S. Department of the Treasury (Public domain), Wikimedia Commons
+  foto2 nota 2: Pekín -> N509FZ (CC BY 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-noche.json
+  (11.9 s)
+guion 2026-12-23-noche.json · 180 palabras · proveedor elevenlabs
+
+  gancho     7.12 s  [elevenlabs]  21 palabras con tiempo  La ONU tiene nueva jefa por solo dos meses, …
+  nota1     27.84 s  [elevenlabs]  72 palabras con tiempo  La Asamblea General de la ONU aprobó por acl…
+  nota2     30.56 s  [elevenlabs]  78 palabras con tiempo  Estados Unidos y China acordaron prorrogar s…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 69.68 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-23-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-23-noche.json
+  (104.6 s)
+  diapositiva 00-gancho.png · tomas: principal(7.4)
+  diapositiva 01-nota1.png · tomas: principal(4.3) limpia(4.3) foto2(4.3) principal(4.3) limpia(4.3) foto2(4.3) dato(2.3)
+  diapositiva 02-nota2.png · tomas: principal(4.2) limpia(4.2) foto2(4.2) dato(3.0) principal(4.5) dato(3.0) limpia(3.9) foto2(3.9)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 7 tomas
+  video nota2: 8 tomas
+  video cierre: 1 tomas
+subtitulos: 172 estados · 1045 cuadros · 69.7 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-23-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-noche-portada.jpg
+duracion: 69.7 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-23-noche.mp4
+  titulo: ONU nombra a Catherine Pollard secretaria general interina y EU extiende tregua con China
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/0fU7gD8460k
+

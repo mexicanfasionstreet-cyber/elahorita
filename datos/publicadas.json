@@ -1,30 +1,5 @@
 [
  {
-  "cuando": "2026-12-20T20:03:12-08:00",
-  "origen": "franja-noche",
-  "titulo": "Cumplimentan nueva orden de aprehensión contra Michelle N., exalcaldesa de Valle de Bravo",
-  "link": "https://lopezdoriga.com/nacional/cumplimentan-nueva-orden-de-aprehension-contra-michelle-n-exalcaldesa-de-valle-de-bravo/",
-  "entidades": [
-   "bravo",
-   "cumplimentan",
-   "michelle",
-   "valle"
-  ],
-  "video": "https://youtube.com/shorts/XtHYXiJ-A78"
- },
- {
-  "cuando": "2026-12-20T20:03:12-08:00",
-  "origen": "franja-noche",
-  "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "beirut",
-   "hezbollah",
-   "tens"
-  ],
-  "video": "https://youtube.com/shorts/XtHYXiJ-A78"
- },
- {
   "cuando": "2026-12-21T05:03:24-08:00",
   "origen": "franja-madrugada",
   "titulo": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
@@ -185,5 +160,31 @@
    "ukraine"
   ],
   "video": "https://youtube.com/shorts/0RHHypW3ipA"
+ },
+ {
+  "cuando": "2026-12-23T20:03:15-08:00",
+  "origen": "franja-noche",
+  "titulo": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
+  "link": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
+  "entidades": [
+   "asamblea",
+   "catherine",
+   "general",
+   "onu",
+   "pollard"
+  ],
+  "video": "https://youtube.com/shorts/0fU7gD8460k"
+ },
+ {
+  "cuando": "2026-12-23T20:03:15-08:00",
+  "origen": "franja-noche",
+  "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+  "link": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+  "entidades": [
+   "china",
+   "estados",
+   "unidos"
+  ],
+  "video": "https://youtube.com/shorts/0fU7gD8460k"
  }
 ]

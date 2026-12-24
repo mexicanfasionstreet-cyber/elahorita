@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "historias": [
+  {
+   "titulo": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
+   "link": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
+   "seccion": "mundo",
+   "medios": 7,
+   "score": 88.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Catherine_Pollard%2C_2025.jpg/1280px-Catherine_Pollard%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Dean Calma / IAEA",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+    "credito": "Dean Calma / IAEA (CC BY 4.0), Wikimedia Commons",
+    "termino": "Catherine Pollard",
+    "archivo": "Catherine_Pollard,_2025.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/UN_HQ_2724390955_bfc562c6a9_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "https://www.flickr.com/people/flickr4jazz/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:UN_HQ_2724390955_bfc562c6a9_(cropped).jpg",
+    "credito": "https://www.flickr.com/people/flickr4jazz/ (CC BY 2.0), Wikimedia Commons",
+    "termino": "Sede de la Organización de las Naciones Unidas",
+    "archivo": "UN_HQ_2724390955_bfc562c6a9_(cropped).jpg"
+   }
+  },
+  {
+   "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+   "link": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+   "seccion": "economia",
+   "medios": 6,
+   "score": 88.2,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28borderless%29.jpg/1280px-Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28borderless%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "U.S. Department of the Treasury",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless).jpg",
+    "credito": "U.S. Department of the Treasury (Public domain), Wikimedia Commons",
+    "termino": "Scott Bessent",
+    "archivo": "Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/1280px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "N509FZ",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+    "credito": "N509FZ (CC BY 4.0), Wikimedia Commons",
+    "termino": "Pekín",
+    "archivo": "Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "ONU nombra a Catherine Pollard secretaria general interina y EU extiende tregua con China",
+  "gancho": "La ONU tiene nueva jefa por solo dos meses, y Estados Unidos y China se dan seis más de respiro comercial.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "La Asamblea General de la ONU aprobó por aclamación el nombramiento de la guayanesa Catherine Pollard como secretaria general interina. Estará del 1 de enero a finales de febrero, dos meses, porque las grandes potencias no se pusieron de acuerdo en un sustituto permanente de Antonio Guterres. Pollard tiene 66 años, trabaja en la ONU desde 1989 y será la primera mujer al frente del organismo en sus 81 años de historia.",
+    "foto": "Catherine Pollard",
+    "foto2": "Sede de la Organización de las Naciones Unidas",
+    "datos": [
+     "Mandato de solo dos meses",
+     "Primera mujer en 81 años",
+     "Trabaja en la ONU desde 1989"
+    ],
+    "pantalla": "Catherine Pollard, primera mujer al frente de la ONU"
+   },
+   {
+    "kicker": "ECONOMIA",
+    "texto": "Estados Unidos y China acordaron prorrogar seis meses más la tregua comercial que vencía el 10 de enero. El secretario del Tesoro, Scott Bessent, lo anunció en X: el Acuerdo de Busan se extiende hasta el 10 de julio de 2027. Con eso, Washington suspende los aranceles altos a China y Pekín pausa los controles a la exportación de tierras raras, minerales clave para la tecnología. China, además, se compromete a comprar más soja y productos agrícolas estadounidenses.",
+    "foto": "Scott Bessent",
+    "foto2": "Pekín",
+    "datos": [
+     "Prórroga de seis meses",
+     "Hasta el 10 de julio de 2027",
+     "Pausa a controles de tierras raras"
+    ],
+    "pantalla": "EU y China extienden su tregua comercial seis meses"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ONU Y TREGUA COMERCIAL"
+ }
+}

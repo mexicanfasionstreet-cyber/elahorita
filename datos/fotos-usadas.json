@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-20T04:01:25+00:00",
-  "archivo": "miguel_diaz-canel_on_july_7,_2025_(cropped).jpg",
-  "termino": "Miguel Díaz-Canel"
- },
- {
-  "cuando": "2026-12-20T04:01:25+00:00",
-  "archivo": "dji_0197_crp_wiki.jpg",
-  "termino": "La Habana"
- },
- {
-  "cuando": "2026-12-20T13:01:24+00:00",
-  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-20T13:01:26+00:00",
   "archivo": "el_presidente_daniel_noboa,_el_enviado_especial_para_las_américas_y_la_comandante_del_comando_sur_de_los_estados_unidos_acordaron_incrementar_la_cooperación_en_seguridad_y_defensa,_22_de_enero_de_2024_-_4.jpg",
   "termino": "Comando Sur de los Estados Unidos"
@@ -153,5 +138,25 @@
   "cuando": "2026-12-24T04:01:16+00:00",
   "archivo": "skyline_of_beijing_cbd_with_b-5906_approaching_(20211016171955)_(1).jpg",
   "termino": "Pekín"
+ },
+ {
+  "cuando": "2026-12-24T13:01:26+00:00",
+  "archivo": "2008_summer_olympics_opening_ceremony_-_fireworks.jpg",
+  "termino": "Pekín"
+ },
+ {
+  "cuando": "2026-12-24T13:01:26+00:00",
+  "archivo": "white_house_north_and_south_sides.jpg",
+  "termino": "Casa Blanca"
+ },
+ {
+  "cuando": "2026-12-24T13:01:26+00:00",
+  "archivo": "escudo_fgj_cdmx.jpg",
+  "termino": "Fiscalía General de Justicia de la Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-24T13:01:26+00:00",
+  "archivo": "01.10.2024_-_cerimônia_de_transmissão_do_poder_executivo_federal_(54035839016).jpg",
+  "termino": "Claudia Sheinbaum"
  }
 ]

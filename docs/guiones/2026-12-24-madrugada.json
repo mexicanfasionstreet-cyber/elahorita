@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 181,
+ "segundos_estimados": 67.0,
+ "historias": [
+  {
+   "titulo": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+   "link": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+   "seccion": "economia",
+   "medios": 6,
+   "score": 93.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/2008_Summer_Olympics_opening_ceremony_-_Fireworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.5 cn",
+    "autor": "东林",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2008_Summer_Olympics_opening_ceremony_-_Fireworks.jpg",
+    "credito": "东林 (CC BY 2.5 cn), Wikimedia Commons",
+    "termino": "Pekín",
+    "archivo": "2008_Summer_Olympics_opening_ceremony_-_Fireworks.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "(top) Cezary p (bottom) MattWade",
+    "pagina": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+    "credito": "(top) Cezary p (bottom) MattWade (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Casa Blanca",
+    "archivo": "White_House_north_and_south_sides.jpg"
+   }
+  },
+  {
+   "titulo": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
+   "link": "https://elpais.com/mexico/2026-12-24/la-fiscalia-de-ciudad-de-mexico-abre-una-investigacion-de-oficio-tras-las-acusaciones-contra-manelick-de-la-parra-vargas.html",
+   "seccion": "justicia",
+   "medios": 9,
+   "score": 90.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Escudo_FGJ_CDMX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Fiscalía General de Justicia de la Ciudad de México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Escudo_FGJ_CDMX.jpg",
+    "credito": "Fiscalía General de Justicia de la Ciudad de México (Public domain), Wikimedia Commons",
+    "termino": "Fiscalía General de Justicia de la Ciudad de México",
+    "archivo": "Escudo_FGJ_CDMX.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg/1280px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Lula Oficial",
+    "pagina": "https://commons.wikimedia.org/wiki/File:01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_(54035839016).jpg",
+    "credito": "Lula Oficial (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "01.10.2024_-_Cerimônia_de_transmissão_do_Poder_Executivo_Federal_(54035839016).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "China amenaza con represalias comerciales y Fiscalía de CDMX investiga acusaciones contra Manelick de la Parra",
+  "gancho": "China prolonga la tregua comercial con EU, pero advierte que responderá si Washington aprueba la ley de chips.",
+  "gancho_pantalla": "CHINA Y EU: TREGUA Y AMENAZA",
+  "notas": [
+   {
+    "kicker": "ECONOMÍA",
+    "pantalla": "China confirma tregua de seis meses con EU",
+    "texto": "China confirmó este jueves la prórroga por seis meses de la tregua comercial con Estados Unidos, un acuerdo que Washington anunció la víspera. Pero Pekín advirtió que aplicará contramedidas si la Casa Blanca ratifica el paquete legislativo que restringe las exportaciones de chips semiconductores a China. Ese paquete fue aprobado el lunes por unanimidad de republicanos y demócratas y espera la firma o el veto de Donald Trump. Un portavoz del Ministerio de Exteriores chino pidió a Estados Unidos dejar de politizar las cuestiones tecnológicas.",
+    "foto": "Pekín",
+    "foto2": "Casa Blanca",
+    "datos": [
+     "Tregua de seis meses",
+     "Ley de chips espera firma",
+     "Contramedidas si se aprueba"
+    ]
+   },
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Fiscalía de CDMX investiga acusaciones contra De la Parra",
+    "texto": "La Fiscalía de Ciudad de México abrió una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas. La fiscal capitalina, Bertha Alcalde, dijo que se reunirá con Lucía Contreras, Abril Schmucler y Katina Medina Mora cuando ellas lo decidan, para avanzar hacia la justicia. Las tres denunciaron haber sufrido abusos sexuales cuando eran niñas. La presidenta Claudia Sheinbaum les mostró su respaldo para que denunciaran penalmente.",
+    "foto": "Fiscalía General de Justicia de la Ciudad de México",
+    "foto2": "Claudia Sheinbaum",
+    "datos": [
+     "Investigación de oficio",
+     "Hechos de 1991 a 2002",
+     "Respaldo de Sheinbaum"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

@@ -186,5 +186,32 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/0fU7gD8460k"
+ },
+ {
+  "cuando": "2026-12-24T05:03:05-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+  "link": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+  "entidades": [
+   "china",
+   "estados",
+   "unidos"
+  ],
+  "video": "https://youtube.com/shorts/YhBmBfVPWRU"
+ },
+ {
+  "cuando": "2026-12-24T05:03:05-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
+  "link": "https://elpais.com/mexico/2026-12-24/la-fiscalia-de-ciudad-de-mexico-abre-una-investigacion-de-oficio-tras-las-acusaciones-contra-manelick-de-la-parra-vargas.html",
+  "entidades": [
+   "ciudad",
+   "fiscalia",
+   "manelick",
+   "mexico",
+   "parra",
+   "vargas"
+  ],
+  "video": "https://youtube.com/shorts/YhBmBfVPWRU"
  }
 ]

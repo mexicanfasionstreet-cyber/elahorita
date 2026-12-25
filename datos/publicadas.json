@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-21T15:02:53-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-  "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "board",
-   "eisenkot",
-   "gaza",
-   "israeli",
-   "peace"
-  ],
-  "video": "https://youtube.com/shorts/ebs1mWVeZac"
- },
- {
-  "cuando": "2026-12-21T20:02:12-08:00",
-  "origen": "franja-noche",
-  "titulo": "Atacan a aspirante del PAN a Alcaldía de Salamanca",
-  "link": "https://www.reforma.com/atacan-a-aspirante-del-pan-a-alcaldia-de-salamanca/ar3336841",
-  "entidades": [
-   "alcaldia",
-   "atacan",
-   "pan",
-   "salamanca"
-  ],
-  "video": "https://youtube.com/shorts/or2o_C5udwA"
- },
- {
   "cuando": "2026-12-22T05:17:33-08:00",
   "origen": "franja-madrugada",
   "titulo": "Tres mujeres acusan de abuso sexual infantil al escritor mexicano Manelick de la Parra",
@@ -201,5 +174,17 @@
    "quiroz"
   ],
   "video": "https://youtube.com/shorts/nwu53Wwa-70"
+ },
+ {
+  "cuando": "2026-12-24T20:36:17-08:00",
+  "origen": "franja-noche",
+  "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
+  "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
+  "entidades": [
+   "eu",
+   "navidad",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/MIR-USGbw6o"
  }
 ]

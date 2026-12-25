@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-21T04:01:26+00:00",
-  "archivo": "breadvbravo.jpg",
-  "termino": "Valle de Bravo"
- },
- {
-  "cuando": "2026-12-21T04:01:27+00:00",
-  "archivo": "beirut_central_district_collage.jpg",
-  "termino": "Beirut"
- },
- {
   "cuando": "2026-12-21T13:01:49+00:00",
   "archivo": "крымский_мост_13_сентября_2019_года_(1).jpg",
   "termino": "Puente de Crimea"
@@ -158,5 +148,10 @@
   "cuando": "2026-12-24T23:01:23+00:00",
   "archivo": "cerro_patamban.jpg",
   "termino": "Instituto Electoral de Michoacán"
+ },
+ {
+  "cuando": "2026-12-25T04:35:42+00:00",
+  "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
+  "termino": "Claudia Sheinbaum"
  }
 ]

@@ -1,0 +1,44 @@
+{
+ "origen": "ia",
+ "palabras": 50,
+ "segundos_estimados": 18.5,
+ "historias": [
+  {
+   "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
+   "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
+   "seccion": "politica",
+   "medios": 7,
+   "score": 95.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg/1280px-18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Ricardo Stuckert/PR",
+    "pagina": "https://commons.wikimedia.org/wiki/File:18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg",
+    "credito": "Ricardo Stuckert/PR (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "18.04.2026_-_Almoço_oferecido_pelo_Presidente_da_República_da_Colômbia_-_55215500425.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum manda feliz Navidad y saluda a mexicanos en EU",
+  "gancho": "La presidenta dedicó su mensaje navideño a las familias mexicanas y a quienes están lejos.",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Sheinbaum desea feliz Navidad a mexicanos en EU",
+    "texto": "Claudia Sheinbaum envió un mensaje navideño a las familias mexicanas. En el mismo mensaje dedicó un saludo especial a los connacionales que viven en Estados Unidos.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "Mensaje navideño de Sheinbaum",
+     "Saludo a connacionales en EU"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "NAVIDAD DESDE PALACIO"
+ }
+}

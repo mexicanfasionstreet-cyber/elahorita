@@ -149,70 +149,10 @@
   "2026-12-23-noche": "automatica 20:03",
   "2026-12-24-madrugada": "automatica 05:03",
   "2026-12-24-manana": "automatica 12:02",
-  "2026-12-24-tarde": "automatica 15:02"
+  "2026-12-24-tarde": "automatica 15:02",
+  "2026-12-24-noche": "sin respuesta 20:36"
  },
  "resumen": "2026-12-23",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-24-noche",
-  "nombre": "noche",
-  "lote": "12242001",
-  "motivo": "sensible",
-  "publica_a": "2026-12-24T20:31:17-08:00",
-  "opciones": [
-   {
-    "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
-    "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
-    "score": 95.5,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "España extradita a México a Francisco \"N\"; sacerdote de los Legionarios de Cristo es acusado de abuso sexual",
-    "link": "https://24-horas.mx/mexico/espana-extradita-a-mexico-a-francisco-n-sacerdote-de-los-legionarios-de-cristo-es-acusado-de-abuso-sexual/",
-    "score": 93.0,
-    "medios": 8,
-    "peso": 26.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   {
-    "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-    "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-    "score": 88.9,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
-    "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
-    "score": 95.5,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-    "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-    "score": 88.9,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

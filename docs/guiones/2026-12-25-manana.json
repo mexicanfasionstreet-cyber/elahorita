@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 90,
+ "segundos_estimados": 33.3,
+ "historias": [
+  {
+   "titulo": "Caen 4 en Culiacán vinculados con Los Mayos",
+   "link": "https://www.reforma.com/caen-4-en-culiacan-vinculados-con-los-mayos/ar3338578",
+   "seccion": "seguridad",
+   "medios": 8,
+   "score": 88.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Catedral_de_Culiac%C3%A1n.jpg/1280px-Catedral_de_Culiac%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Edgar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_de_Culiac%C3%A1n.jpg",
+    "credito": "Edgar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Culiacán",
+    "archivo": "Catedral_de_Culiacán.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Culiacán: detienen a 4 vinculados con Los Mayos, facción del Cártel de Sinaloa",
+  "gancho": "Cuatro detenidos en Culiacán, señalados de pertenecer a una facción del Cártel de Sinaloa.",
+  "gancho_pantalla": "DETENIDOS EN CULIACÁN",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen a 4 vinculados con Los Mayos en Culiacán",
+    "texto": "Autoridades de seguridad informaron que detuvieron a 4 personas en Culiacán, vinculadas a Los Mayos, una facción del Cártel de Sinaloa. Las cuatro personas están señaladas de tener vínculo con esa facción del Cártel de Sinaloa. Hasta ahora no se conocen más detalles del operativo ni la identidad de los detenidos. Tampoco se informó qué cargos enfrentarían ni si ya fueron puestos a disposición de un juez.",
+    "foto": "Culiacán",
+    "foto2": "Cártel de Sinaloa",
+    "datos": [
+     "4 detenidos en Culiacán",
+     "Vinculados a Los Mayos",
+     "Facción del Cártel de Sinaloa"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

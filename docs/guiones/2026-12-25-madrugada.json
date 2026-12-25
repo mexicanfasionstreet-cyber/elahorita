@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 163,
+ "segundos_estimados": 60.4,
+ "historias": [
+  {
+   "titulo": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "seccion": "mundo",
+   "medios": 2,
+   "score": 70.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20220323ukraine4.jpg/1280px-20220323ukraine4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "首相官邸",
+    "pagina": "https://commons.wikimedia.org/wiki/File:20220323ukraine4.jpg",
+    "credito": "首相官邸 (CC BY 4.0), Wikimedia Commons",
+    "termino": "Volodímir Zelenski",
+    "archivo": "20220323ukraine4.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2948279_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D0%B5%D1%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Олег Тоцкий (tov_tob)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2948279_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D0%B5%D1%80.jpg",
+    "credito": "Олег Тоцкий (tov_tob) (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Kiev",
+    "archivo": "2948279_Киевский_фуникулер.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Ataques rusos en Ucrania dejan dos muertos en plena tregua navideña",
+  "gancho": "La primera tregua navideña entre Rusia y Ucrania se sostiene a medias: ambos bandos se acusan de violarla.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Rusia y Ucrania siguen acusándose de violar la primera de tres treguas de 48 horas pactadas para Navidad y Año Nuevo. La pausa arrancó el miércoles por la noche, hora de Kiev, y corre hasta el día de Navidad. Ucrania dice que Rusia frenó misiles, bombardeos y ataques grandes con drones, pero el presidente Volodímir Zelenski aseguró que hubo drones, artillería y disparos en la línea de contacto. El Kremlin, por su parte, sostiene que la tregua sigue funcionando. El viernes, la policía ucraniana reportó dos muertos y seis heridos por ataques rusos en la región de Donetsk, y un dron hirió a dos personas en Jersón. Rusia reportó más de 3 mil 200 violaciones ucranianas en un día; Ucrania contabilizó más de cien rusas. Donald Trump dijo que espera que ambos lados respeten el acuerdo.",
+    "pantalla": "Ataques rusos dejan dos muertos en Ucrania",
+    "foto": "Volodímir Zelenski",
+    "foto2": "Kiev",
+    "datos": [
+     "Tres treguas de 48 horas",
+     "Dos muertos en Donetsk",
+     "Más de 3 mil 200 violaciones"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "TREGUA NAVIDEÑA EN DUDA"
+ }
+}

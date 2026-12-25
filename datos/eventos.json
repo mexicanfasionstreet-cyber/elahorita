@@ -1,26 +1,4 @@
 {
- "2026-11-21": [
-  {
-   "hora": "05:01",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "12:02",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "15:01",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "20:02",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  }
- ],
  "2026-11-22": [
   {
    "hora": "05:01",
@@ -156,6 +134,13 @@
    "hora": "17:26",
    "tipo": "nota_corta",
    "texto": "garcia luna sentenciado (84 palabras)"
+  }
+ ],
+ "2026-12-25": [
+  {
+   "hora": "15:01",
+   "tipo": "voz_respaldo",
+   "texto": "ElevenLabs 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"p"
   }
  ]
 }

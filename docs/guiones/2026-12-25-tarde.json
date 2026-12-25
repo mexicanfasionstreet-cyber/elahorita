@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 174,
+ "segundos_estimados": 64.4,
+ "historias": [
+  {
+   "titulo": "¡Caos en plena Navidad! Potente tormenta paraliza vuelos y deja sin luz a miles de hogares en Estados Unidos.",
+   "link": "https://lopezdoriga.com/internacional/caos-en-plena-navidad-potente-tormenta-paraliza-vuelos-y-deja-sin-luz-a-miles-de-hogares-en-estados-unidos/",
+   "seccion": "clima",
+   "medios": 7,
+   "score": 98.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Portland_HeadLight_%28cropped%29.jpg/1280px-Portland_HeadLight_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Giacomo Barbaro",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portland_HeadLight_(cropped).jpg",
+    "credito": "Giacomo Barbaro (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Nueva Inglaterra",
+    "archivo": "Portland_HeadLight_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Detroit_Metropolitan_Airport_Aerial_-_November_2015_%2845764509704%29.jpg/1280px-Detroit_Metropolitan_Airport_Aerial_-_November_2015_%2845764509704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "formulanone",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Detroit_Metropolitan_Airport_Aerial_-_November_2015_(45764509704).jpg",
+    "credito": "formulanone (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Aeropuerto Internacional de Detroit",
+    "archivo": "Detroit_Metropolitan_Airport_Aerial_-_November_2015_(45764509704).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Tormenta invernal en EU cancela vuelos y deja sin luz a miles en Navidad",
+  "gancho": "Mientras millones viajan por Navidad, una tormenta deja sin luz a miles de hogares y con vuelos retrasados o cancelados en Estados Unidos.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "Una potente tormenta invernal azota el centro y el este de Estados Unidos este viernes 25 de diciembre. Según FlightAware, a las 14:00 horas del este, más de dos mil vuelos llevaban retraso y unos 400 estaban cancelados. Los aeropuertos más afectados son Búfalo, Seattle y Detroit. PowerOutage reporta más de 186.000 hogares y negocios sin electricidad, casi todos en Nueva Inglaterra. La lluvia y la nieve complican además los traslados por carretera, en fechas en que se prevé que unos 122 millones de personas viajen a más de 80 kilómetros de sus casas. El jueves, en Nochebuena, cerca de 54 millones estuvieron bajo alerta por inundaciones y 40 millones por vientos fuertes, según el Servicio Meteorológico Nacional. La tormenta cruzó el país de oeste a este durante la semana y este viernes llegó al noreste, con ríos crecidos y calles inundadas.",
+    "foto": "Nueva Inglaterra",
+    "foto2": "Aeropuerto Internacional de Detroit",
+    "datos": [
+     "Más de 2 mil vuelos retrasados",
+     "400 vuelos cancelados",
+     "186 mil hogares sin luz"
+    ],
+    "pantalla": "Tormenta en EU cancela vuelos y deja sin luz"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "TORMENTA EN EU EN NAVIDAD"
+ }
+}

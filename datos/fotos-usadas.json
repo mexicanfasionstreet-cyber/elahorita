@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-21T20:01:22+00:00",
-  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
   "cuando": "2026-12-21T23:01:29+00:00",
   "archivo": "gadi_eisenkot_2_(cropped).jpg",
   "termino": "Gadi Eisenkot"
@@ -158,5 +153,15 @@
   "cuando": "2026-12-25T20:01:16+00:00",
   "archivo": "catedral_de_culiacán.jpg",
   "termino": "Culiacán"
+ },
+ {
+  "cuando": "2026-12-25T23:01:20+00:00",
+  "archivo": "portland_headlight_(cropped).jpg",
+  "termino": "Nueva Inglaterra"
+ },
+ {
+  "cuando": "2026-12-25T23:01:20+00:00",
+  "archivo": "detroit_metropolitan_airport_aerial_-_november_2015_(45764509704).jpg",
+  "termino": "Aeropuerto Internacional de Detroit"
  }
 ]

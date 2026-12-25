@@ -1,23 +1,4 @@
-2026-12-24 20:01 Tijuana · franja pendiente: noche
+2026-12-24 20:05 Tijuana · franja pendiente: ninguna
 sin novedades
-corriendo la franja noche
-  $ --days 2
-  (33.1 s)
-radar · 42 fuentes · ventana 2 dias
-enlaces de Google News resueltos: 45
-  ! Milenio: HTTPError: HTTP Error 429: Too Many Requests
-  ! EFE: HTTPError: HTTP Error 429: Too Many Requests
-  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
-  ! Diario de Juarez: HTTPError: HTTP Error 429: Too Many Requests
-
-1042 noticias · 38/42 fuentes · 4 errores
-datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
-archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+242 nuevas, 52681 en 30 dias)
-
-  secciones revisadas con IA: 11 cambio(s)
-  83 historias desde 24 15:00
-    95.5 peso  26.5 · Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU
-    93.0 peso  26.5 · España extradita a México a Francisco "N"; sacerdote de los Legionario
-    88.9 peso  26.5 · Rubio rebaja las expectativas sobre una operación inminente en Cuba y 
-    82.2 peso  23.0 · Tregua navideña entre Rusia y Ucrania entra en vigor tras casi 24 hora
-  tema sensible (sexual_menores): se pregunta
+  esperando tu eleccion para noche hasta 20:31
+sin novedades

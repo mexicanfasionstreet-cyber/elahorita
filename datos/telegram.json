@@ -2,38 +2,6 @@
  "offset": 135201081,
  "elegidas": [],
  "lotes": {
-  "12091202": {
-   "n1": {
-    "titulo": "El Supremo de España confirma la absolución de Alves tras condena por agresión sexual - AP News",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd2JkNEstWEJQS1ZhR3JCUVp2ZlVOM19ueGRfa0dPNXctZWFTOExuV0RCWGUwSTNYR3c1MFRzalMtQ0lWcWRSM2hZMGZSRmJFMnk3aW85QW15SElwbHpxd3V3N29NWV92VFhRNlNmd2NrUzR0OWpvUmIxMTBEdnE3ckduYWZ4aVpIRkltcWJDLU5iblVI?oc=5",
-    "score": 94.1,
-    "medios": 6,
-    "peso": 25.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "CAMe mantiene fase 1 de contingencia ambiental en Edomex y CDMX por más de 40 horas; así queda el DOBLE Hoy No Circula",
-    "link": "https://24-horas.mx/cdmx/contingencia-ambiental-doble-hoy-no-circula-diciembre-came/",
-    "score": 81.3,
-    "medios": 4,
-    "peso": 15.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "score": 75.0,
-    "medios": 3,
-    "peso": 13.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12141201": {
    "n1": {
     "titulo": "Sheinbaum nombra a Guadalupe Silva como directora del IPN",
@@ -247,6 +215,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12242001": {
+   "n1": {
+    "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
+    "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
+    "score": 95.5,
+    "medios": 7,
+    "peso": 26.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "España extradita a México a Francisco \"N\"; sacerdote de los Legionarios de Cristo es acusado de abuso sexual",
+    "link": "https://24-horas.mx/mexico/espana-extradita-a-mexico-a-francisco-n-sacerdote-de-los-legionarios-de-cristo-es-acusado-de-abuso-sexual/",
+    "score": 93.0,
+    "medios": 8,
+    "peso": 26.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n3": {
+    "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+    "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+    "score": 88.9,
+    "medios": 7,
+    "peso": 26.5,
+    "seguimiento_de": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
+ },
+ "ultimo_lote": {
+  "id": "12242001",
+  "cuando": "2026-12-24T20:01:52-08:00",
+  "opciones": 3
  }
 }

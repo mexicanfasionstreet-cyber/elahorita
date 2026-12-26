@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 184,
+ "segundos_estimados": 68.1,
+ "historias": [
+  {
+   "titulo": "Two men die in Christmas Day house fire",
+   "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+   "seccion": "seguridad",
+   "medios": 3,
+   "score": 81.4,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lincoln-BrayfordPool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Chris McKenna ( user:Thryduulf )",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lincoln-BrayfordPool.jpg",
+    "credito": "Chris McKenna ( user:Thryduulf ) (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Lincolnshire",
+    "archivo": "Lincoln-BrayfordPool.jpg"
+   }
+  },
+  {
+   "titulo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "seccion": "seguridad",
+   "medios": 6,
+   "score": 79.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Militaire_nig%C3%A9riens_contre_Boko_Haram%2C_mars_2015..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Idriss Fall",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Militaire_nig%C3%A9riens_contre_Boko_Haram,_mars_2015..jpg",
+    "credito": "Idriss Fall (Public domain), Wikimedia Commons",
+    "archivo": "Militaire_nigériens_contre_Boko_Haram,_mars_2015..jpg",
+    "termino": "Boko Haram"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Lieutenant_Colonel_D._A._Priyantha_Dissanayake_in_Chad_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC0",
+    "autor": "Lieutenant Colonel DAP Dissanayake",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lieutenant_Colonel_D._A._Priyantha_Dissanayake_in_Chad_2012.jpg",
+    "credito": "Lieutenant Colonel DAP Dissanayake (CC0), Wikimedia Commons",
+    "archivo": "Lieutenant_Colonel_D._A._Priyantha_Dissanayake_in_Chad_2012.jpg",
+    "termino": "Chad"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Boko Haram mata a 56 soldados de Chad cerca de la frontera con Níger",
+  "gancho": "Un ataque de Boko Haram deja 56 soldados muertos en Chad y reabre la alerta en la región del lago Chad.",
+  "gancho_pantalla": "BOKO HARAM ATACA A CHAD",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Dos hombres mueren en incendio en Gainsborough",
+    "texto": "Dos hombres murieron en un incendio de casa el día de Navidad en Gainsborough, Inglaterra. El fuego empezó en una vivienda de King Street y la policía de Lincolnshire llegó alrededor de las 19:10, hora local, del viernes. Las víctimas tenían 40 y 52 años y fueron declaradas muertas en el lugar. La policía trata la causa del incendio como inexplicada y trabaja con el servicio de bomberos para establecer las circunstancias.",
+    "foto": "Gainsborough",
+    "foto2": "Lincolnshire",
+    "datos": [
+     "Dos hombres de 40 y 52 años",
+     "Incendio el día de Navidad",
+     "Causa tratada como inexplicada"
+    ]
+   },
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Boko Haram mata a 56 soldados de Chad",
+    "texto": "El ejército de Chad informó que Boko Haram mató a 56 soldados chadianos e hirió a más de 100 en un ataque cerca de la frontera con Níger. El portavoz militar, el general Chanane Issakha Acheikha, dijo que también murieron más de 200 miembros del grupo, entre ellos cuatro líderes, y que otros 79 resultaron heridos. El combate duró cinco horas, según el ejército. La región del lago Chad, que comparten Nigeria, Chad, Níger y Camerún, vive un repunte de violencia yihadista.",
+    "foto": "Boko Haram",
+    "foto2": "Chad",
+    "datos": [
+     "56 soldados chadianos muertos",
+     "Más de 200 miembros de Boko Haram",
+     "Combate de cinco horas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

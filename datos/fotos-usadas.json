@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-22T04:01:11+00:00",
-  "archivo": "68436-salamanca_(49093713952)_edited.jpg",
-  "termino": "Salamanca"
- },
- {
-  "cuando": "2026-12-22T04:01:11+00:00",
-  "archivo": "guanaguato_at_night.jpg",
-  "termino": "Guanajuato"
- },
- {
   "cuando": "2026-12-22T20:03:36+00:00",
   "archivo": "maradona-mundial_86_con_la_copa.jpg",
   "termino": "Diego Maradona"
@@ -168,5 +158,20 @@
   "cuando": "2026-12-26T04:01:05+00:00",
   "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
   "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-26T13:01:24+00:00",
+  "archivo": "lincoln-brayfordpool.jpg",
+  "termino": "Lincolnshire"
+ },
+ {
+  "cuando": "2026-12-26T13:01:25+00:00",
+  "archivo": "militaire_nigériens_contre_boko_haram,_mars_2015..jpg",
+  "termino": "Boko Haram"
+ },
+ {
+  "cuando": "2026-12-26T13:01:26+00:00",
+  "archivo": "lieutenant_colonel_d._a._priyantha_dissanayake_in_chad_2012.jpg",
+  "termino": "Chad"
  }
 ]

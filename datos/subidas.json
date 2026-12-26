@@ -1,26 +1,4 @@
 {
- "2026-12-19": [
-  {
-   "hora": "05:03",
-   "id": "3J4cDB9U7ZQ",
-   "titulo": "Sheinbaum anuncia homenaje a Los Tigres del Norte en 2027 por sus 50 años"
-  },
-  {
-   "hora": "12:02",
-   "id": "2MD9Zr1vJF0",
-   "titulo": "Rubio declara amenaza a refugiados somalíes sin residencia en EU"
-  },
-  {
-   "hora": "15:03",
-   "id": "Ef95v3mYC7Q",
-   "titulo": "Muere el conductor de El Bebeto tras ataque armado en Puebla"
-  },
-  {
-   "hora": "20:03",
-   "id": "n8LFIXzZW_0",
-   "titulo": "Díaz-Canel advierte que Cuba sería \"el infierno\" para un invasor de EU"
-  }
- ],
  "2026-12-20": [
   {
    "hora": "05:03",
@@ -151,6 +129,13 @@
    "hora": "20:02",
    "id": "3xOCqTb-O3w",
    "titulo": "Sheinbaum alerta por frente frío 14 y tormenta invernal en México"
+  }
+ ],
+ "2026-12-26": [
+  {
+   "hora": "05:02",
+   "id": "7EShQnekyM0",
+   "titulo": "Boko Haram mata a 56 soldados de Chad cerca de la frontera con Níger"
   }
  ]
 }

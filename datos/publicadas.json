@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T05:03:14-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "christmas",
-   "russian",
-   "ukraine"
-  ],
-  "video": "https://youtube.com/shorts/x_VAld5Wlp8"
- },
- {
   "cuando": "2026-12-23T12:06:29-08:00",
   "origen": "franja-manana",
   "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
@@ -210,5 +198,21 @@
    "niger"
   ],
   "video": "https://youtube.com/shorts/7EShQnekyM0"
+ },
+ {
+  "cuando": "2026-12-26T12:02:16-08:00",
+  "origen": "franja-manana",
+  "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+  "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+  "entidades": [
+   "cease",
+   "christmas",
+   "ends",
+   "fire",
+   "hammers",
+   "kyiv",
+   "russia"
+  ],
+  "video": "https://youtube.com/shorts/wFom9ZswTf0"
  }
 ]

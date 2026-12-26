@@ -1,3 +1,77 @@
-2026-12-26 11:55 Tijuana · franja pendiente: ninguna
+2026-12-26 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (21.7 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 53
+
+1046 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+408 nuevas, 52976 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  179 historias desde 26 05:00
+    88.7 peso  20.5 · Russia Hammers Kyiv After Christmas Cease-Fire Ends
+    88.0 peso  19.0 · Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara 
+    77.5 peso  18.5 · Incendio en una residencia de ancianos en Brasil deja 14 muertos - AP 
+    77.3 peso  19.5 · Los pasajeros de un crucero avistan un buque de guerra de Estados Unid
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-manana.json --link https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html --previo  --link https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a --previo  --reserva https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUtjSUcxUGt6ZVo3LVNHcmVSNFl1RmEyQ1YyLUpCRVZVeWpGa2RPX1VJalNURDI5RjJNTWZoRXVpTnZZRGV1V255ZndQX0EtY3M2R1ZnaDdWbHZUeDlRN0NDbTNSNVpQNmxRN0dZYmxRRC1NQ0RvbF84dGwyUUh2X1pXOUxzVnlXOXplNVVzNTlIMy1uUGdXV21PaldXdGl6djhLZjVMX19qVmZfYVE?oc=5 --reserva https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html
+  (13.2 s)
+  material nota 1: 0 palabras de https://www.nytimes.com/2026/12/25/world/europe/russia-ukrai
+  material nota 2: 0 palabras de https://www.france24.com/es/video/20261226-guerra-en-ucrania
+aviso: la nota 1 tiene poco material (17 palabras); se quita
+aviso: la nota 2 tiene poco material (37 palabras); se quita
+  aviso: sin foto para https://apnews.com/article/brasil-incendio-porto-belo-reside
+  material nota 1: 0 palabras de https://apnews.com/article/brasil-incendio-porto-belo-reside
+  material nota 1: 0 palabras de https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 91 palabras ~ 34 s ---
+
+TITULO YOUTUBE: Rusia reanuda ataques contra Kiev al terminar la tregua navideña
+GANCHO: La tregua navideña se acabó y Kiev volvió a recibir ataques rusos.
+
+[MUNDO] Rusia reanudó los ataques contra Kiev después de que terminó la tregua navideña. El alto al fuego lo negoció la administración de Trump y fue el primero de tres que se planeaban para la temporada de fiestas. Con el fin de esa pausa, la capital ucraniana volvió a ser blanco de bombardeos. Lo que sigue es saber si se respetarán las otras dos treguas que estaban contempladas para el resto de la temporada.
+
+CIERRE: Esto es El Ahorita, seguimos pendientes.
+
+  fuente: Russia Hammers Kyiv After Christmas Cease-Fire Ends (5 medios)
+  foto nota 1: Kiev -> Rbrechko (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Rusia'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-manana.json
+  (7.9 s)
+guion 2026-12-26-manana.json · 91 palabras · proveedor elevenlabs
+
+  ElevenLabs fallo (ElevenLabs 401: {"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"2084579fb4c2609f99f5653f97c407fa"}}); se usa la voz de respaldo
+  gancho     4.22 s  [edge-tts]  12 palabras con tiempo  La tregua navideña se acabó y Kiev volvió a …
+  nota1     20.83 s  [edge-tts]  73 palabras con tiempo  Rusia reanudó los ataques contra Kiev despué…
+  cierre     3.07 s  [edge-tts]  6 palabras con tiempo  Esto es El Ahorita, seguimos pendientes.…
+
+total voz: 28.97 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-26-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-manana.json
+  (45.3 s)
+  diapositiva 00-gancho.png · tomas: principal(4.5)
+  diapositiva 01-nota1.png · tomas: principal(4.2) limpia(4.2) principal(4.2) limpia(4.2) principal(4.2)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 5 tomas
+  video cierre: 1 tomas
+subtitulos: 86 estados · 435 cuadros · 29.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-26-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-manana-portada.jpg
+duracion: 29.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-manana.mp4
+  titulo: Rusia reanuda ataques contra Kiev al terminar la tregua navideña
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/wFom9ZswTf0
+

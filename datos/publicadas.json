@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-22T15:06:34-08:00",
-  "origen": "franja-tarde",
-  "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-  "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-  "entidades": [
-   "hermoso",
-   "jenni",
-   "luis",
-   "rubiales",
-   "supremo"
-  ],
-  "video": "https://youtube.com/shorts/SdqKRNlkLX0"
- },
- {
   "cuando": "2026-12-22T20:02:56-08:00",
   "origen": "franja-noche",
   "titulo": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
@@ -201,5 +187,28 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/Tfrqb1qwi4g"
+ },
+ {
+  "cuando": "2026-12-25T20:02:22-08:00",
+  "origen": "franja-noche",
+  "titulo": "Presidenta Sheinbaum alerta por frente frío 14 y segunda tormenta invernal; estos serán los estados afectados",
+  "link": "https://lopezdoriga.com/nacional/presidenta-sheinbaum-alerta-por-frente-frio-14-y-segunda-tormenta-invernal-estos-seran-los-estados-afectados/",
+  "entidades": [
+   "presidenta",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/3xOCqTb-O3w"
+ },
+ {
+  "cuando": "2026-12-25T20:02:22-08:00",
+  "origen": "franja-noche",
+  "titulo": "¿Contingencia en Navidad? CDMX registra mala calidad del aire y riesgo alto.",
+  "link": "https://lopezdoriga.com/nacional/alerta-en-navidad-mala-calidad-del-aire-y-riesgo-alto-para-la-salud-en-cdmx-se-activa-la-contingencia/",
+  "entidades": [
+   "cdmx",
+   "contingencia",
+   "navidad"
+  ],
+  "video": "https://youtube.com/shorts/3xOCqTb-O3w"
  }
 ]

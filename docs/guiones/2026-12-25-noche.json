@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 171,
+ "segundos_estimados": 63.3,
+ "historias": [
+  {
+   "titulo": "Presidenta Sheinbaum alerta por frente frío 14 y segunda tormenta invernal; estos serán los estados afectados",
+   "link": "https://lopezdoriga.com/nacional/presidenta-sheinbaum-alerta-por-frente-frio-14-y-segunda-tormenta-invernal-estos-seran-los-estados-afectados/",
+   "seccion": "clima",
+   "medios": 4,
+   "score": 82.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg/1280px-Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Eneas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg",
+    "credito": "Eneas (CC BY 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_(2025)_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Snowy_landscape_at_Lake_Arareco_in_the_Tarahumara_Mountains_%28Chihuahua%2C_Mexico%29.jpg/1280px-Snowy_landscape_at_Lake_Arareco_in_the_Tarahumara_Mountains_%28Chihuahua%2C_Mexico%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Antonio Meneses L from México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Snowy_landscape_at_Lake_Arareco_in_the_Tarahumara_Mountains_(Chihuahua,_Mexico).jpg",
+    "credito": "Antonio Meneses L from México (CC BY 2.0), Wikimedia Commons",
+    "termino": "Chihuahua",
+    "archivo": "Snowy_landscape_at_Lake_Arareco_in_the_Tarahumara_Mountains_(Chihuahua,_Mexico).jpg"
+   }
+  },
+  {
+   "titulo": "¿Contingencia en Navidad? CDMX registra mala calidad del aire y riesgo alto.",
+   "link": "https://lopezdoriga.com/nacional/alerta-en-navidad-mala-calidad-del-aire-y-riesgo-alto-para-la-salud-en-cdmx-se-activa-la-contingencia/",
+   "seccion": "clima",
+   "medios": 4,
+   "score": 79.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/1280px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "Catedral_Metropolitana_de_la_Ciudad_de_México_1.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Sheinbaum alerta por frente frío 14 y tormenta invernal en México",
+  "gancho": "El frío llega fuerte esta noche y hay 13 estados en alerta.",
+  "gancho_pantalla": "FRENTE FRÍO 14 EN MÉXICO",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "pantalla": "Sheinbaum alerta por frío y tormenta invernal",
+    "texto": "La presidenta Claudia Sheinbaum avisó a la población por el frente frío 14 y la segunda tormenta invernal de la temporada. El descenso de temperatura se sentirá esta noche y la madrugada del sábado en el norte, centro, oriente y sureste del país. Se prevén heladas en 13 estados, entre ellos Chihuahua, Durango, Coahuila, Nuevo León, San Luis Potosí, Zacatecas, Aguascalientes, Guanajuato, Querétaro, Hidalgo, Puebla, Tlaxcala y Morelos. En el sureste habrá lluvias muy fuertes en Chiapas y Quintana Roo, y fuertes en Oaxaca, Veracruz y Tabasco.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Chihuahua",
+    "datos": [
+     "Frente frío 14",
+     "Heladas en 13 estados",
+     "Lluvias fuertes en el sureste"
+    ]
+   },
+   {
+    "kicker": "CLIMA",
+    "pantalla": "CDMX con mala calidad del aire en Navidad",
+    "texto": "En la Ciudad de México, el Índice AIRE Y SALUD reportó mala calidad del aire desde las primeras horas de este viernes 25 de diciembre. El corte de las 17:00 horas mantiene un riesgo alto para la salud en la capital y su zona metropolitana. El reporte no confirma por sí mismo la activación de una contingencia ambiental ni del Doble Hoy No Circula.",
+    "foto": "Ciudad de México",
+    "foto2": "Comisión Ambiental de la Megalópolis",
+    "datos": [
+     "Riesgo alto para la salud",
+     "Corte de las 17:00 horas",
+     "Sin contingencia confirmada"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita; mantente informado y cuídate."
+ }
+}

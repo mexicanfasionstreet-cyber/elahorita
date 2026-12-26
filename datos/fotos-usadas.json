@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-21T23:01:29+00:00",
-  "archivo": "gadi_eisenkot_2_(cropped).jpg",
-  "termino": "Gadi Eisenkot"
- },
- {
-  "cuando": "2026-12-21T23:01:29+00:00",
-  "archivo": "images_of_war_23-25_from_gaza,_by_jaber_badwen,_img_6060.jpg",
-  "termino": "Ciudad de Gaza"
- },
- {
   "cuando": "2026-12-22T04:01:11+00:00",
   "archivo": "68436-salamanca_(49093713952)_edited.jpg",
   "termino": "Salamanca"
@@ -163,5 +153,20 @@
   "cuando": "2026-12-25T23:01:20+00:00",
   "archivo": "detroit_metropolitan_airport_aerial_-_november_2015_(45764509704).jpg",
   "termino": "Aeropuerto Internacional de Detroit"
+ },
+ {
+  "cuando": "2026-12-26T04:01:05+00:00",
+  "archivo": "claudia_sheinbaum_(2025)_(cropped).jpg",
+  "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-26T04:01:05+00:00",
+  "archivo": "snowy_landscape_at_lake_arareco_in_the_tarahumara_mountains_(chihuahua,_mexico).jpg",
+  "termino": "Chihuahua"
+ },
+ {
+  "cuando": "2026-12-26T04:01:05+00:00",
+  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
+  "termino": "Ciudad de México"
  }
 ]

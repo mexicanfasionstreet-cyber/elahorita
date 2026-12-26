@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-22T20:03:36+00:00",
-  "archivo": "maradona-mundial_86_con_la_copa.jpg",
-  "termino": "Diego Maradona"
- },
- {
   "cuando": "2026-12-23T04:01:19+00:00",
   "archivo": "clint_eastwood_visits_mcb_camp_pendleton_(1)_(cropped).jpg",
   "termino": "Clint Eastwood"
@@ -177,6 +172,16 @@
  {
   "cuando": "2026-12-26T20:01:20+00:00",
   "archivo": "80-391-9007_kyiv_st.michael's_golden-domed_monastery_rb_18_(cropped).jpg",
+  "termino": "Kiev"
+ },
+ {
+  "cuando": "2026-12-26T23:01:13+00:00",
+  "archivo": "address_by_the_president_of_ukraine_to_the_parliament_of_the_united_kingdom.jpg",
+  "termino": "Volodímir Zelenski"
+ },
+ {
+  "cuando": "2026-12-26T23:01:13+00:00",
+  "archivo": "artyom_khvorostenko_-_rollerblading_in_kiev_(maidan).jpg",
   "termino": "Kiev"
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 155,
+ "segundos_estimados": 57.4,
+ "historias": [
+  {
+   "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+   "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 78.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Address_by_the_President_of_Ukraine_to_the_Parliament_of_the_United_Kingdom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "The Presidential Office of Ukraine",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Address_by_the_President_of_Ukraine_to_the_Parliament_of_the_United_Kingdom.jpg",
+    "credito": "The Presidential Office of Ukraine (CC BY 4.0), Wikimedia Commons",
+    "termino": "Volodímir Zelenski",
+    "archivo": "Address_by_the_President_of_Ukraine_to_the_Parliament_of_the_United_Kingdom.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Artyom_Khvorostenko_-_Rollerblading_in_Kiev_%28Maidan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 3.0",
+    "autor": "Semyon Aleschenko",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Artyom_Khvorostenko_-_Rollerblading_in_Kiev_(Maidan).jpg",
+    "credito": "Semyon Aleschenko (CC BY 3.0), Wikimedia Commons",
+    "termino": "Kiev",
+    "archivo": "Artyom_Khvorostenko_-_Rollerblading_in_Kiev_(Maidan).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Rusia reanuda bombardeos en Ucrania tras la tregua navideña",
+  "gancho": "La tregua navideña duró 48 horas y los bombardeos volvieron casi de inmediato.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Rusia reanudó los bombardeos sobre Ucrania poco más de una hora después de que terminara la tregua navideña de 48 horas, los días 24 y 25 de diciembre. Volodímir Zelenski denunció los ataques y dijo que sus servicios secretos le informaron de una posible ofensiva a gran escala antes del segundo periodo de tregua, el 31 de diciembre y el 1 de enero. En Kiev, el alcalde Vitali Klitschko pidió a los residentes permanecer en los refugios; una persona murió y hay una decena de heridos. En Zaporiyia, un ataque con drones mató a una persona y dejó cuatro heridas. En Sloviansk, en Donetsk, hay dos muertos más. La agencia rusa TASS confirmó el fin de la tregua. Zelenski recordó que los bombardeos volvieron menos de una hora después del alto el fuego.",
+    "foto": "Volodímir Zelenski",
+    "foto2": "Kiev",
+    "datos": [
+     "Tregua de 48 horas",
+     "Una decena de heridos en Kiev",
+     "Dos muertos en Sloviansk"
+    ],
+    "pantalla": "Rusia retoma ataques sobre Ucrania"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "TREGUA NAVIDEÑA TERMINADA"
+ }
+}

@@ -1,18 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T12:06:29-08:00",
-  "origen": "franja-manana",
-  "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
-  "link": "https://apnews.com/article/mexico-proceso-escritor-novela-vampiro-jalisco-529079921705d6f8147330c0f11eeda7",
-  "entidades": [
-   "ap",
-   "fiscalia",
-   "jalisco",
-   "news"
-  ],
-  "video": "https://youtube.com/shorts/7xdpnw5XtF0"
- },
- {
   "cuando": "2026-12-23T15:03:07-08:00",
   "origen": "franja-tarde",
   "titulo": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
@@ -214,5 +201,16 @@
    "russia"
   ],
   "video": "https://youtube.com/shorts/wFom9ZswTf0"
+ },
+ {
+  "cuando": "2026-12-26T15:02:25-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+  "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+  "entidades": [
+   "rusia",
+   "ucrania"
+  ],
+  "video": "https://youtube.com/shorts/SjEPLWiGgrs"
  }
 ]

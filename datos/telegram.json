@@ -2,28 +2,6 @@
  "offset": 135201081,
  "elegidas": [],
  "lotes": {
-  "12171201": {
-   "n1": {
-    "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-    "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-    "score": 98.4,
-    "medios": 9,
-    "peso": 38.0,
-    "seguimiento_de": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "Renuncia el dirigente de Morena en Michoacán tras agredir a un periodista",
-    "link": "https://elpais.com/mexico/2026-12-17/renuncia-el-dirigente-de-morena-en-michoacan-tras-agredir-a-un-periodista.html",
-    "score": 96.5,
-    "medios": 6,
-    "peso": 24.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12172001": {
    "n1": {
     "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
@@ -247,11 +225,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12271501": {
+   "n1": {
+    "titulo": "Muere mujer al caer de tercer piso en plaza Forum Buenavista",
+    "link": "https://24-horas.mx/cdmx/muere-mujer-al-caer-de-tercer-piso-en-plaza-forum-buenavista/",
+    "score": 94.4,
+    "medios": 8,
+    "peso": 32.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "suicidio"
+   },
+   "n2": {
+    "titulo": "Estampida previa al concierto del rapero francés Tiakola en Camerún deja 21 muertos - AP News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHNONmMyNW91bTg5OGFPNTAxeHFxWHZZLV9XaDFibl9ZclJsTlVneFlzZHhvNnVnUjdEOHZXYmVmcUFfTlFDRmF2VVhNbGxFZ3ZmbmlTOUxDNy0wNlNUblE5Z1dUOTZYaHFzc3lBdGtwRlNuTDZMeGNta0xoM3RFUEhTWUh3cmhXdUlxYUt3NGlPN3ZWSTJyZC1Kaw?oc=5",
+    "score": 83.7,
+    "medios": 6,
+    "peso": 25.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n3": {
+    "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
+    "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+    "score": 83.3,
+    "medios": 4,
+    "peso": 17.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
  },
  "ultimo_lote": {
-  "id": "12270501",
-  "cuando": "2026-12-27T05:01:03-08:00",
+  "id": "12271501",
+  "cuando": "2026-12-27T15:01:09-08:00",
   "opciones": 3
  }
 }

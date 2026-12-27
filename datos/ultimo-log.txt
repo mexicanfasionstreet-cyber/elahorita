@@ -1,3 +1,19 @@
-2026-12-27 14:55 Tijuana · franja pendiente: ninguna
+2026-12-27 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (21.8 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 61
+
+1087 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+236 nuevas, 52665 en 30 dias)
+
+  secciones revisadas con IA: 8 cambio(s)
+  95 historias desde 27 12:00
+    94.4 peso  32.0 · Muere mujer al caer de tercer piso en plaza Forum Buenavista
+    83.7 peso  25.0 · Estampida previa al concierto del rapero francés Tiakola en Camerún de
+    83.3 peso  17.0 · Serbia’s student-backed Saicic projected to win presidential election
+    82.8 peso  16.0 · Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el p
+  tema sensible (suicidio): se pregunta

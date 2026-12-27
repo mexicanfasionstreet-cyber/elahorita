@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T12:02:19-08:00",
-  "origen": "franja-manana",
-  "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-  "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-  "entidades": [
-   "cuba",
-   "rubio",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/gOMsoaAfJNo"
- },
- {
   "cuando": "2026-12-24T15:02:37-08:00",
   "origen": "franja-tarde",
   "titulo": "Grecia Quiroz da el primer paso para disputar Michoacán por la vía independiente",
@@ -200,5 +188,16 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/c1Y9wHqTdT0"
+ },
+ {
+  "cuando": "2026-12-27T12:02:33-08:00",
+  "origen": "franja-manana",
+  "titulo": "México rechaza amenaza de intervención militar en Cuba y exhorta al diálogo",
+  "link": "https://lopezdoriga.com/nacional/mexico-rechaza-amenaza-intervencion-militar-cuba-exhorta-dialogo/",
+  "entidades": [
+   "cuba",
+   "mexico"
+  ],
+  "video": "https://youtube.com/shorts/nWBjXiD5NRE"
  }
 ]

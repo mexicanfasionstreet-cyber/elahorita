@@ -162,5 +162,66 @@
  },
  "resumen": "2026-12-26",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-27-madrugada",
+  "nombre": "madrugada",
+  "lote": "12270501",
+  "motivo": "sensible",
+  "publica_a": "2026-12-27T05:30:42-08:00",
+  "opciones": [
+   {
+    "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "score": 77.4,
+    "medios": 3,
+    "peso": 13.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Explosión de pirotecnia en Puebla deja tres heridos y cuantiosos daños",
+    "link": "https://www.jornada.com.mx/2026/12/27/estados/022n1est",
+    "score": 71.4,
+    "medios": 3,
+    "peso": 11.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "grafica"
+   },
+   {
+    "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
+    "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
+    "score": 67.4,
+    "medios": 4,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "score": 77.4,
+    "medios": 3,
+    "peso": 13.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
+    "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
+    "score": 67.4,
+    "medios": 4,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

@@ -2,38 +2,6 @@
  "offset": 135201081,
  "elegidas": [],
  "lotes": {
-  "12141201": {
-   "n1": {
-    "titulo": "Sheinbaum nombra a Guadalupe Silva como directora del IPN",
-    "link": "https://elpais.com/mexico/2026-12-14/sheinbaum-nombra-a-guadalupe-silva-como-directora-del-ipn.html",
-    "score": 97.2,
-    "medios": 13,
-    "peso": 46.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n2": {
-    "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
-    "link": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
-    "score": 93.7,
-    "medios": 10,
-    "peso": 40.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "Guerra en Ucrania: Rusia decreta varias treguas durante las fiestas de fin de año",
-    "link": "https://www.france24.com/es/europa/20261214-guerra-en-ucrania-rusia-decreta-varias-treguas-durante-las-fiestas-de-fin-de-a%C3%B1o",
-    "score": 79.8,
-    "medios": 4,
-    "peso": 14.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12171201": {
    "n1": {
     "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
@@ -247,11 +215,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12270501": {
+   "n1": {
+    "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "score": 77.4,
+    "medios": 3,
+    "peso": 13.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Explosión de pirotecnia en Puebla deja tres heridos y cuantiosos daños",
+    "link": "https://www.jornada.com.mx/2026/12/27/estados/022n1est",
+    "score": 71.4,
+    "medios": 3,
+    "peso": 11.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "grafica"
+   },
+   "n3": {
+    "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
+    "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
+    "score": 67.4,
+    "medios": 4,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
  },
  "ultimo_lote": {
-  "id": "12242001",
-  "cuando": "2026-12-24T20:01:52-08:00",
+  "id": "12270501",
+  "cuando": "2026-12-27T05:01:03-08:00",
   "opciones": 3
  }
 }

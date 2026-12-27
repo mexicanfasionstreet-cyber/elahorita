@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T04:01:19+00:00",
-  "archivo": "clint_eastwood_visits_mcb_camp_pendleton_(1)_(cropped).jpg",
-  "termino": "Clint Eastwood"
- },
- {
-  "cuando": "2026-12-23T04:01:19+00:00",
-  "archivo": "view_from_behind_hollywood_sign_overlooking_la.jpg",
-  "termino": "Hollywood"
- },
- {
-  "cuando": "2026-12-23T04:01:19+00:00",
-  "archivo": "museo_fuerte_de_san_diego.jpg",
-  "termino": "Acapulco"
- },
- {
-  "cuando": "2026-12-23T04:01:19+00:00",
-  "archivo": "zona_arqueológica_tehuacalco,_chilpancingo,_guerrero-_tehuacalco_arqueologic_zone,_guerrero_(24832596181).jpg",
-  "termino": "Guerrero"
- },
- {
   "cuando": "2026-12-23T13:01:52+00:00",
   "archivo": "volodymyr_zelensky_2022_official_portrait_(cropped).jpg",
   "termino": "Volodymyr Zelensky"
@@ -183,5 +163,15 @@
   "cuando": "2026-12-26T23:01:13+00:00",
   "archivo": "artyom_khvorostenko_-_rollerblading_in_kiev_(maidan).jpg",
   "termino": "Kiev"
+ },
+ {
+  "cuando": "2026-12-27T04:01:20+00:00",
+  "archivo": "enrique_pena_nieto.jpg",
+  "termino": "Enrique Peña Nieto"
+ },
+ {
+  "cuando": "2026-12-27T04:01:21+00:00",
+  "archivo": "catedral_de_tepic_(nuestra_señora_de_la_asunción)_lateral.jpg",
+  "termino": "Tepic"
  }
 ]

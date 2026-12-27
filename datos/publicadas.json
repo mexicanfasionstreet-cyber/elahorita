@@ -1,43 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T15:03:07-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-  "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-  "entidades": [
-   "christmas",
-   "russian",
-   "ukraine"
-  ],
-  "video": "https://youtube.com/shorts/0RHHypW3ipA"
- },
- {
-  "cuando": "2026-12-23T20:03:15-08:00",
-  "origen": "franja-noche",
-  "titulo": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
-  "link": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
-  "entidades": [
-   "asamblea",
-   "catherine",
-   "general",
-   "onu",
-   "pollard"
-  ],
-  "video": "https://youtube.com/shorts/0fU7gD8460k"
- },
- {
-  "cuando": "2026-12-23T20:03:15-08:00",
-  "origen": "franja-noche",
-  "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-  "link": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-  "entidades": [
-   "china",
-   "estados",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/0fU7gD8460k"
- },
- {
   "cuando": "2026-12-24T05:03:05-08:00",
   "origen": "franja-madrugada",
   "titulo": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
@@ -212,5 +174,32 @@
    "ucrania"
   ],
   "video": "https://youtube.com/shorts/SjEPLWiGgrs"
+ },
+ {
+  "cuando": "2026-12-26T20:03:22-08:00",
+  "origen": "franja-noche",
+  "titulo": "Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, del PVEM",
+  "link": "https://amp.milenio.com/politica/enrique-pena-nieto-reaparece-daniel-guillen-politico-pvem",
+  "entidades": [
+   "daniel",
+   "guillen",
+   "mexico",
+   "nieto",
+   "pena",
+   "pvem"
+  ],
+  "video": "https://youtube.com/shorts/uXuEk1RUsz4"
+ },
+ {
+  "cuando": "2026-12-26T20:03:22-08:00",
+  "origen": "franja-noche",
+  "titulo": "El exgobernador de Nayarit Roberto Sandoval es condenado a más de siete años de prisión por “operar con recursos de procedencia ilícita”",
+  "link": "https://elpais.com/mexico/2026-12-27/el-exgobernador-de-nayarit-roberto-sandoval-es-condenado-a-mas-de-siete-anos-de-prision-por-operar-con-recursos-de-procedencia-ilicita.html",
+  "entidades": [
+   "nayarit",
+   "roberto",
+   "sandoval"
+  ],
+  "video": "https://youtube.com/shorts/uXuEk1RUsz4"
  }
 ]

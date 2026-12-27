@@ -1,3 +1,81 @@
-2026-12-26 19:55 Tijuana · franja pendiente: ninguna
+2026-12-26 20:00 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (27.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 68
+
+1050 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+286 nuevas, 51613 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  113 historias desde 26 15:00
+    84.4 peso  16.0 · Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, d
+    81.9 peso  30.5 · El exgobernador de Nayarit Roberto Sandoval es condenado a más de siet
+    81.3 peso  15.0 · Cuba bajo amenaza: Estados Unidos mueve 20 aviones a Florida y no acla
+    74.5 peso  11.5 · Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-noche.json --link https://amp.milenio.com/politica/enrique-pena-nieto-reaparece-daniel-guillen-politico-pvem --previo  --link https://elpais.com/mexico/2026-12-27/el-exgobernador-de-nayarit-roberto-sandoval-es-condenado-a-mas-de-siete-anos-de-prision-por-operar-con-recursos-de-procedencia-ilicita.html --previo  --reserva https://lopezdoriga.com/internacional/cuba-bajo-amenaza-estados-unidos-mueve-20-aviones-a-florida-y-no-aclara-su-mision/ --reserva https://www.france24.com/es/video/20261227-israel-ataca-al-jefe-del-estado-mayor-de-hezbol%C3%A1-cerca-de-beirut
+  (10.4 s)
+l nota 1: 448 palabras de https://amp.milenio.com/politica/enrique-pena-nieto-reaparec
+  material nota 2: 365 palabras de https://elpais.com/mexico/2026-12-27/el-exgobernador-de-naya
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 178 palabras ~ 66 s ---
+
+TITULO YOUTUBE: Peña Nieto reaparece en una foto con Daniel Guillén, del PVEM
+GANCHO: Una foto de Peña Nieto con un operador del PVEM vuelve a encender los pasillos del poder.
+
+[POLITICA] Enrique Peña Nieto volvió a aparecer en una fotografía junto a Daniel Guillén Sánchez, político del Partido Verde. La imagen la compartió Guillén en su cuenta de Instagram, con un mensaje escueto. Guillén es abogado y empresario de San Luis Potosí, fue diputado federal suplente en la LXV Legislatura y hoy es representante del gobierno de San Luis Potosí en la Ciudad de México.
+
+[JUSTICIA] La Fiscalía General de la República informó que el exgobernador de Nayarit, Roberto Sandoval, fue condenado a siete años y seis meses de prisión por operaciones con recursos de procedencia ilícita. La acusación original señalaba que operó más de 156 millones de pesos entre 2009 y 2015. Sandoval gobernó Nayarit de 2011 a 2017 y fue detenido en junio de 2021, tras tres meses prófugo. Está recluido en el CEFERESO número 4, en Tepic, donde enfrenta otros procesos. La FGR anunció que va a apelar la pena impuesta.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, d (4 medios)
+  fuente: El exgobernador de Nayarit Roberto Sandoval es condenado a más de siet (7 medios)
+  foto nota 1: Enrique Peña Nieto -> PresidenciaMX 2012-2018 (CC BY-SA 3.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Partido Verde Ecologista de México'
+  foto nota 2: sin foto libre nueva para 'Roberto Sandoval'
+  foto2 nota 2: Tepic -> Lomcard (CC BY-SA 3.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-noche.json
+  (15.7 s)
+guion 2026-12-26-noche.json · 178 palabras · proveedor elevenlabs
+
+  ElevenLabs fallo (ElevenLabs 401: {"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"6ac08db3ad8ea4b53dbd98731ed1ea77"}}); se usa la voz de respaldo
+  gancho     5.40 s  [edge-tts]  17 palabras con tiempo  Una foto de Peña Nieto con un operador del P…
+  nota1     20.33 s  [edge-tts]  64 palabras con tiempo  Enrique Peña Nieto volvió a aparecer en una …
+  nota2     31.97 s  [edge-tts]  83 palabras con tiempo  La Fiscalía General de la República informó …
+  cierre     3.91 s  [edge-tts]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 62.73 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-26-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-26-noche.json
+  (102.3 s)
+  diapositiva 00-gancho.png · tomas: principal(5.7)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) principal(4.1) limpia(4.1) dato(4.3)
+  diapositiva 02-nota2.png · tomas: principal(3.1) foto2(3.1) dato(3.0) principal(2.5) dato(3.0) foto2(4.4) principal(4.4) foto2(4.4) principal(4.4)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 5 tomas
+  video nota2: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 165 estados · 941 cuadros · 62.7 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-26-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-noche-portada.jpg
+duracion: 62.7 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-26-noche.mp4
+  titulo: Peña Nieto reaparece en una foto con Daniel Guillén, del PVEM
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/uXuEk1RUsz4
+

@@ -1,0 +1,75 @@
+{
+ "origen": "ia",
+ "palabras": 178,
+ "segundos_estimados": 65.9,
+ "historias": [
+  {
+   "titulo": "Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, del PVEM",
+   "link": "https://amp.milenio.com/politica/enrique-pena-nieto-reaparece-daniel-guillen-politico-pvem",
+   "seccion": "politica",
+   "medios": 4,
+   "score": 84.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Enrique_Pena_Nieto.jpg/1280px-Enrique_Pena_Nieto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "PresidenciaMX 2012-2018",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Enrique_Pena_Nieto.jpg",
+    "credito": "PresidenciaMX 2012-2018 (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Enrique Peña Nieto",
+    "archivo": "Enrique_Pena_Nieto.jpg"
+   },
+   "foto2": {}
+  },
+  {
+   "titulo": "El exgobernador de Nayarit Roberto Sandoval es condenado a más de siete años de prisión por “operar con recursos de procedencia ilícita”",
+   "link": "https://elpais.com/mexico/2026-12-27/el-exgobernador-de-nayarit-roberto-sandoval-es-condenado-a-mas-de-siete-anos-de-prision-por-operar-con-recursos-de-procedencia-ilicita.html",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 81.9,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Catedral_de_Tepic_%28Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n%29_lateral.jpg/1280px-Catedral_de_Tepic_%28Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n%29_lateral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Lomcard",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_de_Tepic_(Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n)_lateral.jpg",
+    "credito": "Lomcard (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Tepic",
+    "archivo": "Catedral_de_Tepic_(Nuestra_Señora_de_la_Asunción)_lateral.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Peña Nieto reaparece en una foto con Daniel Guillén, del PVEM",
+  "gancho": "Una foto de Peña Nieto con un operador del PVEM vuelve a encender los pasillos del poder.",
+  "gancho_pantalla": "PEÑA NIETO Y EL PVEM",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Peña Nieto posa con Daniel Guillén del PVEM",
+    "texto": "Enrique Peña Nieto volvió a aparecer en una fotografía junto a Daniel Guillén Sánchez, político del Partido Verde. La imagen la compartió Guillén en su cuenta de Instagram, con un mensaje escueto. Guillén es abogado y empresario de San Luis Potosí, fue diputado federal suplente en la LXV Legislatura y hoy es representante del gobierno de San Luis Potosí en la Ciudad de México.",
+    "foto": "Enrique Peña Nieto",
+    "foto2": "Partido Verde Ecologista de México",
+    "datos": [
+     "Un año después de su visita",
+     "Operador del PVEM en activo",
+     "Representante de San Luis Potosí en CDMX"
+    ]
+   },
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Roberto Sandoval, condenado a siete años y medio",
+    "texto": "La Fiscalía General de la República informó que el exgobernador de Nayarit, Roberto Sandoval, fue condenado a siete años y seis meses de prisión por operaciones con recursos de procedencia ilícita. La acusación original señalaba que operó más de 156 millones de pesos entre 2009 y 2015. Sandoval gobernó Nayarit de 2011 a 2017 y fue detenido en junio de 2021, tras tres meses prófugo. Está recluido en el CEFERESO número 4, en Tepic, donde enfrenta otros procesos. La FGR anunció que va a apelar la pena impuesta.",
+    "foto": "Roberto Sandoval",
+    "foto2": "Tepic",
+    "datos": [
+     "Siete años y seis meses de prisión",
+     "Más de 156 millones de pesos",
+     "Detenido en junio de 2021"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

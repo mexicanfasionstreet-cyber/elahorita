@@ -141,6 +141,11 @@
    "hora": "15:01",
    "tipo": "voz_respaldo",
    "texto": "ElevenLabs 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"p"
+  },
+  {
+   "hora": "20:01",
+   "tipo": "voz_respaldo",
+   "texto": "ElevenLabs 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"p"
   }
  ]
 }

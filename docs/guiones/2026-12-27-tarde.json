@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 157,
+ "segundos_estimados": 58.1,
+ "historias": [
+  {
+   "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 82.7,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beograd_collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Zeks127",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Beograd_collage.jpg",
+    "credito": "Zeks127 (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Belgrado",
+    "archivo": "Beograd_collage.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Serbia: Saicic, respaldado por estudiantes, gana la presidencial",
+  "gancho": "Un profesor de química está a punto de ganar la presidencia de Serbia con el respaldo del movimiento estudiantil.",
+  "gancho_pantalla": "SERBIA Y EL VOTO ESTUDIANTIL",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Saicic gana la presidencial de Serbia",
+    "texto": "Radomir Saicic, profesor de química de 65 años, va camino a ganar la presidencia de Serbia con 83.7 por ciento de los votos, según la encuestadora Crta. Con ese resultado superaría con holgura el 50 por ciento que evita una segunda vuelta. Saicic cuenta con el respaldo del movimiento político estudiantil, el mismo que en octubre derrotó al partido de Aleksandar Vucic en las elecciones parlamentarias. El SNS, partido de Vucic, boicoteó la jornada de este domingo. Enfrente estaban el ministro del Interior saliente, Ivica Dacic, y el empresario Bogoljub Karic, este último exaliado de Vucic. El presidente serbio manda a las fuerzas armadas y propone al primer ministro, aunque el poder ejecutivo recae sobre todo en el gobierno. Se espera que en enero asuma una nueva administración encabezada por Dejan Soskic.",
+    "foto": "Radomir Saicic",
+    "foto2": "Belgrado",
+    "datos": [
+     "83.7% de los votos",
+     "Supera el 50% para evitar segunda vuelta",
+     "El SNS boicoteó la elección"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos informando."
+ }
+}

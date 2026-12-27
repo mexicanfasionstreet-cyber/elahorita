@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T15:02:37-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Grecia Quiroz da el primer paso para disputar Michoacán por la vía independiente",
-  "link": "https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html",
-  "entidades": [
-   "grecia",
-   "michoacan",
-   "quiroz"
-  ],
-  "video": "https://youtube.com/shorts/nwu53Wwa-70"
- },
- {
   "cuando": "2026-12-24T20:36:17-08:00",
   "origen": "franja-noche",
   "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
@@ -199,5 +187,16 @@
    "mexico"
   ],
   "video": "https://youtube.com/shorts/nWBjXiD5NRE"
+ },
+ {
+  "cuando": "2026-12-27T15:36:53-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
+  "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+  "entidades": [
+   "saicic",
+   "serbia"
+  ],
+  "video": "https://youtube.com/shorts/ZcUwD2Z9c3Y"
  }
 ]

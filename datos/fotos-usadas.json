@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T20:05:51+00:00",
-  "archivo": "velada_de_luto_nacional_por_teuchitlán_en_guadalajara,_jalisco_24.jpg",
-  "termino": "Fiscalía de Jalisco"
- },
- {
-  "cuando": "2026-12-23T20:05:52+00:00",
-  "archivo": "paisaje_agavero_de_jose_cuervo_en_tequila,_jalisco.jpg",
-  "termino": "Jalisco"
- },
- {
-  "cuando": "2026-12-23T23:01:16+00:00",
-  "archivo": "2017_-_banner_-_київ_-_поштова_площа_та_поділ.jpg",
-  "termino": "Kiev"
- },
- {
-  "cuando": "2026-12-23T23:01:17+00:00",
-  "archivo": "-unga_(48795661648).jpg",
-  "termino": "Volodymyr Zelenskyy"
- },
- {
   "cuando": "2026-12-24T04:01:16+00:00",
   "archivo": "catherine_pollard,_2025.jpg",
   "termino": "Catherine Pollard"
@@ -183,5 +163,10 @@
   "cuando": "2026-12-27T20:01:04+00:00",
   "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-27T23:35:42+00:00",
+  "archivo": "beograd_collage.jpg",
+  "termino": "Belgrado"
  }
 ]

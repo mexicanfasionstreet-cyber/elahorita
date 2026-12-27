@@ -160,70 +160,10 @@
   "2026-12-26-tarde": "automatica 15:02",
   "2026-12-26-noche": "automatica 20:03",
   "2026-12-27-madrugada": "sin respuesta 05:37",
-  "2026-12-27-manana": "automatica 12:02"
+  "2026-12-27-manana": "automatica 12:02",
+  "2026-12-27-tarde": "sin respuesta 15:36"
  },
  "resumen": "2026-12-26",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-27-tarde",
-  "nombre": "tarde",
-  "lote": "12271501",
-  "motivo": "sensible",
-  "publica_a": "2026-12-27T15:30:45-08:00",
-  "opciones": [
-   {
-    "titulo": "Muere mujer al caer de tercer piso en plaza Forum Buenavista",
-    "link": "https://24-horas.mx/cdmx/muere-mujer-al-caer-de-tercer-piso-en-plaza-forum-buenavista/",
-    "score": 94.4,
-    "medios": 8,
-    "peso": 32.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "suicidio"
-   },
-   {
-    "titulo": "Estampida previa al concierto del rapero francés Tiakola en Camerún deja 21 muertos - AP News",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHNONmMyNW91bTg5OGFPNTAxeHFxWHZZLV9XaDFibl9ZclJsTlVneFlzZHhvNnVnUjdEOHZXYmVmcUFfTlFDRmF2VVhNbGxFZ3ZmbmlTOUxDNy0wNlNUblE5Z1dUOTZYaHFzc3lBdGtwRlNuTDZMeGNta0xoM3RFUEhTWUh3cmhXdUlxYUt3NGlPN3ZWSTJyZC1Kaw?oc=5",
-    "score": 83.7,
-    "medios": 6,
-    "peso": 25.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
-    "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-    "score": 83.3,
-    "medios": 4,
-    "peso": 17.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "Estampida previa al concierto del rapero francés Tiakola en Camerún deja 21 muertos - AP News",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHNONmMyNW91bTg5OGFPNTAxeHFxWHZZLV9XaDFibl9ZclJsTlVneFlzZHhvNnVnUjdEOHZXYmVmcUFfTlFDRmF2VVhNbGxFZ3ZmbmlTOUxDNy0wNlNUblE5Z1dUOTZYaHFzc3lBdGtwRlNuTDZMeGNta0xoM3RFUEhTWUh3cmhXdUlxYUt3NGlPN3ZWSTJyZC1Kaw?oc=5",
-    "score": 83.7,
-    "medios": 6,
-    "peso": 25.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
-    "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-    "score": 83.3,
-    "medios": 4,
-    "peso": 17.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

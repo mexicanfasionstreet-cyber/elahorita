@@ -1,0 +1,75 @@
+{
+ "origen": "ia",
+ "palabras": 177,
+ "segundos_estimados": 65.6,
+ "historias": [
+  {
+   "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 76.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Beirut_Central_District_Collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Brian Dell Bdell555 James Gallagher A.K.Khalifeh Bertil Videt Yoniw",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Beirut_Central_District_Collage.jpg",
+    "credito": "Brian Dell Bdell555 James Gallagher A.K.Khalifeh Bertil Videt Yoniw (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Beirut",
+    "archivo": "Beirut_Central_District_Collage.jpg"
+   },
+   "foto2": {}
+  },
+  {
+   "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
+   "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 67.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "El divo de placetas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+    "credito": "El divo de placetas (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Miguel Díaz-Canel",
+    "archivo": "Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Funeral de comandante de Hezbollah y Cuba se prepara ante EU",
+  "gancho": "Dos frentes abiertos: un funeral en Beirut y Cuba en alerta por maniobras de Estados Unidos.",
+  "gancho_pantalla": "BEIRUT Y CUBA EN ALERTA",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Funeral del comandante de Hezbollah abatido por Israel",
+    "texto": "Israel mató en un ataque aéreo al jefe militar de Hezbollah, Bilal Abu Issa, al sur de Beirut. El ejército israelí dijo que lo golpeó en un escondite en la zona del Monte Líbano. Hezbollah confirmó la muerte de su comandante y este domingo sus seguidores marcharon en el funeral por la capital libanesa. El presidente de Líbano, Joseph Aoun, condenó el ataque como inaceptable y dijo que suma a las violaciones de Israel al alto el fuego.",
+    "foto": "Beirut",
+    "foto2": "Hezbollah",
+    "datos": [
+     "Bilal Abu Issa, jefe militar",
+     "Funeral en Beirut",
+     "Golpe más fuerte desde Eisenkot"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Díaz-Canel alerta por peligro de agresión de EU",
+    "texto": "El presidente de Cuba, Miguel Díaz-Canel, dijo que no habrá rendición ni sorpresas ante el peligro latente de agresión de Estados Unidos. Habló en una sesión parlamentaria en Santa Clara, tras el avistamiento de un buque de guerra estadounidense a unos 12 kilómetros de Playa Covarrubias. El Comando Sur confirmó ejercicios militares en el Caribe, incluidas las inmediaciones de Guantánamo, y Trump dijo que decidirá en las próximas semanas si autoriza una operación militar.",
+    "foto": "Miguel Díaz-Canel",
+    "foto2": "Santa Clara",
+    "datos": [
+     "176 reformas económicas",
+     "Buque a 12 km de Cuba",
+     "Trump decidirá en semanas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

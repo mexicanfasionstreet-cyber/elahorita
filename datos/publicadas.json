@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T05:03:05-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
-  "link": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
-  "entidades": [
-   "china",
-   "estados",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/YhBmBfVPWRU"
- },
- {
-  "cuando": "2026-12-24T05:03:05-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "La Fiscalía de Ciudad de México abre una investigación de oficio tras las acusaciones contra Manelick de la Parra Vargas",
-  "link": "https://elpais.com/mexico/2026-12-24/la-fiscalia-de-ciudad-de-mexico-abre-una-investigacion-de-oficio-tras-las-acusaciones-contra-manelick-de-la-parra-vargas.html",
-  "entidades": [
-   "ciudad",
-   "fiscalia",
-   "manelick",
-   "mexico",
-   "parra",
-   "vargas"
-  ],
-  "video": "https://youtube.com/shorts/YhBmBfVPWRU"
- },
- {
   "cuando": "2026-12-24T12:02:19-08:00",
   "origen": "franja-manana",
   "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
@@ -201,5 +174,31 @@
    "sandoval"
   ],
   "video": "https://youtube.com/shorts/uXuEk1RUsz4"
+ },
+ {
+  "cuando": "2026-12-27T05:37:29-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+  "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "funeral",
+   "hezbollah",
+   "israeli"
+  ],
+  "video": "https://youtube.com/shorts/c1Y9wHqTdT0"
+ },
+ {
+  "cuando": "2026-12-27T05:37:29-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
+  "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
+  "entidades": [
+   "canel",
+   "cuba",
+   "diaz",
+   "estados",
+   "unidos"
+  ],
+  "video": "https://youtube.com/shorts/c1Y9wHqTdT0"
  }
 ]

@@ -1,26 +1,4 @@
 {
- "2026-12-20": [
-  {
-   "hora": "05:03",
-   "id": "t5DuY95m1SE",
-   "titulo": "EU ataca dos embarcaciones en el Caribe y el Pacífico: cuatro muertos"
-  },
-  {
-   "hora": "12:02",
-   "id": "BtjsY9DKxho",
-   "titulo": "FGR ejecuta orden de aprehensión contra Michelle Núñez, ex alcaldesa de Valle de Bravo, por…"
-  },
-  {
-   "hora": "15:02",
-   "id": "g4tvVrgAz5c",
-   "titulo": "Timothée Chalamet pide medidas de seguridad en la IA en Saturday Night Live"
-  },
-  {
-   "hora": "20:03",
-   "id": "XtHYXiJ-A78",
-   "titulo": "Michelle N., exalcaldesa de Valle de Bravo, suma nueva orden de aprehensión"
-  }
- ],
  "2026-12-21": [
   {
    "hora": "05:03",
@@ -151,6 +129,13 @@
    "hora": "20:03",
    "id": "uXuEk1RUsz4",
    "titulo": "Peña Nieto reaparece en una foto con Daniel Guillén, del PVEM"
+  }
+ ],
+ "2026-12-27": [
+  {
+   "hora": "05:37",
+   "id": "c1Y9wHqTdT0",
+   "titulo": "Funeral de comandante de Hezbollah y Cuba se prepara ante EU"
   }
  ]
 }

@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-23T13:01:52+00:00",
-  "archivo": "volodymyr_zelensky_2022_official_portrait_(cropped).jpg",
-  "termino": "Volodymyr Zelensky"
- },
- {
-  "cuando": "2026-12-23T13:01:52+00:00",
-  "archivo": "лавра.jpg",
-  "termino": "Kyiv"
- },
- {
   "cuando": "2026-12-23T20:05:51+00:00",
   "archivo": "velada_de_luto_nacional_por_teuchitlán_en_guadalajara,_jalisco_24.jpg",
   "termino": "Fiscalía de Jalisco"
@@ -173,5 +163,15 @@
   "cuando": "2026-12-27T04:01:21+00:00",
   "archivo": "catedral_de_tepic_(nuestra_señora_de_la_asunción)_lateral.jpg",
   "termino": "Tepic"
+ },
+ {
+  "cuando": "2026-12-27T13:35:45+00:00",
+  "archivo": "beirut_central_district_collage.jpg",
+  "termino": "Beirut"
+ },
+ {
+  "cuando": "2026-12-27T13:35:45+00:00",
+  "archivo": "miguel_diaz-canel_on_july_7,_2025_(cropped).jpg",
+  "termino": "Miguel Díaz-Canel"
  }
 ]

@@ -2,38 +2,6 @@
  "offset": 135201083,
  "elegidas": [],
  "lotes": {
-  "12172001": {
-   "n1": {
-    "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-    "link": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-    "score": 89.7,
-    "medios": 6,
-    "peso": 25.0,
-    "seguimiento_de": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "score": 81.6,
-    "medios": 5,
-    "peso": 21.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "México logra respaldo de la ONU para frenar la pena de muerte y combatir las drogas",
-    "link": "https://24-horas.mx/mundo/mexico-logra-respaldo-de-la-onu-para-frenar-la-pena-de-muerte-y-combatir-las-drogas/",
-    "score": 78.3,
-    "medios": 3,
-    "peso": 12.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12180502": {
    "n1": {
     "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
@@ -257,11 +225,33 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12281201": {
+   "n1": {
+    "titulo": "Muere Sofía, la joven que estaba embarazada cuando explotó la pirotecnia en un auto en Ciudad de México",
+    "link": "https://elpais.com/mexico/2026-12-28/muere-sofia-la-joven-que-estaba-embarazada-cuando-exploto-la-pirotecnia-en-un-auto-en-ciudad-de-mexico.html",
+    "score": 97.1,
+    "medios": 6,
+    "peso": 25.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n2": {
+    "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+    "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+    "score": 93.7,
+    "medios": 6,
+    "peso": 26.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
  },
  "ultimo_lote": {
-  "id": "12271501",
-  "cuando": "2026-12-27T15:01:09-08:00",
-  "opciones": 3
+  "id": "12281201",
+  "cuando": "2026-12-28T12:01:01-08:00",
+  "opciones": 2
  }
 }

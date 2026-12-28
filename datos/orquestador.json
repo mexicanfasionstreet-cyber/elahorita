@@ -167,5 +167,46 @@
  },
  "resumen": "2026-12-27",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-28-manana",
+  "nombre": "manana",
+  "lote": "12281201",
+  "motivo": "sensible",
+  "publica_a": "2026-12-28T12:30:38-08:00",
+  "opciones": [
+   {
+    "titulo": "Muere Sofía, la joven que estaba embarazada cuando explotó la pirotecnia en un auto en Ciudad de México",
+    "link": "https://elpais.com/mexico/2026-12-28/muere-sofia-la-joven-que-estaba-embarazada-cuando-exploto-la-pirotecnia-en-un-auto-en-ciudad-de-mexico.html",
+    "score": 97.1,
+    "medios": 6,
+    "peso": 25.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+    "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+    "score": 93.7,
+    "medios": 6,
+    "peso": 26.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+    "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+    "score": 93.7,
+    "medios": 6,
+    "peso": 26.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

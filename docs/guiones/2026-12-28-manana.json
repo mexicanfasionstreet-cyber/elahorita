@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 149,
+ "segundos_estimados": 55.2,
+ "historias": [
+  {
+   "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+   "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 93.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/07.07.2025_-_Almo%C3%A7o_de_trabalho_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADas-Canel.jpg/1280px-07.07.2025_-_Almo%C3%A7o_de_trabalho_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADas-Canel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Lula Oficial",
+    "pagina": "https://commons.wikimedia.org/wiki/File:07.07.2025_-_Almo%C3%A7o_de_trabalho_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba,_Miguel_D%C3%ADas-Canel.jpg",
+    "credito": "Lula Oficial (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Miguel Díaz-Canel",
+    "archivo": "07.07.2025_-_Almoço_de_trabalho_com_o_Presidente_da_República_de_Cuba,_Miguel_Días-Canel.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/1920_Centro_Asturiano1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "The original uploader was Callelinea at English Wikipedia . who wrote: My grandmother had…",
+    "pagina": "https://commons.wikimedia.org/wiki/File:1920_Centro_Asturiano1.jpg",
+    "credito": "The original uploader was Callelinea at English Wikipedia . who wrote: My grandmother had… (Public domain), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "1920_Centro_Asturiano1.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Cuba rompe relaciones con EU tras ataque de Trump a La Habana",
+  "gancho": "Un ataque de madrugada en La Habana terminó con Cuba rompiendo relaciones con Estados Unidos.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Cuba rompió relaciones diplomáticas con Estados Unidos después de un ataque que el presidente Donald Trump describió como un ataque de precisión contra la instalación militar y el astillero naval en el puerto de La Habana. El presidente cubano, Miguel Díaz-Canel, dijo que fue un golpe limitado pero totalmente injustificado, que provocó un herido y daños en la infraestructura. Horas después, el canciller Bruno Rodríguez anunció la ruptura y negó que Washington hubiera conversado con Cuba antes, durante o después del ataque. Rodríguez también anunció un plazo para la salida del personal diplomático estadounidense y una manifestación multitudinaria este lunes a las 15:00, hora local. Díaz-Canel dijo que las Fuerzas Armadas Revolucionarias están en completa disposición combativa y que responderán con fuerza a cualquier agresión.",
+    "foto": "Miguel Díaz-Canel",
+    "foto2": "La Habana",
+    "datos": [
+     "Ataque de precisión en La Habana",
+     "Un herido y daños",
+     "Ruptura de relaciones diplomáticas"
+    ],
+    "pantalla": "Cuba rompe relaciones diplomáticas con Estados Unidos"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "CUBA ROMPE CON EU"
+ }
+}

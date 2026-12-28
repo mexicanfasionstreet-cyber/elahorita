@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T20:01:18+00:00",
-  "archivo": "official_portrait_of_secretary_marco_rubio,_january_2025.jpg",
-  "termino": "Marco Rubio"
- },
- {
-  "cuando": "2026-12-24T20:01:19+00:00",
-  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-24T23:01:22+00:00",
   "archivo": "vista_a_la_ciudad_de_uruapan_michoacán_..jpg",
   "termino": "Uruapan"
@@ -153,5 +143,15 @@
   "cuando": "2026-12-28T15:56:03+00:00",
   "archivo": "2021_storming_of_the_united_states_capitol_dsc09402-2_(50814812006).jpg",
   "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-28T20:05:41+00:00",
+  "archivo": "07.07.2025_-_almoço_de_trabalho_com_o_presidente_da_república_de_cuba,_miguel_días-canel.jpg",
+  "termino": "Miguel Díaz-Canel"
+ },
+ {
+  "cuando": "2026-12-28T20:05:41+00:00",
+  "archivo": "1920_centro_asturiano1.jpg",
+  "termino": "La Habana"
  }
 ]

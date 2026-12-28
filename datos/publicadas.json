@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-25T12:01:59-08:00",
-  "origen": "franja-manana",
-  "titulo": "Caen 4 en Culiacán vinculados con Los Mayos",
-  "link": "https://www.reforma.com/caen-4-en-culiacan-vinculados-con-los-mayos/ar3338578",
-  "entidades": [
-   "caen",
-   "culiacan",
-   "mayos"
-  ],
-  "video": "https://youtube.com/shorts/r5Ek4E0ABq0"
- },
- {
   "cuando": "2026-12-25T15:03:05-08:00",
   "origen": "franja-tarde",
   "titulo": "¡Caos en plena Navidad! Potente tormenta paraliza vuelos y deja sin luz a miles de hogares en Estados Unidos.",
@@ -217,5 +205,15 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/q8Da0gic30Q"
+ },
+ {
+  "cuando": "2026-12-28T12:07:16-08:00",
+  "origen": "franja-manana",
+  "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+  "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "cuba"
+  ],
+  "video": "https://youtube.com/shorts/kfcuf8n4SmU"
  }
 ]

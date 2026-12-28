@@ -1,26 +1,4 @@
 {
- "2026-12-21": [
-  {
-   "hora": "05:03",
-   "id": "jC_QmnuuNYw",
-   "titulo": "Ucrania dice que frenó el tráfico ferroviario en el puente de Crimea de Putin"
-  },
-  {
-   "hora": "12:03",
-   "id": "gZm4luQT7Eg",
-   "titulo": "Sheinbaum pide no intervenir militarmente en Cuba y critica el bloqueo energético"
-  },
-  {
-   "hora": "15:02",
-   "id": "ebs1mWVeZac",
-   "titulo": "Ataques de Israel en Gaza dejan siete muertos tras reunión de Eisenkot"
-  },
-  {
-   "hora": "20:02",
-   "id": "or2o_C5udwA",
-   "titulo": "Atacan a Gerardo Arredondo, aspirante del PAN a Salamanca"
-  }
- ],
  "2026-12-22": [
   {
    "hora": "05:17",
@@ -151,6 +129,13 @@
    "hora": "20:02",
    "id": "0cQeljJGoRI",
    "titulo": "Trump no firma la ley que restringe chips a China y China amenaza con represalias"
+  }
+ ],
+ "2026-12-28": [
+  {
+   "hora": "05:02",
+   "id": "-4Y9WDi9rvA",
+   "titulo": "Taiwán responde a Trump por llamar a la isla parte de China"
   }
  ]
 }

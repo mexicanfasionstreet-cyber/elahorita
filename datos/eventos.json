@@ -1,46 +1,4 @@
 {
- "2026-11-24": [
-  {
-   "hora": "05:02",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "12:04",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "15:02",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "20:02",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "20:03",
-   "tipo": "youtube",
-   "texto": "lcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
-  },
-  {
-   "hora": "20:07",
-   "tipo": "voz_respaldo",
-   "texto": "<urlopen error timed out>"
-  },
-  {
-   "hora": "20:08",
-   "tipo": "youtube",
-   "texto": "lcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
-  },
-  {
-   "hora": "20:08",
-   "tipo": "franja_fallida",
-   "texto": "noche"
-  }
- ],
  "2026-11-25": [
   {
    "hora": "05:31",
@@ -144,6 +102,13 @@
   },
   {
    "hora": "20:01",
+   "tipo": "voz_respaldo",
+   "texto": "ElevenLabs 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"p"
+  }
+ ],
+ "2026-12-28": [
+  {
+   "hora": "05:01",
    "tipo": "voz_respaldo",
    "texto": "ElevenLabs 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"p"
   }

@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 158,
+ "segundos_estimados": 58.5,
+ "historias": [
+  {
+   "titulo": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 75.5,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2019_Rudolph_Giuliani%2C_Ex-Prefeito_de_Nova_York_-_48789790128_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Palácio do Planalto",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2019_Rudolph_Giuliani,_Ex-Prefeito_de_Nova_York_-_48789790128_(cropped).jpg",
+    "credito": "Palácio do Planalto (CC BY 2.0), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "2019_Rudolph_Giuliani,_Ex-Prefeito_de_Nova_York_-_48789790128_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Taiwán responde a Trump por llamar a la isla parte de China",
+  "gancho": "Trump dijo que casi todos los chips se hacen en China, y Taiwán le contestó que no.",
+  "gancho_pantalla": "TAIWÁN Y LOS CHIPS",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Taiwán rechaza dichos de Trump sobre China",
+    "texto": "El presidente de Estados Unidos, Donald Trump, llamó a Taiwán parte de China en una publicación en Truth Social. Ahí criticó una nueva ley de control de exportaciones aprobada por el Congreso de EU el domingo, que afectaría chips avanzados y equipo para fabricarlos. Trump dijo que casi todos los chips se hacen en China, Taiwán incluido, y advirtió que la ley podría volver inevitable una invasión china a la isla. La cancillería de Taiwán respondió el lunes que esos dichos erróneos no ayudan a la cooperación tecnológica y de defensa con EU, y afirmó que Taiwán y China son entidades separadas. Taiwán produce cerca del 90 por ciento de los semiconductores más avanzados del mundo. China pidió a EU manejar el tema con cautela y reiteró que es un asunto interno.",
+    "foto": "Taiwán",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Nueva ley de exportaciones de EU",
+     "90% de los chips avanzados",
+     "Taiwán y China, entidades separadas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

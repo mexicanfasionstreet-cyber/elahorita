@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T20:36:17-08:00",
-  "origen": "franja-noche",
-  "titulo": "Sheinbaum desea feliz Navidad y recuerda a mexicanos en EU",
-  "link": "https://www.reforma.com/sheinbaum-desea-feliz-navidad-y-recuerda-a-mexicanos-en-eu/ar3338527",
-  "entidades": [
-   "eu",
-   "navidad",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/MIR-USGbw6o"
- },
- {
   "cuando": "2026-12-25T05:02:54-08:00",
   "origen": "franja-madrugada",
   "titulo": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
@@ -209,5 +197,17 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/0cQeljJGoRI"
+ },
+ {
+  "cuando": "2026-12-28T05:02:12-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+  "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+  "entidades": [
+   "china",
+   "taiwan",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/-4Y9WDi9rvA"
  }
 ]

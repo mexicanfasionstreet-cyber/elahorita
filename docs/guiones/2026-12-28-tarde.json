@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 137,
+ "segundos_estimados": 50.7,
+ "historias": [
+  {
+   "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+   "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+   "seccion": "mundo",
+   "medios": 9,
+   "score": 98.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Alumnos%2C_La_Habana%2C_Cuba_%289419813189%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Rinaldo Wurglitsch from Vienna, Austria",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alumnos,_La_Habana,_Cuba_(9419813189).jpg",
+    "credito": "Rinaldo Wurglitsch from Vienna, Austria (CC BY 2.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "Alumnos,_La_Habana,_Cuba_(9419813189).jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/June_2026_Portrait_of_Donald_J._Trump_by_Daniel_Torok_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:June_2026_Portrait_of_Donald_J._Trump_by_Daniel_Torok_(cropped_2).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "June_2026_Portrait_of_Donald_J._Trump_by_Daniel_Torok_(cropped_2).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "La Habana despierta con explosiones: EE.UU. ataca Cuba de madrugada",
+  "gancho": "En La Habana pensaron que eran truenos, hasta que llegó el olor a quemado.",
+  "gancho_pantalla": "LA HABANA TRAS EL ATAQUE",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Habana confunde ataque con truenos",
+    "texto": "En La Habana, lo primero que pensaron fue en un trueno. Había llovido de noche y las explosiones llegaron desde el otro lado de la bahía, en los astilleros de Casablanca, poco antes de las tres de la mañana. Una joven del centro histórico contó que se sintió fuerte y olor a quemado. En la Avenida del Puerto se juntó gente a pie y en carros, cubanos y algún extranjero, para ver la zona. Manuel Sánchez, que duerme en el portal de la Lonja del Comercio, dijo que se sintieron varias explosiones y que todo el mundo saltó preguntando qué pasaba. Roberto González vio destellos de luces desde lejos y oyó sonidos de cohetes.",
+    "foto": "La Habana",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Poco antes de las tres",
+     "Astilleros de Casablanca",
+     "Ataque de precisión"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima."
+ }
+}

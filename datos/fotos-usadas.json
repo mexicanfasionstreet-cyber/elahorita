@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T23:01:22+00:00",
-  "archivo": "vista_a_la_ciudad_de_uruapan_michoacán_..jpg",
-  "termino": "Uruapan"
- },
- {
-  "cuando": "2026-12-24T23:01:23+00:00",
-  "archivo": "cerro_patamban.jpg",
-  "termino": "Instituto Electoral de Michoacán"
- },
- {
   "cuando": "2026-12-25T04:35:42+00:00",
   "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
   "termino": "Claudia Sheinbaum"
@@ -153,5 +143,15 @@
   "cuando": "2026-12-28T20:05:41+00:00",
   "archivo": "1920_centro_asturiano1.jpg",
   "termino": "La Habana"
+ },
+ {
+  "cuando": "2026-12-28T23:05:46+00:00",
+  "archivo": "alumnos,_la_habana,_cuba_(9419813189).jpg",
+  "termino": "La Habana"
+ },
+ {
+  "cuando": "2026-12-28T23:05:47+00:00",
+  "archivo": "june_2026_portrait_of_donald_j._trump_by_daniel_torok_(cropped_2).jpg",
+  "termino": "Donald Trump"
  }
 ]

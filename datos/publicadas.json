@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-25T15:03:05-08:00",
-  "origen": "franja-tarde",
-  "titulo": "¡Caos en plena Navidad! Potente tormenta paraliza vuelos y deja sin luz a miles de hogares en Estados Unidos.",
-  "link": "https://lopezdoriga.com/internacional/caos-en-plena-navidad-potente-tormenta-paraliza-vuelos-y-deja-sin-luz-a-miles-de-hogares-en-estados-unidos/",
-  "entidades": [
-   "caos",
-   "estados",
-   "navidad",
-   "potente",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/Tfrqb1qwi4g"
- },
- {
   "cuando": "2026-12-25T20:02:22-08:00",
   "origen": "franja-noche",
   "titulo": "Presidenta Sheinbaum alerta por frente frío 14 y segunda tormenta invernal; estos serán los estados afectados",
@@ -215,5 +201,17 @@
    "cuba"
   ],
   "video": "https://youtube.com/shorts/kfcuf8n4SmU"
+ },
+ {
+  "cuando": "2026-12-28T15:07:04-08:00",
+  "origen": "franja-tarde",
+  "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+  "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+  "entidades": [
+   "estados",
+   "habana",
+   "unidos"
+  ],
+  "video": "https://youtube.com/shorts/yY2ZWeK5sh8"
  }
 ]

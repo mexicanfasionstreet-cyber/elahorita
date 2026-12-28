@@ -164,70 +164,10 @@
   "2026-12-27-tarde": "sin respuesta 15:36",
   "2026-12-27-noche": "automatica 20:02",
   "2026-12-28-madrugada": "automatica 05:02",
-  "2026-12-28-manana": "elegiste 12:07"
+  "2026-12-28-manana": "elegiste 12:07",
+  "2026-12-28-tarde": "elegiste 15:07"
  },
  "resumen": "2026-12-27",
  "comandos": 2,
- "intentos": {},
- "pendiente": {
-  "clave": "2026-12-28-tarde",
-  "nombre": "tarde",
-  "lote": "12281501",
-  "motivo": "sensible",
-  "publica_a": "2026-12-28T15:30:50-08:00",
-  "opciones": [
-   {
-    "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
-    "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
-    "score": 98.2,
-    "medios": 9,
-    "peso": 34.5,
-    "seguimiento_de": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Muere Sofía, la joven que estaba embarazada cuando explotó la pirotecnia en un auto en Ciudad de México",
-    "link": "https://elpais.com/mexico/2026-12-28/muere-sofia-la-joven-que-estaba-embarazada-cuando-exploto-la-pirotecnia-en-un-auto-en-ciudad-de-mexico.html",
-    "score": 95.3,
-    "medios": 7,
-    "peso": 30.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   {
-    "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EE.UU. a Cuba",
-    "link": "https://lopezdoriga.com/internacional/consejo-de-seguridad-de-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-ee-uu-a-cuba/",
-    "score": 86.2,
-    "medios": 5,
-    "peso": 17.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ],
-  "sin_respuesta": [
-   {
-    "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
-    "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
-    "score": 98.2,
-    "medios": 9,
-    "peso": 34.5,
-    "seguimiento_de": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   {
-    "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EE.UU. a Cuba",
-    "link": "https://lopezdoriga.com/internacional/consejo-de-seguridad-de-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-ee-uu-a-cuba/",
-    "score": 86.2,
-    "medios": 5,
-    "peso": 17.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  ]
- }
+ "intentos": {}
 }

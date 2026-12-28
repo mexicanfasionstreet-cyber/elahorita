@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 130,
+ "segundos_estimados": 48.1,
+ "historias": [
+  {
+   "titulo": "Trump rechaza firmar controles a chips por riesgo para su relación con China",
+   "link": "https://lopezdoriga.com/internacional/trump-rechaza-firmar-controles-a-chips-por-riesgo-para-su-relacion-con-china/",
+   "seccion": "ciencia",
+   "medios": 5,
+   "score": 78.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/170120-D-PB383-016.jpg/1280px-170120-D-PB383-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released",
+    "pagina": "https://commons.wikimedia.org/wiki/File:170120-D-PB383-016.jpg",
+    "credito": "DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro/Released (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "170120-D-PB383-016.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Coolcaesar",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+    "credito": "Coolcaesar (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Nvidia",
+    "archivo": "2788-2888_San_Tomas_Expwy.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Trump no firma la ley que restringe chips a China y China amenaza con represalias",
+  "gancho": "Trump deja que la ley de chips avance sin su firma, y China ya tiene su lista de represalias.",
+  "notas": [
+   {
+    "kicker": "CIENCIA",
+    "pantalla": "Trump no firma ley de chips y China responde",
+    "texto": "Donald Trump anunció que no firmará la Ley de Modernización de los Controles de Exportación de 2026, que endurece las restricciones sobre chips avanzados. Tampoco la va a vetar: deja que siga adelante, y así puede entrar en vigor sin su firma. Dice que no es necesaria y que perjudica gravemente la relación con China. El proyecto lo respaldaron republicanos y demócratas tras los señalamientos de presunto contrabando de chips de Nvidia hacia China. Pekín advirtió que las restricciones causarían graves trastornos en las cadenas de suministro, y que podría frenar compras de soya, trigo, maíz y cerdo a Estados Unidos.",
+    "foto": "Donald Trump",
+    "foto2": "Nvidia",
+    "datos": [
+     "Ley de 2026 sin firma",
+     "China frenaría soya y maíz",
+     "Señalamientos contra Nvidia"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita; seguimos pendientes de lo que sigue.",
+  "gancho_pantalla": "CHIPS, TRUMP Y CHINA"
+ }
+}

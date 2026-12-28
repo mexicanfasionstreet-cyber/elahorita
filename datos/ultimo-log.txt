@@ -1,3 +1,19 @@
-2026-12-28 14:55 Tijuana · franja pendiente: ninguna
+2026-12-28 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (23.0 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 50
+
+1121 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+302 nuevas, 52509 en 30 dias)
+
+  secciones revisadas con IA: 6 cambio(s)
+  112 historias desde 28 12:00
+    98.2 peso  34.5 · La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a
+    95.3 peso  30.0 · Muere Sofía, la joven que estaba embarazada cuando explotó la pirotecn
+    86.2 peso  17.5 · Consejo de Seguridad de ONU celebrará este martes una sesión sobre ata
+    79.4 peso  28.0 · Murió esposa de Julián Quiñones
+  tema sensible (sexual_menores): se pregunta

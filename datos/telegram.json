@@ -2,38 +2,6 @@
  "offset": 135201084,
  "elegidas": [],
  "lotes": {
-  "12180502": {
-   "n1": {
-    "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
-    "link": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-    "score": 74.2,
-    "medios": 3,
-    "peso": 12.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "Asesinatos por violencia política en México bajan 33.3%; seis estados concentran el 57%",
-    "link": "https://lopezdoriga.com/nacional/asesinatos-por-violencia-politica-en-mexico-bajan-33-3-seis-estados-concentran-el-57/",
-    "score": 66.5,
-    "medios": 1,
-    "peso": 3.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-    "score": 64.5,
-    "medios": 1,
-    "peso": 3.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12220501": {
    "n1": {
     "titulo": "Santiago Baños deja la presidencia del América tras nueve años",
@@ -247,6 +215,43 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12281501": {
+   "n1": {
+    "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+    "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+    "score": 98.2,
+    "medios": 9,
+    "peso": 34.5,
+    "seguimiento_de": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Muere Sofía, la joven que estaba embarazada cuando explotó la pirotecnia en un auto en Ciudad de México",
+    "link": "https://elpais.com/mexico/2026-12-28/muere-sofia-la-joven-que-estaba-embarazada-cuando-exploto-la-pirotecnia-en-un-auto-en-ciudad-de-mexico.html",
+    "score": 95.3,
+    "medios": 7,
+    "peso": 30.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   "n3": {
+    "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EE.UU. a Cuba",
+    "link": "https://lopezdoriga.com/internacional/consejo-de-seguridad-de-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-ee-uu-a-cuba/",
+    "score": 86.2,
+    "medios": 5,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
   }
+ },
+ "ultimo_lote": {
+  "id": "12281501",
+  "cuando": "2026-12-28T15:01:15-08:00",
+  "opciones": 3
  }
 }

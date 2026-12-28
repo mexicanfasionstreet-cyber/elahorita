@@ -1,0 +1,72 @@
+{
+ "origen": "nota_manual",
+ "tema": "estados unidos ataca cuba",
+ "palabras": 180,
+ "segundos_estimados": 66.7,
+ "articulos_leidos": [
+  "https://www.lamarea.com/2026/12/28/eeuu-ataca-cuba/",
+  "https://www.telediario.mx/internacional/estados-unidos-ataca-cuba-en-vivo-hoy-26-diciembre-noticias"
+ ],
+ "historias": [
+  {
+   "titulo": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
+   "link": "https://www.lamarea.com/2026/12/28/eeuu-ataca-cuba/",
+   "seccion": "mundo",
+   "sensible": "",
+   "medios": 87,
+   "score": 0,
+   "region": "mundo",
+   "horas": 4.6,
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "RenaatPeeters",
+    "pagina": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "credito": "RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "DJI_0197_crp_wiki.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2021_storming_of_the_United_States_Capitol_DSC09402-2_%2850814812006%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09402-2_%2850814812006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Tyler Merbler from USA",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09402-2_(50814812006).jpg",
+    "credito": "Tyler Merbler from USA (CC BY 2.0), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "2021_storming_of_the_United_States_Capitol_DSC09402-2_(50814812006).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Estados Unidos ataca Cuba: bombardeo en el puerto de La Habana",
+  "gancho": "Trump ordenó el primer ataque de Estados Unidos contra Cuba desde 1961.",
+  "gancho_pantalla": "ATAQUE DE EU A CUBA",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "EU bombardea el puerto de La Habana",
+    "texto": "Estados Unidos atacó Cuba en la madrugada de este lunes. Donald Trump dijo que fue un ataque de precisión que destruyó una instalación militar y el astillero naval en el puerto de La Habana. Según Trump, el objetivo era eliminar el programa de drones y misiles ofensivos de Cuba. Es el primer ataque estadounidense a la isla desde la fallida invasión de Playa Girón, en 1961. Vecinos de barrios aledaños al astillero dijeron que las bombas sonaron en la madrugada y los despertaron.",
+    "foto": "La Habana",
+    "foto2": "Donald Trump",
+    "datos": [
+     "Primer ataque desde 1961",
+     "Astillero naval en La Habana",
+     "Programa de drones y misiles"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "Tensión entre Cuba y EU en décadas",
+    "texto": "El ataque ocurre en el momento de mayor tensión política entre Cuba y Estados Unidos en décadas. Washington ha presionado con un bloqueo petrolero y sanciones secundarias a empresas que comercian con la isla. El secretario de Estado, Marco Rubio, de origen cubano, habló tras el ataque. El vicepresidente JD Vance estuvo informado de la operación y se reunirá con Trump en Mar-a-Lago. Los demócratas Chuck Schumer y Hakeem Jeffries cuestionaron la falta de sustento para el ataque militar.",
+    "foto": "Marco Rubio",
+    "foto2": "Mar-a-Lago",
+    "datos": [
+     "Bloqueo petrolero y sanciones",
+     "Rubio, de origen cubano",
+     "Demócratas cuestionan el ataque"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Sigue informado."
+ }
+}

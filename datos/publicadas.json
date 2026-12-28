@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-25T05:02:54-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-  "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-  "entidades": [
-   "christmas",
-   "russian",
-   "ukraine"
-  ],
-  "video": "https://youtube.com/shorts/3nswro5pWBE"
- },
- {
   "cuando": "2026-12-25T12:01:59-08:00",
   "origen": "franja-manana",
   "titulo": "Caen 4 en Culiacán vinculados con Los Mayos",
@@ -209,5 +197,25 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/-4Y9WDi9rvA"
+ },
+ {
+  "cuando": "2026-12-28T07:57:55-08:00",
+  "origen": "nota",
+  "titulo": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
+  "link": "https://www.lamarea.com/2026/12/28/eeuu-ataca-cuba/",
+  "entidades": [
+   "afp",
+   "cuba",
+   "donald",
+   "estados",
+   "habana",
+   "hicieron",
+   "manuel",
+   "reuters",
+   "sanchez",
+   "trump",
+   "unidos"
+  ],
+  "video": "https://youtube.com/shorts/q8Da0gic30Q"
  }
 ]

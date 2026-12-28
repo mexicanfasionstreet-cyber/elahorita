@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-24T13:01:26+00:00",
-  "archivo": "2008_summer_olympics_opening_ceremony_-_fireworks.jpg",
-  "termino": "Pekín"
- },
- {
-  "cuando": "2026-12-24T13:01:26+00:00",
-  "archivo": "white_house_north_and_south_sides.jpg",
-  "termino": "Casa Blanca"
- },
- {
-  "cuando": "2026-12-24T13:01:26+00:00",
-  "archivo": "escudo_fgj_cdmx.jpg",
-  "termino": "Fiscalía General de Justicia de la Ciudad de México"
- },
- {
-  "cuando": "2026-12-24T13:01:26+00:00",
-  "archivo": "01.10.2024_-_cerimônia_de_transmissão_do_poder_executivo_federal_(54035839016).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
   "cuando": "2026-12-24T20:01:18+00:00",
   "archivo": "official_portrait_of_secretary_marco_rubio,_january_2025.jpg",
   "termino": "Marco Rubio"
@@ -162,6 +142,16 @@
  {
   "cuando": "2026-12-28T13:01:13+00:00",
   "archivo": "2019_rudolph_giuliani,_ex-prefeito_de_nova_york_-_48789790128_(cropped).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-28T15:56:03+00:00",
+  "archivo": "dji_0197_crp_wiki.jpg",
+  "termino": "La Habana"
+ },
+ {
+  "cuando": "2026-12-28T15:56:03+00:00",
+  "archivo": "2021_storming_of_the_united_states_capitol_dsc09402-2_(50814812006).jpg",
   "termino": "Donald Trump"
  }
 ]

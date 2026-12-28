@@ -1,3 +1,41 @@
-2026-12-28 07:50 Tijuana · franja pendiente: ninguna
-sin novedades
-sin novedades
+2026-12-28 07:55 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "nota_manual",
+  "texto": ""
+ },
+ {
+  "accion": "nota_manual",
+  "texto": "estados unidos ataca cuba"
+ }
+]
+  nota a mano: estados unidos ataca cuba
+  $ estados unidos ataca cuba
+  (130.4 s)
+12/28/estados-unidos-ataca-cuba/
+  material: 2 articulo(s), 975 palabras
+  foto nota 1: La Habana -> RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons
+  foto2 nota 1: Donald Trump -> Tyler Merbler from USA (CC BY 2.0), Wikimedia Commons
+
+--- GUION · 180 palabras ~ 67 s · MUNDO · mundo ---
+TITULO YOUTUBE: Estados Unidos ataca Cuba: bombardeo en el puerto de La Habana
+GANCHO: Trump ordenó el primer ataque de Estados Unidos contra Cuba desde 1961.
+
+[MUNDO] Estados Unidos atacó Cuba en la madrugada de este lunes. Donald Trump dijo que fue un ataque de precisión que destruyó una instalación militar y el astillero naval en el puerto de La Habana. Según Trump, el objetivo era eliminar el programa de drones y misiles ofensivos de Cuba. Es el primer ataque estadounidense a la isla desde la fallida invasión de Playa Girón, en 1961. Vecinos de barrios aledaños al astillero dijeron que las bombas sonaron en la madrugada y los despertaron.
+
+[MUNDO] El ataque ocurre en el momento de mayor tensión política entre Cuba y Estados Unidos en décadas. Washington ha presionado con un bloqueo petrolero y sanciones secundarias a empresas que comercian con la isla. El secretario de Estado, Marco Rubio, de origen cubano, habló tras el ataque. El vicepresidente JD Vance estuvo informado de la operación y se reunirá con Trump en Mar-a-Lago. Los demócratas Chuck Schumer y Hakeem Jeffries cuestionaron la falta de sustento para el ataque militar.
+
+CIERRE: Esto es El Ahorita. Sigue informado.
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-28-0756-nota.json
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-28-0756-nota.mp4
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-28-0756-nota.mp4
+  titulo: Estados Unidos ataca Cuba: bombardeo en el puerto de La Habana
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/q8Da0gic30Q
+
+enviado al chat · https://youtube.com/shorts/q8Da0gic30Q
+

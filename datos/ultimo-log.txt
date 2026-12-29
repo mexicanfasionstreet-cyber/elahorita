@@ -1,3 +1,73 @@
-2026-12-29 11:55 Tijuana · franja pendiente: ninguna
+2026-12-29 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (23.5 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 36
+
+1156 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+546 nuevas, 52428 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  185 historias desde 29 05:00
+    98.7 peso  27.5 · La ONU escenifica el aislamiento internacional de Trump en su ataque a
+    87.3 peso  20.5 · Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque d
+    71.7 peso  10.0 · Rey de España propone a Núñez Feijóo como candidato a la presidencia d
+    66.4 peso   8.0 · Finland's president tells BBC how Putin apologised for downed Russian 
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-manana.json --link https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html --previo  --link https://zetatijuana.com/2026/12/diaz-canel-agradece-a-sheinbaum-el-respaldo-de-mexico-tras-el-ataque-de-eu-contra-la-habana/ --previo  --reserva https://lopezdoriga.com/internacional/rey-espana-propone-nunez-feijoo-candidato-presidencia-gobierno/ --reserva https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss
+  (6.5 s)
+  material nota 1: 0 palabras de https://elpais.com/america/2026-12-29/la-onu-escenifica-el-a
+  material nota 2: 475 palabras de https://zetatijuana.com/2026/12/diaz-canel-agradece-a-sheinb
+aviso: la nota 1 tiene poco material (43 palabras); se quita
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 1 nota(s) · 169 palabras ~ 63 s ---
+
+TITULO YOUTUBE: Díaz-Canel agradece a Sheinbaum el respaldo de México tras ataque de EU a Cuba
+GANCHO: Un ataque de Estados Unidos contra La Habana y una llamada entre dos presidentes: así respondió México.
+
+[POLÍTICA] El presidente de Cuba, Miguel Díaz-Canel, agradeció a Claudia Sheinbaum la solidaridad y el respaldo de México tras el ataque militar que Estados Unidos ejecutó de madrugada contra instalaciones en la bahía de La Habana. Díaz-Canel lo dio a conocer en la red social X, donde dijo que agradeció la solidaridad, el apoyo y el respaldo de México frente a lo que llamó una agresión injustificada. Sheinbaum confirmó por la misma vía que sostuvo esa llamada y otra con el secretario general de la ONU, António Guterres, para respaldar la convocatoria a una reunión urgente del Consejo de Seguridad, solicitada por el Gobierno cubano. Horas antes, en su conferencia matutina, la presidenta había dicho que nada puede resolverse con la fuerza y que todo por la razón, y expresó que su Gobierno espera que se detenga cualquier otra acción militar en la isla.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque d (6 medios)
+  foto nota 1: Miguel Díaz-Canel -> Philippe Antoine from Paris, France (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: Claudia Sheinbaum -> Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-manana.json
+  (11.1 s)
+guion 2026-12-29-manana.json · 169 palabras · proveedor elevenlabs
+
+  gancho     6.40 s  [elevenlabs]  17 palabras con tiempo  Un ataque de Estados Unidos contra La Habana…
+  nota1     52.48 s  [elevenlabs]  143 palabras con tiempo  El presidente de Cuba, Miguel Díaz-Canel, ag…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 62.76 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-29-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-manana.json
+  (84.6 s)
+  diapositiva 00-gancho.png · tomas: principal(6.7)
+  diapositiva 01-nota1.png · tomas: principal(4.8) limpia(4.8) dato(3.0) foto2(4.6) principal(4.6) limpia(4.6) foto2(4.6) principal(4.6) dato(3.0) limpia(4.7) foto2(4.7) principal(4.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 161 estados · 941 cuadros · 62.8 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-29-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-manana-portada.jpg
+duracion: 62.8 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-manana.mp4
+  titulo: Díaz-Canel agradece a Sheinbaum el respaldo de México tras ataque de EU a Cuba
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/tNp2a5ZnR2I
+

@@ -1,10 +1,5 @@
 [
  {
-  "cuando": "2026-12-25T20:01:16+00:00",
-  "archivo": "catedral_de_culiacán.jpg",
-  "termino": "Culiacán"
- },
- {
   "cuando": "2026-12-25T23:01:20+00:00",
   "archivo": "portland_headlight_(cropped).jpg",
   "termino": "Nueva Inglaterra"
@@ -148,5 +143,15 @@
   "cuando": "2026-12-29T13:01:32+00:00",
   "archivo": "julián_quiñones.jpg",
   "termino": "Julián Quiñones"
+ },
+ {
+  "cuando": "2026-12-29T20:01:18+00:00",
+  "archivo": "congreso_pcc_display.jpg",
+  "termino": "Miguel Díaz-Canel"
+ },
+ {
+  "cuando": "2026-12-29T20:01:18+00:00",
+  "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
+  "termino": "Claudia Sheinbaum"
  }
 ]

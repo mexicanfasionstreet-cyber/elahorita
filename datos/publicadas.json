@@ -1,46 +1,5 @@
 [
  {
-  "cuando": "2026-12-26T05:02:49-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Two men die in Christmas Day house fire",
-  "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "christmas",
-   "day",
-   "two"
-  ],
-  "video": "https://youtube.com/shorts/7EShQnekyM0"
- },
- {
-  "cuando": "2026-12-26T05:02:49-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-  "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "boko",
-   "chad",
-   "haram",
-   "niger"
-  ],
-  "video": "https://youtube.com/shorts/7EShQnekyM0"
- },
- {
-  "cuando": "2026-12-26T12:02:16-08:00",
-  "origen": "franja-manana",
-  "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-  "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-  "entidades": [
-   "cease",
-   "christmas",
-   "ends",
-   "fire",
-   "hammers",
-   "kyiv",
-   "russia"
-  ],
-  "video": "https://youtube.com/shorts/wFom9ZswTf0"
- },
- {
   "cuando": "2026-12-26T15:02:25-08:00",
   "origen": "franja-tarde",
   "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
@@ -218,5 +177,20 @@
    "quinones"
   ],
   "video": "https://youtube.com/shorts/Tff1V4k0f0c"
+ },
+ {
+  "cuando": "2026-12-29T12:02:56-08:00",
+  "origen": "franja-manana",
+  "titulo": "Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque de EU contra La Habana",
+  "link": "https://zetatijuana.com/2026/12/diaz-canel-agradece-a-sheinbaum-el-respaldo-de-mexico-tras-el-ataque-de-eu-contra-la-habana/",
+  "entidades": [
+   "canel",
+   "diaz",
+   "eu",
+   "habana",
+   "mexico",
+   "sheinbaum"
+  ],
+  "video": "https://youtube.com/shorts/tNp2a5ZnR2I"
  }
 ]

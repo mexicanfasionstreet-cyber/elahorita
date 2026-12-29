@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 169,
+ "segundos_estimados": 62.6,
+ "historias": [
+  {
+   "titulo": "Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque de EU contra La Habana",
+   "link": "https://zetatijuana.com/2026/12/diaz-canel-agradece-a-sheinbaum-el-respaldo-de-mexico-tras-el-ataque-de-eu-contra-la-habana/",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 87.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Congreso_PCC_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Philippe Antoine from Paris, France",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_PCC_display.jpg",
+    "credito": "Philippe Antoine from Paris, France (CC BY 2.0), Wikimedia Commons",
+    "termino": "Miguel Díaz-Canel",
+    "archivo": "Congreso_PCC_display.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg/1280px-Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bryan Berlin",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg",
+    "credito": "Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_(3x4_close_up_cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Díaz-Canel agradece a Sheinbaum el respaldo de México tras ataque de EU a Cuba",
+  "gancho": "Un ataque de Estados Unidos contra La Habana y una llamada entre dos presidentes: así respondió México.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "El presidente de Cuba, Miguel Díaz-Canel, agradeció a Claudia Sheinbaum la solidaridad y el respaldo de México tras el ataque militar que Estados Unidos ejecutó de madrugada contra instalaciones en la bahía de La Habana. Díaz-Canel lo dio a conocer en la red social X, donde dijo que agradeció la solidaridad, el apoyo y el respaldo de México frente a lo que llamó una agresión injustificada. Sheinbaum confirmó por la misma vía que sostuvo esa llamada y otra con el secretario general de la ONU, António Guterres, para respaldar la convocatoria a una reunión urgente del Consejo de Seguridad, solicitada por el Gobierno cubano. Horas antes, en su conferencia matutina, la presidenta había dicho que nada puede resolverse con la fuerza y que todo por la razón, y expresó que su Gobierno espera que se detenga cualquier otra acción militar en la isla.",
+    "foto": "Miguel Díaz-Canel",
+    "foto2": "Claudia Sheinbaum",
+    "datos": [
+     "Ataque de madrugada en La Habana",
+     "Una persona herida",
+     "Reunión urgente del Consejo de Seguridad"
+    ],
+    "pantalla": "Díaz-Canel agradece a Sheinbaum el respaldo de México"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ATAQUE A CUBA Y RESPUESTA DE MÉXICO"
+ }
+}

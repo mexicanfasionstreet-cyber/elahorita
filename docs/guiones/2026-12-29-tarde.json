@@ -1,0 +1,37 @@
+{
+ "origen": "ia",
+ "palabras": 94,
+ "segundos_estimados": 34.8,
+ "historias": [
+  {
+   "titulo": "Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba",
+   "link": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html",
+   "seccion": "justicia",
+   "medios": 7,
+   "score": 95.0,
+   "sensible": "",
+   "foto": {},
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Investigan 61 cuentas de Polymarket por apuestas antes del ataque a Cuba",
+  "gancho": "Un sargento apostó en Polymarket a que Estados Unidos atacaría Venezuela, y ahora investigan 61 cuentas.",
+  "notas": [
+   {
+    "kicker": "JUSTICIA",
+    "pantalla": "Investigan 61 cuentas de Polymarket",
+    "texto": "Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba. Entre ellas está la del sargento mayor Gannon Ken Van Dyke, que hace un año apostó 34.000 dólares, unos 32.000 euros, a que Washington atacaba Venezuela. Van Dyke había participado en esa operación. Polymarket es uno de los mercados de predicción más populares. No se conocen más detalles del caso ni qué sigue en la investigación.",
+    "foto": "Polymarket",
+    "foto2": "Estados Unidos",
+    "datos": [
+     "61 cuentas investigadas",
+     "34.000 dólares en apuestas",
+     "Apostó a un ataque a Venezuela"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos pendientes.",
+  "gancho_pantalla": "POLYMARKET BAJO LA LUPA"
+ }
+}

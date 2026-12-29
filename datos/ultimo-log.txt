@@ -1,3 +1,73 @@
-2026-12-29 14:55 Tijuana · franja pendiente: ninguna
+2026-12-29 15:00 Tijuana · franja pendiente: tarde
 sin novedades
-sin novedades
+corriendo la franja tarde
+  $ --days 2
+  (20.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 33
+
+1176 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+318 nuevas, 52746 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  114 historias desde 29 12:00
+    95.0 peso  27.0 · Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del
+    75.4 peso  11.0 · El rey de España encarga al conservador Alberto Núñez Feijóo la formac
+    75.1 peso  16.0 · Anthony Davis se dirige a los Warriors y Draymond Green a Wizards en c
+    69.3 peso  11.5 · Cumple Pablo Lyle condena penal en Florida
+  $ --franja tarde --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-tarde.json --link https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html --previo  --reserva https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno --reserva https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmFNZmxMUGd6dE1xaGl3SmdYTXNVZlZ3QS1RNzlrOXRZYi1QOFFEMU5ETU1iNXJaN003WG9xX2NUQ0hFWWJFVWNmUmxxNGNuMW9jOFBCSk1ib0xISHBuSXVKLVp2RUI0WlJSUm1fRmFXTnA2eW5OU3hibTJnQk5qYVBmQUV1ZFdCVFZoTXFFM1FIUQ?oc=5
+  (10.5 s)
+  material nota 1: 0 palabras de https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-po
+aviso: la nota 1 tiene poco material (37 palabras); se quita
+  material nota 1: 0 palabras de https://www.france24.com/es/europa/20261229-el-rey-de-espa%C
+  material nota 1: 0 palabras de https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmFNZmx
+aviso: ninguna historia tiene material; el guion saldra con lo justo
+--- GUION (ia) · 1 nota(s) · 94 palabras ~ 35 s ---
+
+TITULO YOUTUBE: Investigan 61 cuentas de Polymarket por apuestas antes del ataque a Cuba
+GANCHO: Un sargento apostó en Polymarket a que Estados Unidos atacaría Venezuela, y ahora investigan 61 cuentas.
+
+[JUSTICIA] Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba. Entre ellas está la del sargento mayor Gannon Ken Van Dyke, que hace un año apostó 34.000 dólares, unos 32.000 euros, a que Washington atacaba Venezuela. Van Dyke había participado en esa operación. Polymarket es uno de los mercados de predicción más populares. No se conocen más detalles del caso ni qué sigue en la investigación.
+
+CIERRE: Esto es El Ahorita, seguimos pendientes.
+
+  fuente: Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del (7 medios)
+  foto nota 1: sin foto libre nueva para 'Polymarket'
+  foto2 nota 1: sin foto libre nueva para 'Estados Unidos'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-tarde.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-tarde.json
+  (8.8 s)
+guion 2026-12-29-tarde.json · 94 palabras · proveedor elevenlabs
+
+  gancho     7.52 s  [elevenlabs]  16 palabras con tiempo  Un sargento apostó en Polymarket a que Estad…
+  nota1     28.64 s  [elevenlabs]  72 palabras con tiempo  Investigan 61 cuentas de Polymarket por apue…
+  cierre     3.04 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita, seguimos pendientes.…
+
+total voz: 40.04 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-29-tarde/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-tarde.json
+  (45.5 s)
+  diapositiva 00-gancho.png · tomas: principal(7.8)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) principal(3.3) principal(3.3) dato(3.0) principal(1.9) dato(3.0) principal(4.6) principal(4.6)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 89 estados · 601 cuadros · 40.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-29-tarde/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-tarde.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-tarde-portada.jpg
+duracion: 40.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-tarde.mp4
+  titulo: Investigan 61 cuentas de Polymarket por apuestas antes del ataque a Cuba
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/RkY6tlTWhCc
+

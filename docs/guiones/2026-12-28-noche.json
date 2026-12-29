@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 188,
+ "segundos_estimados": 69.6,
+ "historias": [
+  {
+   "titulo": "México, Brasil y Canadá expresan preocupación por ataques de EE.UU. contra Cuba y piden evitar nueva ofensiva",
+   "link": "https://lopezdoriga.com/nacional/mexico-brasil-y-canada-expresan-preocupacion-por-ataques-de-eu-contra-cuba-y-piden-evitar-nueva-ofensiva/",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 90.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Satellite_image_of_Cuba_in_November_2001.jpg/1280px-Satellite_image_of_Cuba_in_November_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Cuba_in_November_2001.jpg",
+    "credito": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC (Public domain), Wikimedia Commons",
+    "archivo": "Satellite_image_of_Cuba_in_November_2001.jpg",
+    "termino": "Cuba"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "México, Brasil y Canadá piden frenar ataques de EU contra Cuba",
+  "gancho": "Tres gobiernos se pronunciaron juntos por lo que pasa en Cuba y pidieron que no haya más acciones armadas.",
+  "notas": [
+   {
+    "kicker": "POLÍTICA",
+    "texto": "México, Brasil y Canadá expresaron su preocupación por la situación en Cuba después de los ataques militares de Estados Unidos del 28 de diciembre de 2026. En un pronunciamiento conjunto llamaron a evitar nuevas acciones armadas y a privilegiar la vía diplomática. Los tres países reiteraron la importancia de respetar la Carta de las Naciones Unidas, en particular el artículo 2, que obliga a los Estados a abstenerse de la amenaza o el uso de la fuerza contra la integridad territorial de cualquier nación. También subrayaron que se debe respetar la soberanía, la integridad territorial y el derecho de Cuba a decidir su propio futuro, sin injerencias externas. Pidieron moderación y desescalada para abrir espacios al diálogo, y señalaron que proteger a la población civil y la infraestructura civil debe ser prioridad, igual que garantizar el acceso a la asistencia humanitaria. Los gobiernos expresaron su solidaridad con la población de la isla y su disposición a brindar asistencia humanitaria urgente.",
+    "foto": "Cuba",
+    "foto2": "Palacio Nacional",
+    "datos": [
+     "Ataques de EU el 28 de diciembre",
+     "Carta de la ONU, artículo 2",
+     "Piden asistencia humanitaria urgente"
+    ],
+    "pantalla": "México, Brasil y Canadá llaman al diálogo por Cuba"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "TRES PAÍSES POR CUBA"
+ }
+}

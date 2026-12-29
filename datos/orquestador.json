@@ -165,7 +165,8 @@
   "2026-12-27-noche": "automatica 20:02",
   "2026-12-28-madrugada": "automatica 05:02",
   "2026-12-28-manana": "elegiste 12:07",
-  "2026-12-28-tarde": "elegiste 15:07"
+  "2026-12-28-tarde": "elegiste 15:07",
+  "2026-12-28-noche": "automatica 20:03"
  },
  "resumen": "2026-12-27",
  "comandos": 2,

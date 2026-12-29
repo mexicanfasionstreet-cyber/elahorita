@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 105,
+ "segundos_estimados": 38.9,
+ "historias": [
+  {
+   "titulo": "Muere Ana Gabriela Esparza, esposa del futbolista Julián Quiñones",
+   "link": "https://lopezdoriga.com/deportes/muere-ana-gabriela-esparza-esposa-del-futbolista-julian-quinones/",
+   "seccion": "deportes",
+   "medios": 10,
+   "score": 87.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Juli%C3%A1n_Qui%C3%B1ones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Agencia de Noticias ANDES",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Juli%C3%A1n_Qui%C3%B1ones.jpg",
+    "credito": "Agencia de Noticias ANDES (CC BY-SA 2.0), Wikimedia Commons",
+    "archivo": "Julián_Quiñones.jpg",
+    "termino": "Julián Quiñones"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Ana Gabriela Esparza, esposa de Julián Quiñones",
+  "gancho": "El futbol mexicano está de luto y las condolencias no se hicieron esperar.",
+  "notas": [
+   {
+    "kicker": "DEPORTES",
+    "pantalla": "Muere la esposa de Julián Quiñones",
+    "texto": "Este lunes se dio a conocer la muerte de Ana Gabriela Esparza Flores, esposa del futbolista Julián Quiñones. El Al-Qadsiah de Arabia Saudí y la Federación Mexicana de Fútbol enviaron sus condolencias al mundialista. La Federación dijo que se une a la pena que embarga a Quiñones y a toda su familia. Hasta el momento se desconoce la causa del fallecimiento. Esparza Flores estudió la licenciatura en Comunicación y trabajó como modelo e influencer. En redes sociales compartía contenido sobre estilo de vida, ejercicio y moda.",
+    "foto": "Julián Quiñones",
+    "foto2": "Federación Mexicana de Fútbol",
+    "datos": [
+     "Condolencias del Al-Qadsiah",
+     "Se desconoce la causa",
+     "Modelo e influencer"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, seguimos informando.",
+  "gancho_pantalla": "LUTO EN EL FUTBOL"
+ }
+}

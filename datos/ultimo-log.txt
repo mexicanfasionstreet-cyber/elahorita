@@ -1,3 +1,74 @@
-2026-12-29 04:55 Tijuana · franja pendiente: ninguna
+2026-12-29 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (22.5 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 39
+  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
+  ! France24 Espanol: HTTPError: HTTP Error 403: Forbidden
+  ! Diario de Juarez: HTTPError: HTTP Error 429: Too Many Requests
+
+1060 noticias · 39/42 fuentes · 3 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+486 nuevas, 51882 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  210 historias desde 28 20:00
+    87.6 peso  39.5 · Muere Ana Gabriela Esparza, esposa del futbolista Julián Quiñones
+    87.3 peso  22.5 · What Trump Wants in Cuba
+    66.5 peso  14.0 · Asesinan a tiros a "El Brujo Unicornio Negro" junto a su esposa en Cat
+    65.6 peso   9.0 · El ataque de Estados Unidos abre una etapa de incertidumbre en el régi
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-madrugada.json --link https://lopezdoriga.com/deportes/muere-ana-gabriela-esparza-esposa-del-futbolista-julian-quinones/ --previo  --link https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html --previo  --reserva https://news.google.com/rss/articles/CBMi5wFBVV95cUxORzJrVVZZbm13MW1rNk9BSHRQZG16dmh4VVVPUHhTdGRmaVFXVzh3azUxTnpvQ1NNbTdnN1ZEczNBQ2kwVTMwaWJQZERKck1GTkFwRS1yRHROdUZIVnlkZm9iZGZfREQxWDdsSHIwNzhSQ2tVMFBkUU5JU1hiR0dqVmRSMjBtMzNRdU9TMHpwS2xpenIybEd6WUpid3FSdTRKal9SQ0lHdnNxSHFXRXdMckN5dEljdURReWZqLVo4eWtKa051aWdCZEZpem9TOUctT01UR1Q1ZXJVdjNPOTBTZVhnR19NMVnSAfsBQVVfeXFMTkMwU3ZkWlg3d2FZWlQwc19lbHBIajBJUFNCNjEtc0ZjaEx3Q2RHQ2JBcVp2WnZxVWxLeVhtX28wVDV2MnZMcG9hUUktdzlFQTd3Z0JqQTdrT1UtUXNIQTlpdHJFZXFBeWRDMlYzcjR1WUtBOTBUV3k1VGJJaTZBbkt3aFdITlpwa2t3bFdfcDhHSjdjQTZwUnU4bDVIazhHR0dYRGQyXzhFa21BMXh4WHBWT0FLWHNFZWpRNUFscWE0UnhxbFRsMEZCanNqdXFMSGZOdzdyTXZNUWg3aVh4Uk00WmdLZzFGS1Y3eHViSVN5TURVSWtXSWc3b0E?oc=5 --reserva https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html
+  (8.8 s)
+  material nota 1: 108 palabras de https://lopezdoriga.com/deportes/muere-ana-gabriela-esparza-
+  material nota 2: 0 palabras de https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-tru
+aviso: la nota 2 tiene poco material (16 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 105 palabras ~ 39 s ---
+
+TITULO YOUTUBE: Muere Ana Gabriela Esparza, esposa de Julián Quiñones
+GANCHO: El futbol mexicano está de luto y las condolencias no se hicieron esperar.
+
+[DEPORTES] Este lunes se dio a conocer la muerte de Ana Gabriela Esparza Flores, esposa del futbolista Julián Quiñones. El Al-Qadsiah de Arabia Saudí y la Federación Mexicana de Fútbol enviaron sus condolencias al mundialista. La Federación dijo que se une a la pena que embarga a Quiñones y a toda su familia. Hasta el momento se desconoce la causa del fallecimiento. Esparza Flores estudió la licenciatura en Comunicación y trabajó como modelo e influencer. En redes sociales compartía contenido sobre estilo de vida, ejercicio y moda.
+
+CIERRE: Esto es El Ahorita, seguimos informando.
+
+  fuente: Muere Ana Gabriela Esparza, esposa del futbolista Julián Quiñones (10 medios)
+  foto nota 1: Julián Quiñones -> Agencia de Noticias ANDES (CC BY-SA 2.0), Wikimedia Commons
+  foto2 nota 1: sin foto libre nueva para 'Federación Mexicana de Fútbol'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-madrugada.json
+  (10.1 s)
+guion 2026-12-29-madrugada.json · 105 palabras · proveedor elevenlabs
+
+  gancho     4.88 s  [elevenlabs]  13 palabras con tiempo  El futbol mexicano está de luto y las condol…
+  nota1     32.40 s  [elevenlabs]  86 palabras con tiempo  Este lunes se dio a conocer la muerte de Ana…
+  cierre     3.12 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita, seguimos informando.…
+
+total voz: 41.24 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-29-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-29-madrugada.json
+  (43.2 s)
+  diapositiva 00-gancho.png · tomas: principal(5.2)
+  diapositiva 01-nota1.png · tomas: principal(3.7) limpia(3.7) principal(3.7) dato(3.0) limpia(2.6) principal(2.6) dato(3.0) limpia(4.1) dato(3.0) principal(3.3)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 10 tomas
+  video cierre: 1 tomas
+subtitulos: 100 estados · 619 cuadros · 41.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-29-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-madrugada-portada.jpg
+duracion: 41.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-29-madrugada.mp4
+  titulo: Muere Ana Gabriela Esparza, esposa de Julián Quiñones
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/Tff1V4k0f0c
+

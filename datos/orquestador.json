@@ -174,5 +174,66 @@
  },
  "resumen": "2026-12-29",
  "comandos": 2,
- "intentos": {}
+ "intentos": {},
+ "pendiente": {
+  "clave": "2026-12-30-madrugada",
+  "nombre": "madrugada",
+  "lote": "12300501",
+  "motivo": "sensible",
+  "publica_a": "2026-12-30T05:30:50-08:00",
+  "opciones": [
+   {
+    "titulo": "Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las luchas indígenas en Chiapas",
+    "link": "https://elpais.com/mexico/2026-12-30/muere-a-los-86-anos-felipe-arizmendi-el-cardenal-que-reivindico-las-luchas-indigenas-en-chiapas.html",
+    "score": 78.9,
+    "medios": 6,
+    "peso": 23.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+    "link": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
+    "score": 74.7,
+    "medios": 4,
+    "peso": 17.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   },
+   {
+    "titulo": "México gestiona con Rusia y Ucrania la localización y retorno de connacionales afectados por la guerra",
+    "link": "https://lopezdoriga.com/nacional/mexico-gestiona-con-rusia-y-ucrania-la-localizacion-y-retorno-de-connacionales-afectados-por-la-guerra/",
+    "score": 70.7,
+    "medios": 4,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ],
+  "sin_respuesta": [
+   {
+    "titulo": "Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las luchas indígenas en Chiapas",
+    "link": "https://elpais.com/mexico/2026-12-30/muere-a-los-86-anos-felipe-arizmendi-el-cardenal-que-reivindico-las-luchas-indigenas-en-chiapas.html",
+    "score": 78.9,
+    "medios": 6,
+    "peso": 23.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   {
+    "titulo": "México gestiona con Rusia y Ucrania la localización y retorno de connacionales afectados por la guerra",
+    "link": "https://lopezdoriga.com/nacional/mexico-gestiona-con-rusia-y-ucrania-la-localizacion-y-retorno-de-connacionales-afectados-por-la-guerra/",
+    "score": 70.7,
+    "medios": 4,
+    "peso": 12.5,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   }
+  ]
+ }
 }

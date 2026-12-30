@@ -1,30 +1,5 @@
 [
  {
-  "cuando": "2026-12-25T23:01:20+00:00",
-  "archivo": "portland_headlight_(cropped).jpg",
-  "termino": "Nueva Inglaterra"
- },
- {
-  "cuando": "2026-12-25T23:01:20+00:00",
-  "archivo": "detroit_metropolitan_airport_aerial_-_november_2015_(45764509704).jpg",
-  "termino": "Aeropuerto Internacional de Detroit"
- },
- {
-  "cuando": "2026-12-26T04:01:05+00:00",
-  "archivo": "claudia_sheinbaum_(2025)_(cropped).jpg",
-  "termino": "Claudia Sheinbaum"
- },
- {
-  "cuando": "2026-12-26T04:01:05+00:00",
-  "archivo": "snowy_landscape_at_lake_arareco_in_the_tarahumara_mountains_(chihuahua,_mexico).jpg",
-  "termino": "Chihuahua"
- },
- {
-  "cuando": "2026-12-26T04:01:05+00:00",
-  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
-  "termino": "Ciudad de México"
- },
- {
   "cuando": "2026-12-26T13:01:24+00:00",
   "archivo": "lincoln-brayfordpool.jpg",
   "termino": "Lincolnshire"
@@ -153,5 +128,15 @@
   "cuando": "2026-12-29T20:01:18+00:00",
   "archivo": "claudia_sheinbaum_argentina_v_spain_19_july_2026-281_(3x4_close_up_cropped).jpg",
   "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-30T04:01:20+00:00",
+  "archivo": "4118-nyc-columbus_circle.jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-30T04:01:20+00:00",
+  "archivo": "mar-a-lago,_palm_beach._fl,_us.jpg",
+  "termino": "Mar-a-Lago"
  }
 ]

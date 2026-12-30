@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 167,
+ "segundos_estimados": 61.9,
+ "historias": [
+  {
+   "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
+   "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 92.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/4118-NYC-Columbus_Circle.JPG/1280px-4118-NYC-Columbus_Circle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Ingfbruno",
+    "pagina": "https://commons.wikimedia.org/wiki/File:4118-NYC-Columbus_Circle.JPG",
+    "credito": "Ingfbruno (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "4118-NYC-Columbus_Circle.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Jud McCranie",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+    "credito": "Jud McCranie (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Mar-a-Lago",
+    "archivo": "Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Trump defiende el ataque a Cuba ante la ultraderecha en Mar-a-Lago",
+  "gancho": "Trump presume el ataque a Cuba frente a sus aliados, mientras el Congreso se le voltea.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Día y medio después de lanzar un ataque contra Cuba, Donald Trump se reunió en Mar-a-Lago con representantes de la ultraderecha latinoamericana. Fue en la cena del llamado Escudo de las Américas, un club que él creó para la lucha contra el narcotráfico y la seguridad de la región. Ahí defendió el bombardeo sobre la isla y volvió a amenazar a La Habana: \"Haremos todo lo que sea necesario\". También presumió sus maniobras para controlar el hemisferio: \"Tenemos Groenlandia, tenemos Venezuela\". La cena, convocada semanas antes del ataque, quedó deslucida: solo seis de los 14 integrantes de la alianza acompañaron a Trump, entre ellos Nayib Bukele y Javier Milei. Brasil y México no están en el grupo. El republicano llega a esto con su partido sin el control del Congreso, que inicia con mayoría demócrata y planea medidas contra su decisión unilateral.",
+    "foto": "Donald Trump",
+    "foto2": "Mar-a-Lago",
+    "datos": [
+     "Ataque a Cuba hace día y medio",
+     "Solo 6 de 14 aliados asistieron",
+     "Bukele y Milei, a su lado"
+    ],
+    "pantalla": "Trump defiende ataque a Cuba ante aliados"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "TRUMP Y EL ESCUDO DE LAS AMÉRICAS"
+ }
+}

@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-26T15:02:25-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
-  "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-  "entidades": [
-   "rusia",
-   "ucrania"
-  ],
-  "video": "https://youtube.com/shorts/SjEPLWiGgrs"
- },
- {
   "cuando": "2026-12-26T20:03:22-08:00",
   "origen": "franja-noche",
   "titulo": "Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, del PVEM",
@@ -206,5 +195,16 @@
    "unidos"
   ],
   "video": "https://youtube.com/shorts/RkY6tlTWhCc"
+ },
+ {
+  "cuando": "2026-12-29T20:02:52-08:00",
+  "origen": "franja-noche",
+  "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
+  "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+  "entidades": [
+   "cuba",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/ezzGtpgQ-6s"
  }
 ]

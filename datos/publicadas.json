@@ -1,31 +1,5 @@
 [
  {
-  "cuando": "2026-12-27T05:37:29-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
-  "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "funeral",
-   "hezbollah",
-   "israeli"
-  ],
-  "video": "https://youtube.com/shorts/c1Y9wHqTdT0"
- },
- {
-  "cuando": "2026-12-27T05:37:29-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Cuba se prepara ante “peligro latente de agresión” de Estados Unidos, afirma Díaz-Canel",
-  "link": "https://lopezdoriga.com/internacional/cuba-se-prepara-ante-peligro-latente-de-agresion-de-estados-unidos-afirma-diaz-canel/",
-  "entidades": [
-   "canel",
-   "cuba",
-   "diaz",
-   "estados",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/c1Y9wHqTdT0"
- },
- {
   "cuando": "2026-12-27T12:02:33-08:00",
   "origen": "franja-manana",
   "titulo": "México rechaza amenaza de intervención militar en Cuba y exhorta al diálogo",
@@ -204,5 +178,31 @@
    "ucrania"
   ],
   "video": "https://youtube.com/shorts/oBHbRn_SMbw"
+ },
+ {
+  "cuando": "2026-12-30T12:02:28-08:00",
+  "origen": "franja-manana",
+  "titulo": "Alejandra Frausto deja Turismo de CDMX: ‘Se va a otro encargo de la 4T’, dice Brugada",
+  "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/30/alejandra-frausto-deja-turismo-de-cdmx-se-va-a-otro-encargo-de-la-4t-dice-brugada/",
+  "entidades": [
+   "alejandra",
+   "brugada",
+   "cdmx",
+   "frausto",
+   "turismo"
+  ],
+  "video": "https://youtube.com/shorts/WQ-7rnApwm8"
+ },
+ {
+  "cuando": "2026-12-30T12:02:28-08:00",
+  "origen": "franja-manana",
+  "titulo": "México busca rescindir los contratos militares de los reclutados a la guerra en Rusia y Ucrania",
+  "link": "https://elpais.com/mexico/2026-12-30/mexico-busca-rescindir-los-contratos-militares-de-los-reclutados-a-la-guerra-en-rusia-y-ucrania.html",
+  "entidades": [
+   "mexico",
+   "rusia",
+   "ucrania"
+  ],
+  "video": "https://youtube.com/shorts/WQ-7rnApwm8"
  }
 ]

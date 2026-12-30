@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 166,
+ "segundos_estimados": 61.5,
+ "historias": [
+  {
+   "titulo": "Alejandra Frausto deja Turismo de CDMX: ‘Se va a otro encargo de la 4T’, dice Brugada",
+   "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/30/alejandra-frausto-deja-turismo-de-cdmx-se-va-a-otro-encargo-de-la-4t-dice-brugada/",
+   "seccion": "politica",
+   "medios": 6,
+   "score": 84.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/MX_JO_INSTALACI%C3%93N_DEL_COMIT%C3%89_DE_LA_CDMX_PARA_EL_MUNDIAL_DE_LA_FIFA_2026_%2854093445890%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "Secretaría de Cultura de la Ciudad de México from México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MX_JO_INSTALACI%C3%93N_DEL_COMIT%C3%89_DE_LA_CDMX_PARA_EL_MUNDIAL_DE_LA_FIFA_2026_(54093445890)_(cropped).jpg",
+    "credito": "Secretaría de Cultura de la Ciudad de México from México (CC BY 2.0), Wikimedia Commons",
+    "termino": "Alejandra Frausto",
+    "archivo": "MX_JO_INSTALACIÓN_DEL_COMITÉ_DE_LA_CDMX_PARA_EL_MUNDIAL_DE_LA_FIFA_2026_(54093445890)_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Clara_Brugada_Molina_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "Agencia Digital de Innovación Pública",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clara_Brugada_Molina_(cropped).jpg",
+    "credito": "Agencia Digital de Innovación Pública (CC BY 4.0), Wikimedia Commons",
+    "termino": "Clara Brugada",
+    "archivo": "Clara_Brugada_Molina_(cropped).jpg"
+   }
+  },
+  {
+   "titulo": "México busca rescindir los contratos militares de los reclutados a la guerra en Rusia y Ucrania",
+   "link": "https://elpais.com/mexico/2026-12-30/mexico-busca-rescindir-los-contratos-militares-de-los-reclutados-a-la-guerra-en-rusia-y-ucrania.html",
+   "seccion": "mundo",
+   "medios": 3,
+   "score": 76.0,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg/1280px-18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Ricardo Stuckert/PR",
+    "pagina": "https://commons.wikimedia.org/wiki/File:18.04.2026_-_Almo%C3%A7o_oferecido_pelo_Presidente_da_Rep%C3%BAblica_da_Col%C3%B4mbia_-_55215500425.jpg",
+    "credito": "Ricardo Stuckert/PR (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "18.04.2026_-_Almoço_oferecido_pelo_Presidente_da_República_da_Colômbia_-_55215500425.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Alejandra Frausto deja Turismo de CDMX y se va a la SRE",
+  "gancho": "Frausto deja Turismo de la capital y ya tiene nuevo encargo en el gobierno federal.",
+  "notas": [
+   {
+    "kicker": "POLITICA",
+    "pantalla": "Frausto renuncia a Turismo de CDMX",
+    "texto": "Alejandra Frausto presentó su renuncia a la Secretaría de Turismo de la Ciudad de México este miércoles 30 de diciembre. Clara Brugada, jefa de Gobierno, lo anunció en un video en redes: se va a otro encargo importante de la cuarta transformación. La mandataria agradeció su trabajo, su talento y su compromiso en el gobierno capitalino.",
+    "foto": "Alejandra Frausto",
+    "foto2": "Clara Brugada",
+    "datos": [
+     "Renuncia el 30 de diciembre",
+     "Nuevo cargo en la SRE",
+     "Instituto de Mexicanos en el Exterior"
+    ]
+   },
+   {
+    "kicker": "MUNDO",
+    "pantalla": "México pide cancelar contratos militares en Rusia y Ucrania",
+    "texto": "La Secretaría de Relaciones Exteriores informó que mantiene gestiones con Rusia y Ucrania para localizar y traer de vuelta a mexicanos que combaten en esa guerra. La estrategia, a petición de la presidenta Claudia Sheinbaum, incluye negociar la terminación anticipada de sus contratos militares y apoyos económicos para su regreso. La cancillería reconoce limitaciones: no tiene un censo y depende de Moscú y Kiev para revisar los contratos. El gobierno ha reconocido alrededor de 80 casos de mexicanos incorporados a las fuerzas armadas de ambos países.",
+    "foto": "Secretaría de Relaciones Exteriores",
+    "foto2": "Claudia Sheinbaum",
+    "datos": [
+     "80 casos reconocidos",
+     "Sin censo de reclutados",
+     "Piden terminar contratos"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "FRAUSTO SALE DE TURISMO CDMX"
+ }
+}

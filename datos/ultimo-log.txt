@@ -1,19 +1,4 @@
-2026-12-30 05:00 Tijuana · franja pendiente: madrugada
+2026-12-30 05:06 Tijuana · franja pendiente: ninguna
 sin novedades
-corriendo la franja madrugada
-  $ --days 2
-  (24.6 s)
-radar · 42 fuentes · ventana 2 dias
-enlaces de Google News resueltos: 34
-
-1201 noticias · 42/42 fuentes · 0 errores
-datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
-archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+522 nuevas, 52216 en 30 dias)
-
-  secciones revisadas con IA: 4 cambio(s)
-  227 historias desde 29 20:00
-    78.9 peso  23.5 · Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las l
-    74.7 peso  17.5 · Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilega
-    70.7 peso  12.5 · México gestiona con Rusia y Ucrania la localización y retorno de conna
-    66.8 peso   5.0 · Reduce Gobierno del Edomex 34 % homicidios dolosos en 15 municipios co
-  tema sensible (sexual_menores): se pregunta
+  esperando tu eleccion para madrugada hasta 05:30
+sin novedades

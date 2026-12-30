@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-26T13:01:24+00:00",
-  "archivo": "lincoln-brayfordpool.jpg",
-  "termino": "Lincolnshire"
- },
- {
-  "cuando": "2026-12-26T13:01:25+00:00",
-  "archivo": "militaire_nigériens_contre_boko_haram,_mars_2015..jpg",
-  "termino": "Boko Haram"
- },
- {
-  "cuando": "2026-12-26T13:01:26+00:00",
-  "archivo": "lieutenant_colonel_d._a._priyantha_dissanayake_in_chad_2012.jpg",
-  "termino": "Chad"
- },
- {
   "cuando": "2026-12-26T20:01:20+00:00",
   "archivo": "80-391-9007_kyiv_st.michael's_golden-domed_monastery_rb_18_(cropped).jpg",
   "termino": "Kiev"
@@ -138,5 +123,20 @@
   "cuando": "2026-12-30T04:01:20+00:00",
   "archivo": "mar-a-lago,_palm_beach._fl,_us.jpg",
   "termino": "Mar-a-Lago"
+ },
+ {
+  "cuando": "2026-12-30T13:31:16+00:00",
+  "archivo": "felipe_arizmendi_esquivel_2016.jpg",
+  "termino": "Felipe Arizmendi"
+ },
+ {
+  "cuando": "2026-12-30T13:31:16+00:00",
+  "archivo": "san_cristóbal_de_las_casas_18.jpg",
+  "termino": "San Cristóbal de las Casas"
+ },
+ {
+  "cuando": "2026-12-30T13:31:16+00:00",
+  "archivo": "01.10.2024_-_cerimônia_de_transmissão_do_poder_executivo_federal_(54035839016).jpg",
+  "termino": "Claudia Sheinbaum"
  }
 ]

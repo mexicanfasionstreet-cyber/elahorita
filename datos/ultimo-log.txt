@@ -1,4 +1,61 @@
-2026-12-30 05:25 Tijuana · franja pendiente: ninguna
+2026-12-30 05:31 Tijuana · franja pendiente: ninguna
 sin novedades
-  esperando tu eleccion para madrugada hasta 05:30
-sin novedades
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-madrugada.json --link https://elpais.com/mexico/2026-12-30/muere-a-los-86-anos-felipe-arizmendi-el-cardenal-que-reivindico-las-luchas-indigenas-en-chiapas.html --previo  --link https://lopezdoriga.com/nacional/mexico-gestiona-con-rusia-y-ucrania-la-localizacion-y-retorno-de-connacionales-afectados-por-la-guerra/ --previo 
+  (5.4 s)
+(s) · 186 palabras ~ 69 s ---
+
+TITULO YOUTUBE: Muere Felipe Arizmendi, obispo que defendió a los indígenas en Chiapas
+GANCHO: El obispo que hizo que la Iglesia hablara en lenguas indígenas murió a los 86 años.
+
+[CULTURA] Felipe Arizmendi, obispo emérito de San Cristóbal de las Casas, murió a los 86 años tras una convalecencia por complicaciones respiratorias. La Conferencia del Episcopado Mexicano confirmó el fallecimiento. En el año 2000 recibió la encomienda de suceder a Samuel Ruiz al frente de la diócesis, un obispado que fue interlocutor con las comunidades tzeltales, tzotziles y nahuas. Su persistencia logró que el Vaticano permitiera la ordenación de diáconos indígenas y la incorporación de lenguas originarias a las celebraciones litúrgicas.
+
+[POLÍTICA] La Secretaría de Relaciones Exteriores informó que México mantiene gestiones diplomáticas con Rusia y Ucrania para localizar, proteger y facilitar el retorno de mexicanos afectados por el conflicto armado. Por instrucciones de la presidenta Claudia Sheinbaum, el titular de la SRE, Roberto Velasco Álvarez, se reunió a principios de diciembre con los embajadores de ambos países. México ha enviado notas diplomáticas para pedir información sobre los connacionales y, cuando los interesados lo solicitan, gestionar la terminación anticipada de sus contratos militares.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las l (6 medios)
+  fuente: México gestiona con Rusia y Ucrania la localización y retorno de conna (4 medios)
+  foto nota 1: Felipe Arizmendi -> Agenzia Fides (CC BY 4.0), Wikimedia Commons
+  foto2 nota 1: San Cristóbal de las Casas -> Odysseus79 (Public domain), Wikimedia Commons
+  foto nota 2: Claudia Sheinbaum -> Lula Oficial (CC BY-SA 2.0), Wikimedia Commons
+  foto2 nota 2: sin foto libre nueva para 'Secretaría de Relaciones Exteriores'
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-madrugada.json
+  (16.1 s)
+guion 2026-12-30-madrugada.json · 186 palabras · proveedor elevenlabs
+
+  gancho     5.60 s  [elevenlabs]  16 palabras con tiempo  El obispo que hizo que la Iglesia hablara en…
+  nota1     33.36 s  [elevenlabs]  80 palabras con tiempo  Felipe Arizmendi, obispo emérito de San Cris…
+  nota2     35.20 s  [elevenlabs]  81 palabras con tiempo  La Secretaría de Relaciones Exteriores infor…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 78.32 s (4 segmentos)
+aviso: pasa de 78 s; conviene recortar el guion
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-30-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-madrugada.json
+  (89.2 s)
+  diapositiva 00-gancho.png · tomas: principal(5.9)
+  diapositiva 01-nota1.png · tomas: principal(4.5) dato(3.0) limpia(3.1) foto2(3.1) dato(3.0) principal(4.2) limpia(4.2) foto2(4.2) principal(4.2)
+  diapositiva 02-nota2.png · tomas: principal(4.3) limpia(4.3) principal(4.3) limpia(4.3) principal(4.3) dato(3.0) limpia(3.7) principal(3.7) limpia(3.7)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 178 estados · 1175 cuadros · 78.3 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-30-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-madrugada-portada.jpg
+duracion: 78.3 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-madrugada.mp4
+  titulo: Muere Felipe Arizmendi, obispo que defendió a los indígenas en Chiapas
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/oBHbRn_SMbw
+

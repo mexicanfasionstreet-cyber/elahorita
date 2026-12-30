@@ -1,26 +1,4 @@
 {
- "2026-12-23": [
-  {
-   "hora": "05:03",
-   "id": "x_VAld5Wlp8",
-   "titulo": "Ataques rusos en Ucrania dejan al menos 10 muertos antes del alto al fuego"
-  },
-  {
-   "hora": "12:06",
-   "id": "7xdpnw5XtF0",
-   "titulo": "Fiscalía de Jalisco se retracta y pide cerrar el proceso contra un escritor"
-  },
-  {
-   "hora": "15:03",
-   "id": "0RHHypW3ipA",
-   "titulo": "Rusia ataca Ucrania antes del alto al fuego navideño y mata a 20"
-  },
-  {
-   "hora": "20:03",
-   "id": "0fU7gD8460k",
-   "titulo": "ONU nombra a Catherine Pollard secretaria general interina y EU extiende tregua con China"
-  }
- ],
  "2026-12-24": [
   {
    "hora": "05:03",
@@ -156,6 +134,13 @@
    "hora": "20:02",
    "id": "ezzGtpgQ-6s",
    "titulo": "Trump defiende el ataque a Cuba ante la ultraderecha en Mar-a-Lago"
+  }
+ ],
+ "2026-12-30": [
+  {
+   "hora": "05:33",
+   "id": "oBHbRn_SMbw",
+   "titulo": "Muere Felipe Arizmendi, obispo que defendió a los indígenas en Chiapas"
   }
  ]
 }

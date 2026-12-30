@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 186,
+ "segundos_estimados": 68.9,
+ "historias": [
+  {
+   "titulo": "Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las luchas indígenas en Chiapas",
+   "link": "https://elpais.com/mexico/2026-12-30/muere-a-los-86-anos-felipe-arizmendi-el-cardenal-que-reivindico-las-luchas-indigenas-en-chiapas.html",
+   "seccion": "cultura",
+   "medios": 6,
+   "score": 78.6,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Felipe_Arizmendi_Esquivel_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "Agenzia Fides",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Felipe_Arizmendi_Esquivel_2016.jpg",
+    "credito": "Agenzia Fides (CC BY 4.0), Wikimedia Commons",
+    "termino": "Felipe Arizmendi",
+    "archivo": "Felipe_Arizmendi_Esquivel_2016.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/San_Crist%C3%B3bal_de_Las_Casas_18.jpg/1280px-San_Crist%C3%B3bal_de_Las_Casas_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Odysseus79",
+    "pagina": "https://commons.wikimedia.org/wiki/File:San_Crist%C3%B3bal_de_Las_Casas_18.jpg",
+    "credito": "Odysseus79 (Public domain), Wikimedia Commons",
+    "termino": "San Cristóbal de las Casas",
+    "archivo": "San_Cristóbal_de_Las_Casas_18.jpg"
+   }
+  },
+  {
+   "titulo": "México gestiona con Rusia y Ucrania la localización y retorno de connacionales afectados por la guerra",
+   "link": "https://lopezdoriga.com/nacional/mexico-gestiona-con-rusia-y-ucrania-la-localizacion-y-retorno-de-connacionales-afectados-por-la-guerra/",
+   "seccion": "politica",
+   "medios": 4,
+   "score": 70.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg/1280px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854035839016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Lula Oficial",
+    "pagina": "https://commons.wikimedia.org/wiki/File:01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_(54035839016).jpg",
+    "credito": "Lula Oficial (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Claudia Sheinbaum",
+    "archivo": "01.10.2024_-_Cerimônia_de_transmissão_do_Poder_Executivo_Federal_(54035839016).jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "Muere Felipe Arizmendi, obispo que defendió a los indígenas en Chiapas",
+  "gancho": "El obispo que hizo que la Iglesia hablara en lenguas indígenas murió a los 86 años.",
+  "notas": [
+   {
+    "kicker": "CULTURA",
+    "pantalla": "Muere Felipe Arizmendi, obispo emérito de Chiapas",
+    "texto": "Felipe Arizmendi, obispo emérito de San Cristóbal de las Casas, murió a los 86 años tras una convalecencia por complicaciones respiratorias. La Conferencia del Episcopado Mexicano confirmó el fallecimiento. En el año 2000 recibió la encomienda de suceder a Samuel Ruiz al frente de la diócesis, un obispado que fue interlocutor con las comunidades tzeltales, tzotziles y nahuas. Su persistencia logró que el Vaticano permitiera la ordenación de diáconos indígenas y la incorporación de lenguas originarias a las celebraciones litúrgicas.",
+    "foto": "Felipe Arizmendi",
+    "foto2": "San Cristóbal de las Casas",
+    "datos": [
+     "86 años al morir",
+     "Sucedió a Samuel Ruiz en 2000",
+     "Diáconos indígenas autorizados"
+    ]
+   },
+   {
+    "kicker": "POLÍTICA",
+    "pantalla": "México gestiona con Rusia y Ucrania el retorno de connacionales",
+    "texto": "La Secretaría de Relaciones Exteriores informó que México mantiene gestiones diplomáticas con Rusia y Ucrania para localizar, proteger y facilitar el retorno de mexicanos afectados por el conflicto armado. Por instrucciones de la presidenta Claudia Sheinbaum, el titular de la SRE, Roberto Velasco Álvarez, se reunió a principios de diciembre con los embajadores de ambos países. México ha enviado notas diplomáticas para pedir información sobre los connacionales y, cuando los interesados lo solicitan, gestionar la terminación anticipada de sus contratos militares.",
+    "foto": "Claudia Sheinbaum",
+    "foto2": "Secretaría de Relaciones Exteriores",
+    "datos": [
+     "Reuniones con ambos embajadores",
+     "Notas diplomáticas enviadas",
+     "Registros no son un censo"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "ARIZMENDI Y LOS PUEBLOS INDÍGENAS"
+ }
+}

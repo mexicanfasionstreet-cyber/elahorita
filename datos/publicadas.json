@@ -1,32 +1,5 @@
 [
  {
-  "cuando": "2026-12-26T20:03:22-08:00",
-  "origen": "franja-noche",
-  "titulo": "Peña Nieto vuelve a aparecer en México, pero junto a Daniel Guillén, del PVEM",
-  "link": "https://amp.milenio.com/politica/enrique-pena-nieto-reaparece-daniel-guillen-politico-pvem",
-  "entidades": [
-   "daniel",
-   "guillen",
-   "mexico",
-   "nieto",
-   "pena",
-   "pvem"
-  ],
-  "video": "https://youtube.com/shorts/uXuEk1RUsz4"
- },
- {
-  "cuando": "2026-12-26T20:03:22-08:00",
-  "origen": "franja-noche",
-  "titulo": "El exgobernador de Nayarit Roberto Sandoval es condenado a más de siete años de prisión por “operar con recursos de procedencia ilícita”",
-  "link": "https://elpais.com/mexico/2026-12-27/el-exgobernador-de-nayarit-roberto-sandoval-es-condenado-a-mas-de-siete-anos-de-prision-por-operar-con-recursos-de-procedencia-ilicita.html",
-  "entidades": [
-   "nayarit",
-   "roberto",
-   "sandoval"
-  ],
-  "video": "https://youtube.com/shorts/uXuEk1RUsz4"
- },
- {
   "cuando": "2026-12-27T05:37:29-08:00",
   "origen": "franja-madrugada",
   "titulo": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
@@ -206,5 +179,30 @@
    "trump"
   ],
   "video": "https://youtube.com/shorts/ezzGtpgQ-6s"
+ },
+ {
+  "cuando": "2026-12-30T05:33:03-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las luchas indígenas en Chiapas",
+  "link": "https://elpais.com/mexico/2026-12-30/muere-a-los-86-anos-felipe-arizmendi-el-cardenal-que-reivindico-las-luchas-indigenas-en-chiapas.html",
+  "entidades": [
+   "arizmendi",
+   "chiapas",
+   "felipe",
+   "muere"
+  ],
+  "video": "https://youtube.com/shorts/oBHbRn_SMbw"
+ },
+ {
+  "cuando": "2026-12-30T05:33:03-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "México gestiona con Rusia y Ucrania la localización y retorno de connacionales afectados por la guerra",
+  "link": "https://lopezdoriga.com/nacional/mexico-gestiona-con-rusia-y-ucrania-la-localizacion-y-retorno-de-connacionales-afectados-por-la-guerra/",
+  "entidades": [
+   "mexico",
+   "rusia",
+   "ucrania"
+  ],
+  "video": "https://youtube.com/shorts/oBHbRn_SMbw"
  }
 ]

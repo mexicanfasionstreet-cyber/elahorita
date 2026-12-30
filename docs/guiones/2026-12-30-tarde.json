@@ -1,0 +1,45 @@
+{
+ "origen": "ia",
+ "palabras": 145,
+ "segundos_estimados": 53.7,
+ "historias": [
+  {
+   "titulo": "Activan Alertas Naranja y Amarilla por frío en 13 alcaldías de la CDMX para el 31 de diciembre",
+   "link": "https://lopezdoriga.com/nacional/activan-alertas-naranja-y-amarilla-por-frio-en-13-alcaldias-de-la-cdmx-para-el-31-de-diciembre-2026/",
+   "seccion": "clima",
+   "medios": 2,
+   "score": 70.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/1280px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "Catedral_Metropolitana_de_la_Ciudad_de_México_1.jpg"
+   },
+   "foto2": {}
+  }
+ ],
+ "guion": {
+  "titulo": "CDMX activa alertas naranja y amarilla por frío en 13 alcaldías",
+  "gancho": "La madrugada del 31 de diciembre habrá bajas temperaturas y posibles heladas en la capital.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "La Secretaría de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México activó las Alertas Naranja y Amarilla por bajas temperaturas y heladas. El aviso aplica para la madrugada y mañana del jueves 31 de diciembre de 2026, de las 02:00 a las 09:00 horas. La dependencia indicó que se contemplan afectaciones en 13 de las 16 alcaldías de la capital. Se prevé ambiente muy frío con posibles heladas en siete demarcaciones, principalmente en las zonas altas del sur y poniente. La Alerta Amarilla se activó para seis alcaldías del norte, oriente y centro-sur. Protección Civil emitió medidas preventivas para proteger la salud de los capitalinos. Si hay una emergencia por el frío, están disponibles el 911 y el 55-5683-2222.",
+    "pantalla": "Alertas naranja y amarilla por frío en la CDMX",
+    "foto": "Ciudad de México",
+    "foto2": "Secretaría de Gestión Integral de Riesgos y Protección Civil",
+    "datos": [
+     "13 de 16 alcaldías",
+     "02:00 a 09:00 horas",
+     "Posibles heladas en siete demarcaciones"
+    ]
+   }
+  ],
+  "cierre": "En El Ahorita te seguimos informando. Abrígate.",
+  "gancho_pantalla": "FRÍO EN LA CDMX"
+ }
+}

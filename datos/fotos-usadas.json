@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-26T20:01:20+00:00",
-  "archivo": "80-391-9007_kyiv_st.michael's_golden-domed_monastery_rb_18_(cropped).jpg",
-  "termino": "Kiev"
- },
- {
-  "cuando": "2026-12-26T23:01:13+00:00",
-  "archivo": "address_by_the_president_of_ukraine_to_the_parliament_of_the_united_kingdom.jpg",
-  "termino": "Volodímir Zelenski"
- },
- {
-  "cuando": "2026-12-26T23:01:13+00:00",
-  "archivo": "artyom_khvorostenko_-_rollerblading_in_kiev_(maidan).jpg",
-  "termino": "Kiev"
- },
- {
   "cuando": "2026-12-27T04:01:20+00:00",
   "archivo": "enrique_pena_nieto.jpg",
   "termino": "Enrique Peña Nieto"
@@ -153,5 +138,10 @@
   "cuando": "2026-12-30T20:01:11+00:00",
   "archivo": "18.04.2026_-_almoço_oferecido_pelo_presidente_da_república_da_colômbia_-_55215500425.jpg",
   "termino": "Claudia Sheinbaum"
+ },
+ {
+  "cuando": "2026-12-30T23:01:31+00:00",
+  "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
+  "termino": "Ciudad de México"
  }
 ]

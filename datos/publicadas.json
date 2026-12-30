@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-27T12:02:33-08:00",
-  "origen": "franja-manana",
-  "titulo": "México rechaza amenaza de intervención militar en Cuba y exhorta al diálogo",
-  "link": "https://lopezdoriga.com/nacional/mexico-rechaza-amenaza-intervencion-militar-cuba-exhorta-dialogo/",
-  "entidades": [
-   "cuba",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/nWBjXiD5NRE"
- },
- {
   "cuando": "2026-12-27T15:36:53-08:00",
   "origen": "franja-tarde",
   "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
@@ -204,5 +193,19 @@
    "ucrania"
   ],
   "video": "https://youtube.com/shorts/WQ-7rnApwm8"
+ },
+ {
+  "cuando": "2026-12-30T15:03:04-08:00",
+  "origen": "franja-tarde",
+  "titulo": "Activan Alertas Naranja y Amarilla por frío en 13 alcaldías de la CDMX para el 31 de diciembre",
+  "link": "https://lopezdoriga.com/nacional/activan-alertas-naranja-y-amarilla-por-frio-en-13-alcaldias-de-la-cdmx-para-el-31-de-diciembre-2026/",
+  "entidades": [
+   "activan",
+   "alertas",
+   "amarilla",
+   "cdmx",
+   "naranja"
+  ],
+  "video": "https://youtube.com/shorts/Pl1wpMLdYPk"
  }
 ]

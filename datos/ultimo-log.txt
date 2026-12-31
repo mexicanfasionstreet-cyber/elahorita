@@ -1,3 +1,19 @@
-2026-12-31 11:55 Tijuana · franja pendiente: ninguna
+2026-12-31 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (19.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 37
+
+1218 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+540 nuevas, 52589 en 30 dias)
+
+  secciones revisadas con IA: 7 cambio(s)
+  211 historias desde 31 05:00
+    96.0 peso  26.0 · Anuncia Trump arancel de 15% a las importaciones de cobre
+    91.6 peso  24.0 · Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo
+    80.5 peso  15.0 · Díaz-Canel advierte a los cubanos de que “ni las amenazas ni los pelig
+    76.7 peso  12.0 · Un nuevo informe señala las fallas que permitieron a Jeffrey Epstein p
+  tema sensible (sexual_menores): se pregunta

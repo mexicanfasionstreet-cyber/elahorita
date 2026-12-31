@@ -2,38 +2,6 @@
  "offset": 135201085,
  "elegidas": [],
  "lotes": {
-  "12221501": {
-   "n1": {
-    "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-    "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-    "score": 86.7,
-    "medios": 7,
-    "peso": 26.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": "sexual_menores"
-   },
-   "n2": {
-    "titulo": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "score": 76.7,
-    "medios": 3,
-    "peso": 12.5,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   },
-   "n3": {
-    "titulo": "Six members of Maradona's medical team guilty of contributing to his death",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "score": 72.4,
-    "medios": 3,
-    "peso": 12.0,
-    "seguimiento_de": "",
-    "tipo": "franja",
-    "sensible": ""
-   }
-  },
   "12231201": {
    "n1": {
     "titulo": "Fiscalía de Jalisco se retracta y pide cierre de polémico proceso contra un escritor mexicano - AP News",
@@ -247,11 +215,33 @@
     "tipo": "franja",
     "sensible": ""
    }
+  },
+  "12311201": {
+   "n1": {
+    "titulo": "Anuncia Trump arancel de 15% a las importaciones de cobre",
+    "link": "https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108",
+    "score": 96.0,
+    "medios": 7,
+    "peso": 26.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": ""
+   },
+   "n2": {
+    "titulo": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
+    "link": "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
+    "score": 91.6,
+    "medios": 6,
+    "peso": 24.0,
+    "seguimiento_de": "",
+    "tipo": "franja",
+    "sensible": "sexual_menores"
+   }
   }
  },
  "ultimo_lote": {
-  "id": "12300501",
-  "cuando": "2026-12-30T05:01:18-08:00",
-  "opciones": 3
+  "id": "12311201",
+  "cuando": "2026-12-31T12:01:10-08:00",
+  "opciones": 2
  }
 }

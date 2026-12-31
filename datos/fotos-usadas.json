@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-27T04:01:20+00:00",
-  "archivo": "enrique_pena_nieto.jpg",
-  "termino": "Enrique Peña Nieto"
- },
- {
-  "cuando": "2026-12-27T04:01:21+00:00",
-  "archivo": "catedral_de_tepic_(nuestra_señora_de_la_asunción)_lateral.jpg",
-  "termino": "Tepic"
- },
- {
   "cuando": "2026-12-27T13:35:45+00:00",
   "archivo": "beirut_central_district_collage.jpg",
   "termino": "Beirut"
@@ -143,5 +133,15 @@
   "cuando": "2026-12-30T23:01:31+00:00",
   "archivo": "catedral_metropolitana_de_la_ciudad_de_méxico_1.jpg",
   "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-31T04:01:32+00:00",
+  "archivo": "pasadena_city_hall_david_wakely_(cropped).jpg",
+  "termino": "Pasadena"
+ },
+ {
+  "cuando": "2026-12-31T04:01:32+00:00",
+  "archivo": "governor_of_california_gavin_newsom_(cropped_3x4).jpg",
+  "termino": "Gavin Newsom"
  }
 ]

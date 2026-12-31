@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 154,
+ "segundos_estimados": 57.0,
+ "historias": [
+  {
+   "titulo": "California's Rose Parade postponed for first time ever over relentless storm",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "seccion": "clima",
+   "medios": 2,
+   "score": 74.0,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pasadena_City_Hall_David_Wakely_%28cropped%29.jpg/1280px-Pasadena_City_Hall_David_Wakely_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "David Wakely",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pasadena_City_Hall_David_Wakely_(cropped).jpg",
+    "credito": "David Wakely (CC BY-SA 2.5), Wikimedia Commons",
+    "termino": "Pasadena",
+    "archivo": "Pasadena_City_Hall_David_Wakely_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Charles Ommanney – Office of the Governor of California",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg",
+    "credito": "Charles Ommanney – Office of the Governor of California (Public domain), Wikimedia Commons",
+    "termino": "Gavin Newsom",
+    "archivo": "Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "El Desfile de las Rosas de California se pospone por primera vez por una tormenta",
+  "gancho": "El desfile de Año Nuevo más famoso de California nunca se había cancelado por clima, hasta ahora.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "El Desfile de las Rosas, en Pasadena, California, se pospuso por primera vez en sus 137 años de historia debido al mal tiempo. El evento, que se transmite a nivel nacional cada Año Nuevo y reúne a miles de espectadores, es conocido por sus carros alegóricos cubiertos de flores y sus bandas de música. Los organizadores dijeron a la BBC que lo moverán a una fecha posterior, porque una tormenta con lluvia y vientos fuertes seguirá azotando el estado durante días. La tormenta ya ha provocado evacuaciones, rescates acuáticos y el colapso de un muelle en la playa. El gobernador Gavin Newsom envió personal y equipo de emergencia a distintas zonas del estado. El Torneo de las Rosas dará una actualización sobre la nueva fecha este jueves, en conferencia de prensa.",
+    "pantalla": "Desfile de las Rosas se pospone por tormenta",
+    "foto": "Pasadena",
+    "foto2": "Gavin Newsom",
+    "datos": [
+     "137 años de historia",
+     "Primera vez por clima",
+     "Actualización este jueves"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita, al momento.",
+  "gancho_pantalla": "DESFILE DE LAS ROSAS POSPUESTO"
+ }
+}

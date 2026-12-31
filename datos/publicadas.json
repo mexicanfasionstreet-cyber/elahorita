@@ -1,27 +1,5 @@
 [
  {
-  "cuando": "2026-12-27T15:36:53-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Serbia’s student-backed Saicic projected to win presidential election",
-  "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-  "entidades": [
-   "saicic",
-   "serbia"
-  ],
-  "video": "https://youtube.com/shorts/ZcUwD2Z9c3Y"
- },
- {
-  "cuando": "2026-12-27T20:02:32-08:00",
-  "origen": "franja-noche",
-  "titulo": "Trump rechaza firmar controles a chips por riesgo para su relación con China",
-  "link": "https://lopezdoriga.com/internacional/trump-rechaza-firmar-controles-a-chips-por-riesgo-para-su-relacion-con-china/",
-  "entidades": [
-   "china",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/0cQeljJGoRI"
- },
- {
   "cuando": "2026-12-28T05:02:12-08:00",
   "origen": "franja-madrugada",
   "titulo": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
@@ -207,5 +185,17 @@
    "naranja"
   ],
   "video": "https://youtube.com/shorts/Pl1wpMLdYPk"
+ },
+ {
+  "cuando": "2026-12-30T20:02:47-08:00",
+  "origen": "franja-noche",
+  "titulo": "California's Rose Parade postponed for first time ever over relentless storm",
+  "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "california",
+   "parade",
+   "rose"
+  ],
+  "video": "https://youtube.com/shorts/AJdAuR6uDlk"
  }
 ]

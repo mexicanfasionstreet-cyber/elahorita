@@ -1,3 +1,78 @@
-2026-12-30 19:55 Tijuana · franja pendiente: ninguna
+2026-12-30 20:01 Tijuana · franja pendiente: noche
 sin novedades
-sin novedades
+corriendo la franja noche
+  $ --days 2
+  (15.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 39
+  ! Proceso: HTTPError: HTTP Error 429: Too Many Requests
+  ! El Economista: HTTPError: HTTP Error 429: Too Many Requests
+  ! Expansion: HTTPError: HTTP Error 429: Too Many Requests
+
+1113 noticias · 39/42 fuentes · 3 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+343 nuevas, 51504 en 30 dias)
+
+  secciones revisadas con IA: 10 cambio(s)
+  126 historias desde 30 15:00
+    81.4 peso  14.5 · Embajada de Estados Unidos en Cuba emite alerta de seguridad y pide a 
+    77.1 peso  20.5 · Condenan al expresidente Ricardo Martinelli por blanqueo de capitales 
+    74.4 peso  12.0 · ‘A day of reckoning’: landmark report condemns failures to investigate
+    74.0 peso   9.0 · California's Rose Parade postponed for first time ever over relentless
+  $ --franja noche --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-noche.json --link https://24-horas.mx/mundo/embajada-de-estados-unidos-en-cuba-emite-alerta-de-seguridad-y-pide-a-la-poblacion-buscar-refugio/ --previo  --link https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWlLNDFKQkRUQUZELVo3REhEUURQQlBRLTJNWWxKbkY2OV9BeC1zOUlRcXpjSUJiSDNYaU9UamlnY2Zjei02N2dCUVA2MlpSYkFQRDZIaEhRRmpqWENsNUFjZElseV9DcVNuVURpeVBqTThaU1VxM0p6bE93QmlDSldNYnpiVnNYM3dlRnNVRE9obXBEUm5PdnRrZXRid1d5NEU3MlNoT24yeC0xUVdzU3F2a0toZTFUYUQySVZn?oc=5 --previo  --reserva https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss --reserva https://elpais.com/internacional/2026-12-31/trump-se-reune-con-su-equipo-de-seguridad-nacional-mientras-sopesa-retomar-la-guerra-contra-iran.html
+  (9.9 s)
+  material nota 1: 0 palabras de https://24-horas.mx/mundo/embajada-de-estados-unidos-en-cuba
+  material nota 2: 0 palabras de https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWlLNDF
+aviso: la nota 1 tiene poco material (38 palabras); se quita
+aviso: la nota 2 tiene poco material (19 palabras); se quita
+  material nota 1: 512 palabras de https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=
+aviso: se usa la historia de reserva: California's Rose Parade postponed for first time ever over 
+--- GUION (ia) · 1 nota(s) · 154 palabras ~ 57 s ---
+
+TITULO YOUTUBE: El Desfile de las Rosas de California se pospone por primera vez por una tormenta
+GANCHO: El desfile de Año Nuevo más famoso de California nunca se había cancelado por clima, hasta ahora.
+
+[CLIMA] El Desfile de las Rosas, en Pasadena, California, se pospuso por primera vez en sus 137 años de historia debido al mal tiempo. El evento, que se transmite a nivel nacional cada Año Nuevo y reúne a miles de espectadores, es conocido por sus carros alegóricos cubiertos de flores y sus bandas de música. Los organizadores dijeron a la BBC que lo moverán a una fecha posterior, porque una tormenta con lluvia y vientos fuertes seguirá azotando el estado durante días. La tormenta ya ha provocado evacuaciones, rescates acuáticos y el colapso de un muelle en la playa. El gobernador Gavin Newsom envió personal y equipo de emergencia a distintas zonas del estado. El Torneo de las Rosas dará una actualización sobre la nueva fecha este jueves, en conferencia de prensa.
+
+CIERRE: Esto es El Ahorita, al momento.
+
+  fuente: California's Rose Parade postponed for first time ever over relentless (2 medios)
+  foto nota 1: Pasadena -> David Wakely (CC BY-SA 2.5), Wikimedia Commons
+  foto2 nota 1: Gavin Newsom -> Charles Ommanney – Office of the Governor of California (Public domain), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-noche.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-noche.json
+  (10.2 s)
+guion 2026-12-30-noche.json · 154 palabras · proveedor elevenlabs
+
+  gancho     6.24 s  [elevenlabs]  17 palabras con tiempo  El desfile de Año Nuevo más famoso de Califo…
+  nota1     47.20 s  [elevenlabs]  131 palabras con tiempo  El Desfile de las Rosas, en Pasadena, Califo…
+  cierre     2.88 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita, al momento.…
+
+total voz: 57.16 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-30-noche/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-30-noche.json
+  (62.2 s)
+  diapositiva 00-gancho.png · tomas: principal(6.5)
+  diapositiva 01-nota1.png · tomas: principal(2.5) limpia(2.5) dato(3.0) foto2(4.4) principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) dato(4.4)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 12 tomas
+  video cierre: 1 tomas
+subtitulos: 149 estados · 857 cuadros · 57.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-30-noche/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-noche.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-noche-portada.jpg
+duracion: 57.1 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-30-noche.mp4
+  titulo: El Desfile de las Rosas de California se pospone por primera vez por una tormenta
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/AJdAuR6uDlk
+
+  aviso: Telegram no acepto el video (URLError: <urlopen error The write operation timed out>); va el texto

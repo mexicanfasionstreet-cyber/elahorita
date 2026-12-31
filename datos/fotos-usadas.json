@@ -1,25 +1,5 @@
 [
  {
-  "cuando": "2026-12-27T13:35:45+00:00",
-  "archivo": "beirut_central_district_collage.jpg",
-  "termino": "Beirut"
- },
- {
-  "cuando": "2026-12-27T13:35:45+00:00",
-  "archivo": "miguel_diaz-canel_on_july_7,_2025_(cropped).jpg",
-  "termino": "Miguel Díaz-Canel"
- },
- {
-  "cuando": "2026-12-27T20:01:04+00:00",
-  "archivo": "sre_-_panoramio_(1).jpg",
-  "termino": "Secretaría de Relaciones Exteriores"
- },
- {
-  "cuando": "2026-12-27T20:01:04+00:00",
-  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-27T23:35:42+00:00",
   "archivo": "beograd_collage.jpg",
   "termino": "Belgrado"
@@ -158,5 +138,15 @@
   "cuando": "2026-12-31T13:01:05+00:00",
   "archivo": "white_house_north_and_south_sides.jpg",
   "termino": "Casa Blanca"
+ },
+ {
+  "cuando": "2026-12-31T20:15:59+00:00",
+  "archivo": "\"top_secret_sci\"_(top_secret_sensitive_compartmented_information)_cover_sheets_-_from,_classified_intelligence_material_found_during_search_of_mar-a-lago_(cropped).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-31T20:16:00+00:00",
+  "archivo": "lago_pippin,_copper_center,_alaska,_estados_unidos,_2017-08-22,_dd_115-118_pan.jpg",
+  "termino": "Estados Unidos"
  }
 ]

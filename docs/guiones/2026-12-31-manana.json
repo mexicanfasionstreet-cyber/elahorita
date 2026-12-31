@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 115,
+ "segundos_estimados": 42.6,
+ "historias": [
+  {
+   "titulo": "Anuncia Trump arancel de 15% a las importaciones de cobre",
+   "link": "https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108",
+   "seccion": "economia",
+   "medios": 7,
+   "score": 95.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22TOP_SECRET_SCI%22_%28Top_Secret_Sensitive_Compartmented_Information%29_cover_sheets_-_from%2C_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "United States Department of Justice",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%22TOP_SECRET_SCI%22_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg",
+    "credito": "United States Department of Justice (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "\"TOP_SECRET_SCI\"_(Top_Secret_Sensitive_Compartmented_Information)_cover_sheets_-_from,_Classified_intelligence_material_found_during_search_of_Mar-a-Lago_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Lago_Pippin%2C_Copper_Center%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_115-118_PAN.jpg/1280px-Lago_Pippin%2C_Copper_Center%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_115-118_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lago_Pippin,_Copper_Center,_Alaska,_Estados_Unidos,_2017-08-22,_DD_115-118_PAN.jpg",
+    "credito": "Diego Delso (CC BY-SA 4.0), Wikimedia Commons",
+    "archivo": "Lago_Pippin,_Copper_Center,_Alaska,_Estados_Unidos,_2017-08-22,_DD_115-118_PAN.jpg",
+    "termino": "Estados Unidos"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Trump anuncia arancel de 15% al cobre y se disparan los precios",
+  "gancho": "El cobre es pieza clave de la inteligencia artificial, y ahora va a costar más entrar a Estados Unidos.",
+  "notas": [
+   {
+    "kicker": "ECONOMIA",
+    "pantalla": "Trump pone arancel de 15% al cobre refinado",
+    "texto": "Trump anunció un arancel de 15 por ciento a las importaciones de cobre refinado. La medida entra en vigor a partir de enero de 2027. El anuncio disparó los precios del cobre. ¿Por qué importa? El cobre es componente esencial de los productos electrónicos y de los centros de datos que impulsan el auge de la inteligencia artificial. Por eso se volvió un recurso estratégico en la carrera por dominar esa tecnología. Con el arancel, ese insumo clave para la IA entra a Estados Unidos más caro.",
+    "foto": "Donald Trump",
+    "foto2": "Estados Unidos",
+    "datos": [
+     "Arancel de 15% al cobre",
+     "Vigente desde enero de 2027",
+     "Insumo clave de la IA"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "COBRE Y ARANCEL DE TRUMP"
+ }
+}

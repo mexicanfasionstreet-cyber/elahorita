@@ -1,4 +1,69 @@
-2026-12-31 12:10 Tijuana · franja pendiente: ninguna
-sin novedades
-  esperando tu eleccion para manana hasta 12:30
-sin novedades
+2026-12-31 12:15 Tijuana · franja pendiente: ninguna
+[
+ {
+  "accion": "publicar",
+  "historia": {
+   "titulo": "Anuncia Trump arancel de 15% a las importaciones de cobre",
+   "link": "https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108",
+   "score": 96.0,
+   "medios": 7,
+   "peso": 26.0,
+   "seguimiento_de": "",
+   "tipo": "franja",
+   "sensible": ""
+  },
+  "lote": "12311201"
+ }
+]
+  elegiste: Anuncia Trump arancel de 15% a las importaciones de cobre
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-manana.json --link https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108 --previo 
+  (5.2 s)
+  material nota 1: 40 palabras de https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-im
+--- GUION (ia) · 1 nota(s) · 115 palabras ~ 43 s ---
+
+TITULO YOUTUBE: Trump anuncia arancel de 15% al cobre y se disparan los precios
+GANCHO: El cobre es pieza clave de la inteligencia artificial, y ahora va a costar más entrar a Estados Unidos.
+
+[ECONOMIA] Trump anunció un arancel de 15 por ciento a las importaciones de cobre refinado. La medida entra en vigor a partir de enero de 2027. El anuncio disparó los precios del cobre. ¿Por qué importa? El cobre es componente esencial de los productos electrónicos y de los centros de datos que impulsan el auge de la inteligencia artificial. Por eso se volvió un recurso estratégico en la carrera por dominar esa tecnología. Con el arancel, ese insumo clave para la IA entra a Estados Unidos más caro.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: Anuncia Trump arancel de 15% a las importaciones de cobre (7 medios)
+  foto nota 1: Donald Trump -> United States Department of Justice (Public domain), Wikimedia Commons
+  foto2 nota 1: Estados Unidos -> Diego Delso (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-manana.json
+  (6.8 s)
+guion 2026-12-31-manana.json · 115 palabras · proveedor elevenlabs
+
+  gancho     6.40 s  [elevenlabs]  19 palabras con tiempo  El cobre es pieza clave de la inteligencia a…
+  nota1     30.24 s  [elevenlabs]  87 palabras con tiempo  Trump anunció un arancel de 15 por ciento a …
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 40.60 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-31-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-manana.json
+  (50.1 s)
+  diapositiva 00-gancho.png · tomas: principal(6.7)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(1.8) dato(3.0) foto2(4.1) principal(4.1) limpia(4.1) foto2(4.1) dato(4.3)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 107 estados · 609 cuadros · 40.6 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-31-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-manana-portada.jpg
+duracion: 40.6 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-manana.mp4
+  titulo: Trump anuncia arancel de 15% al cobre y se disparan los precios
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/J3wKQ977U90
+

@@ -1,5 +1,5 @@
 {
- "offset": 135201085,
+ "offset": 135201086,
  "elegidas": [],
  "lotes": {
   "12231201": {
@@ -238,10 +238,5 @@
     "sensible": "sexual_menores"
    }
   }
- },
- "ultimo_lote": {
-  "id": "12311201",
-  "cuando": "2026-12-31T12:01:10-08:00",
-  "opciones": 2
  }
 }

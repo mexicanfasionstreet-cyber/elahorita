@@ -1,35 +1,5 @@
 [
  {
-  "cuando": "2026-12-28T07:57:55-08:00",
-  "origen": "nota",
-  "titulo": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
-  "link": "https://www.lamarea.com/2026/12/28/eeuu-ataca-cuba/",
-  "entidades": [
-   "afp",
-   "cuba",
-   "donald",
-   "estados",
-   "habana",
-   "hicieron",
-   "manuel",
-   "reuters",
-   "sanchez",
-   "trump",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/q8Da0gic30Q"
- },
- {
-  "cuando": "2026-12-28T12:07:16-08:00",
-  "origen": "franja-manana",
-  "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
-  "link": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-  "entidades": [
-   "cuba"
-  ],
-  "video": "https://youtube.com/shorts/kfcuf8n4SmU"
- },
- {
   "cuando": "2026-12-28T15:07:04-08:00",
   "origen": "franja-tarde",
   "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
@@ -208,5 +178,16 @@
    "us"
   ],
   "video": "https://youtube.com/shorts/i3zJXY1HmAk"
+ },
+ {
+  "cuando": "2026-12-31T12:16:59-08:00",
+  "origen": "franja-manana",
+  "titulo": "Anuncia Trump arancel de 15% a las importaciones de cobre",
+  "link": "https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108",
+  "entidades": [
+   "anuncia",
+   "trump"
+  ],
+  "video": "https://youtube.com/shorts/J3wKQ977U90"
  }
 ]

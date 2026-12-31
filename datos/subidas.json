@@ -1,26 +1,4 @@
 {
- "2026-12-24": [
-  {
-   "hora": "05:03",
-   "id": "YhBmBfVPWRU",
-   "titulo": "China amenaza con represalias comerciales y Fiscalía de CDMX investiga acusaciones contra…"
-  },
-  {
-   "hora": "12:02",
-   "id": "gOMsoaAfJNo",
-   "titulo": "Rubio baja las expectativas de una operación en Cuba y Trump dice que no tiene petróleo"
-  },
-  {
-   "hora": "15:02",
-   "id": "nwu53Wwa-70",
-   "titulo": "Grecia Quiroz se registra para disputar Michoacán como independiente"
-  },
-  {
-   "hora": "20:36",
-   "id": "MIR-USGbw6o",
-   "titulo": "Sheinbaum manda feliz Navidad y saluda a mexicanos en EU"
-  }
- ],
  "2026-12-25": [
   {
    "hora": "05:02",
@@ -156,6 +134,13 @@
    "hora": "20:02",
    "id": "AJdAuR6uDlk",
    "titulo": "El Desfile de las Rosas de California se pospone por primera vez por una tormenta"
+  }
+ ],
+ "2026-12-31": [
+  {
+   "hora": "05:02",
+   "id": "i3zJXY1HmAk",
+   "titulo": "EU pide a sus ciudadanos salir de Cuba y Trump prohíbe autos chinos"
   }
  ]
 }

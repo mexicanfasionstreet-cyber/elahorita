@@ -1,3 +1,80 @@
-2026-12-31 04:55 Tijuana · franja pendiente: ninguna
+2026-12-31 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (20.6 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 52
+
+1200 noticias · 42/42 fuentes · 0 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+545 nuevas, 52049 en 30 dias)
+
+  secciones revisadas con IA: 9 cambio(s)
+  236 historias desde 30 20:00
+    82.0 peso  19.5 · EU recomienda a sus ciudadanos abandonar Cuba en una nueva alerta de s
+    74.4 peso  13.0 · Trump signs legislation to ban Chinese cars from US market
+    69.3 peso  12.5 · Tour Bus Crash in Turkey Kills at Least 23
+    68.9 peso   5.0 · Temblor en México HOY 31 de diciembre: Registro de sismos por el SSN |
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-madrugada.json --link https://lopezdoriga.com/internacional/eu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/ --previo  --link https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss --previo  --reserva https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html --reserva https://www.milenio.com/estados/sismo-a-que-hora-temblo-mexico-hoy-31-diciembre-2026-en-vivo
+  (6.1 s)
+omienda-a-sus-ci
+  material nota 2: 469 palabras de https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=
+aviso: guion recortado para caber en 60-75 s
+
+--- GUION (ia) · 2 nota(s) · 176 palabras ~ 65 s ---
+
+TITULO YOUTUBE: EU pide a sus ciudadanos salir de Cuba y Trump prohíbe autos chinos
+GANCHO: Dos decisiones de Washington que cambian planes de viaje y de compra.
+
+[MUNDO] La Embajada de Estados Unidos en La Habana recomendó a sus ciudadanos considerar abandonar Cuba. La alerta pide limitar su visibilidad en espacios públicos y mantenerse atentos a cambios en la situación. El aeropuerto José Martí sigue operando y algunos vuelos ya se reanudaron, aunque puede haber cancelaciones y retrasos. La embajada también pidió evitar multitudes y manifestaciones, y avisó que no dará servicios consulares de rutina del 29 de diciembre al 1 de enero por las fiestas.
+
+[ECONOMIA] Donald Trump firmó una ley que prohíbe vender autos chinos en Estados Unidos hasta al menos 2042. La medida, llamada Ley de Seguridad de Vehículos Conectados, también aplica a vehículos de Corea del Norte, Irán y Rusia. El Congreso la aprobó el 17 de diciembre con apoyo de republicanos y demócratas, y el Departamento de Comercio podrá extender la prohibición. China respondió que Estados Unidos violó las leyes de la economía de mercado y politizó el comercio.
+
+CIERRE: Esto es El Ahorita. Nos vemos en el siguiente.
+
+  fuente: EU recomienda a sus ciudadanos abandonar Cuba en una nueva alerta de s (5 medios)
+  fuente: Trump signs legislation to ban Chinese cars from US market (3 medios)
+  foto nota 1: sin foto libre nueva para 'Embajada de Estados Unidos en La Habana'
+  foto2 nota 1: La Habana -> Felimartinez (CC BY-SA 2.0), Wikimedia Commons
+  foto nota 2: Donald Trump -> Daniel Torok (Public domain), Wikimedia Commons
+  foto2 nota 2: Casa Blanca -> (top) Cezary p (bottom) MattWade (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-madrugada.json
+  (14.2 s)
+guion 2026-12-31-madrugada.json · 176 palabras · proveedor elevenlabs
+
+  gancho     4.08 s  [elevenlabs]  12 palabras con tiempo  Dos decisiones de Washington que cambian pla…
+  nota1     30.32 s  [elevenlabs]  78 palabras con tiempo  La Embajada de Estados Unidos en La Habana r…
+  nota2     30.32 s  [elevenlabs]  77 palabras con tiempo  Donald Trump firmó una ley que prohíbe vende…
+  cierre     3.12 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en el siguient…
+
+total voz: 68.96 s (4 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2026-12-31-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2026-12-31-madrugada.json
+  (93.8 s)
+  diapositiva 00-gancho.png · tomas: principal(4.4)
+  diapositiva 01-nota1.png · tomas: principal(3.5) foto2(3.5) dato(3.0) principal(2.4) dato(3.0) foto2(5.0) principal(5.0) dato(3.0) foto2(2.3)
+  diapositiva 02-nota2.png · tomas: principal(2.6) limpia(2.6) dato(3.0) foto2(4.1) principal(4.1) dato(3.0) limpia(3.7) foto2(3.7) principal(3.7)
+  diapositiva 03-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 9 tomas
+  video nota2: 9 tomas
+  video cierre: 1 tomas
+subtitulos: 168 estados · 1034 cuadros · 69.0 s
+salida -> /home/runner/work/elahorita/elahorita/build/2026-12-31-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-madrugada-portada.jpg
+duracion: 69.0 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2026-12-31-madrugada.mp4
+  titulo: EU pide a sus ciudadanos salir de Cuba y Trump prohíbe autos chinos
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/i3zJXY1HmAk
+

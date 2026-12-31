@@ -143,5 +143,20 @@
   "cuando": "2026-12-31T04:01:32+00:00",
   "archivo": "governor_of_california_gavin_newsom_(cropped_3x4).jpg",
   "termino": "Gavin Newsom"
+ },
+ {
+  "cuando": "2026-12-31T13:01:04+00:00",
+  "archivo": "ballet_nacional_de_cuba.jpg",
+  "termino": "La Habana"
+ },
+ {
+  "cuando": "2026-12-31T13:01:04+00:00",
+  "archivo": "official_presidential_portrait_of_president_donald_j._trump_(2025).jpg",
+  "termino": "Donald Trump"
+ },
+ {
+  "cuando": "2026-12-31T13:01:05+00:00",
+  "archivo": "white_house_north_and_south_sides.jpg",
+  "termino": "Casa Blanca"
  }
 ]

@@ -1,0 +1,83 @@
+{
+ "origen": "ia",
+ "palabras": 176,
+ "segundos_estimados": 65.2,
+ "historias": [
+  {
+   "titulo": "EU recomienda a sus ciudadanos abandonar Cuba en una nueva alerta de seguridad",
+   "link": "https://lopezdoriga.com/internacional/eu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 82.0,
+   "sensible": "",
+   "foto": {},
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ballet_Nacional_de_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Felimartinez",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ballet_Nacional_de_Cuba.jpg",
+    "credito": "Felimartinez (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "Ballet_Nacional_de_Cuba.jpg"
+   }
+  },
+  {
+   "titulo": "Trump signs legislation to ban Chinese cars from US market",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "seccion": "economia",
+   "medios": 3,
+   "score": 74.4,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Daniel Torok",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "credito": "Daniel Torok (Public domain), Wikimedia Commons",
+    "termino": "Donald Trump",
+    "archivo": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "(top) Cezary p (bottom) MattWade",
+    "pagina": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+    "credito": "(top) Cezary p (bottom) MattWade (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Casa Blanca",
+    "archivo": "White_House_north_and_south_sides.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "EU pide a sus ciudadanos salir de Cuba y Trump prohíbe autos chinos",
+  "gancho": "Dos decisiones de Washington que cambian planes de viaje y de compra.",
+  "gancho_pantalla": "WASHINGTON DOS FRENTES",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "EU recomienda a sus ciudadanos abandonar Cuba",
+    "texto": "La Embajada de Estados Unidos en La Habana recomendó a sus ciudadanos considerar abandonar Cuba. La alerta pide limitar su visibilidad en espacios públicos y mantenerse atentos a cambios en la situación. El aeropuerto José Martí sigue operando y algunos vuelos ya se reanudaron, aunque puede haber cancelaciones y retrasos. La embajada también pidió evitar multitudes y manifestaciones, y avisó que no dará servicios consulares de rutina del 29 de diciembre al 1 de enero por las fiestas.",
+    "foto": "Embajada de Estados Unidos en La Habana",
+    "foto2": "La Habana",
+    "datos": [
+     "Limitar su visibilidad",
+     "Aeropuerto José Martí operando",
+     "Sin servicios consulares de rutina"
+    ]
+   },
+   {
+    "kicker": "ECONOMIA",
+    "pantalla": "Trump firma ley que prohíbe autos chinos en EU",
+    "texto": "Donald Trump firmó una ley que prohíbe vender autos chinos en Estados Unidos hasta al menos 2042. La medida, llamada Ley de Seguridad de Vehículos Conectados, también aplica a vehículos de Corea del Norte, Irán y Rusia. El Congreso la aprobó el 17 de diciembre con apoyo de republicanos y demócratas, y el Departamento de Comercio podrá extender la prohibición. China respondió que Estados Unidos violó las leyes de la economía de mercado y politizó el comercio.",
+    "foto": "Donald Trump",
+    "foto2": "Casa Blanca",
+    "datos": [
+     "Prohibición hasta 2042",
+     "Aprobada el 17 de diciembre",
+     "Aranceles al cobre: 15% y 30%"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente."
+ }
+}

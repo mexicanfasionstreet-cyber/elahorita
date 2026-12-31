@@ -1,17 +1,5 @@
 [
  {
-  "cuando": "2026-12-28T05:02:12-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-  "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-  "entidades": [
-   "china",
-   "taiwan",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/-4Y9WDi9rvA"
- },
- {
   "cuando": "2026-12-28T07:57:55-08:00",
   "origen": "nota",
   "titulo": "\"Los Estados Unidos ya llegaron\" EE.UU. atacó Cuba en la madrugada de este lunes. Según el presidente Donald Trump, se trató de un \"ataque de precisión\" que destruyó una instalación militar y el astillero naval en el puerto de La Habana. De acuerdo con varios testigos, las bombas sonaron en la madrugada y despertaron a vecinos de barrios aledaños al astillero. \"Los Estados Unidos ya llegaron, llegaron los americanos a Cuba a atacar. Hicieron este ataque. A ver qué Cuba hace, a ver cómo reacciona Cuba para ellos poder contraatacar\", comentó a la AFP Manuel Sánchez, un residente de la capital que fue testigo del momento. 🎥 AFP y Reuters #Cuba #LaHabana #EEUU #BBCMundo",
@@ -197,5 +185,28 @@
    "rose"
   ],
   "video": "https://youtube.com/shorts/AJdAuR6uDlk"
+ },
+ {
+  "cuando": "2026-12-31T05:02:54-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "EU recomienda a sus ciudadanos abandonar Cuba en una nueva alerta de seguridad",
+  "link": "https://lopezdoriga.com/internacional/eu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/",
+  "entidades": [
+   "cuba",
+   "eu"
+  ],
+  "video": "https://youtube.com/shorts/i3zJXY1HmAk"
+ },
+ {
+  "cuando": "2026-12-31T05:02:54-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "Trump signs legislation to ban Chinese cars from US market",
+  "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "chinese",
+   "trump",
+   "us"
+  ],
+  "video": "https://youtube.com/shorts/i3zJXY1HmAk"
  }
 ]

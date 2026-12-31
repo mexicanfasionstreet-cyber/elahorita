@@ -148,5 +148,25 @@
   "cuando": "2026-12-31T20:16:00+00:00",
   "archivo": "lago_pippin,_copper_center,_alaska,_estados_unidos,_2017-08-22,_dd_115-118_pan.jpg",
   "termino": "Estados Unidos"
+ },
+ {
+  "cuando": "2026-12-31T23:01:12+00:00",
+  "archivo": "atlacomulco_zócalo,_estado_de_méxico-_atlacomulco_zócalo_state_of_mexico_(22960215500).jpg",
+  "termino": "Atlacomulco"
+ },
+ {
+  "cuando": "2026-12-31T23:01:13+00:00",
+  "archivo": "5829_paseo_de_la_viga_con_la_iglesia_de_iztacalco.jpg",
+  "termino": "Ciudad de México"
+ },
+ {
+  "cuando": "2026-12-31T23:01:13+00:00",
+  "archivo": "hollywood_sign_(8485145044).jpg",
+  "termino": "Los Ángeles"
+ },
+ {
+  "cuando": "2026-12-31T23:01:13+00:00",
+  "archivo": "golden_gate_bridge_as_seen_from_battery_east.jpg",
+  "termino": "San Francisco"
  }
 ]

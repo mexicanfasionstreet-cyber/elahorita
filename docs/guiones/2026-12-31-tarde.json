@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 191,
+ "segundos_estimados": 70.7,
+ "historias": [
+  {
+   "titulo": "Cae Cristian Zuriel “N”, presunto autor material del homicidio de dos funcionarios cercanos a Clara Brugada",
+   "link": "https://lopezdoriga.com/nacional/cae-cristian-zuriel-n-presunto-autor-material-del-homicidio-de-dos-funcionarios-cercanos-a-clara-brugada/",
+   "seccion": "seguridad",
+   "medios": 6,
+   "score": 89.7,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Atlacomulco_Z%C3%B3calo%2C_Estado_de_M%C3%A9xico-_Atlacomulco_Z%C3%B3calo_State_of_Mexico_%2822960215500%29.jpg/1280px-Atlacomulco_Z%C3%B3calo%2C_Estado_de_M%C3%A9xico-_Atlacomulco_Z%C3%B3calo_State_of_Mexico_%2822960215500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Comisión Mexicana de Filmaciones from México D. F., México",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Atlacomulco_Z%C3%B3calo,_Estado_de_M%C3%A9xico-_Atlacomulco_Z%C3%B3calo_State_of_Mexico_(22960215500).jpg",
+    "credito": "Comisión Mexicana de Filmaciones from México D. F., México (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Atlacomulco",
+    "archivo": "Atlacomulco_Zócalo,_Estado_de_México-_Atlacomulco_Zócalo_State_of_Mexico_(22960215500).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg/1280px-5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Pedro Villegas",
+    "pagina": "https://commons.wikimedia.org/wiki/File:5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg",
+    "credito": "Pedro Villegas (Public domain), Wikimedia Commons",
+    "termino": "Ciudad de México",
+    "archivo": "5829_Paseo_de_la_Viga_con_la_iglesia_de_Iztacalco.jpg"
+   }
+  },
+  {
+   "titulo": "California es afectada por tormenta invernal que activa alertas",
+   "link": "https://www.milenio.com/internacional/california-afectada-tormenta-invernal-activa-alertas",
+   "seccion": "clima",
+   "medios": 4,
+   "score": 83.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/1280px-Hollywood_sign_%288485145044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Gnaphron",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+    "credito": "Gnaphron (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "Los Ángeles",
+    "archivo": "Hollywood_sign_(8485145044).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Frank Schulenburg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "credito": "Frank Schulenburg (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "San Francisco",
+    "archivo": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Cae presunto tirador de dos funcionarios de la CDMX en Atlacomulco",
+  "gancho": "Lo buscaban por el homicidio de dos servidores públicos capitalinos y lo hallaron en el Estado de México.",
+  "notas": [
+   {
+    "kicker": "SEGURIDAD",
+    "pantalla": "Detienen a presunto autor material de doble homicidio",
+    "texto": "Fuerzas federales y de la Ciudad de México detuvieron en Atlacomulco, Estado de México, a Cristian Zuriel “N”, alias “Z”. Es señalado como probable responsable de los disparos en la agresión del 20 de mayo de 2025, en la alcaldía Benito Juárez, donde murieron Ximena Guzmán y José Muñoz, servidores públicos del Gobierno capitalino. El detenido tiene 32 años. La captura salió de un operativo coordinado por el Gabinete de Seguridad, con SSPC, Defensa, Semar, Guardia Nacional, CNI y FGR, junto con la SSC y la Policía de Investigación capitalina.",
+    "foto": "Atlacomulco",
+    "foto2": "Ciudad de México",
+    "datos": [
+     "Detenido en Atlacomulco",
+     "Ataque del 20 de mayo de 2025",
+     "32 años de edad"
+    ]
+   },
+   {
+    "kicker": "CLIMA",
+    "pantalla": "Tormenta invernal azota el sur de California",
+    "texto": "El sur de California fue azotado por una enorme tormenta invernal este jueves 31 de diciembre, con lluvias torrenciales, advertencias de inundaciones, deslaves y evacuaciones. El Aeropuerto Internacional de San Francisco registró el miércoles su hora más lluviosa desde 1945, con unos 3.8 centímetros de lluvia. En Oxnard han caído más de cinco centímetros desde la medianoche, y algunas zonas del condado de Los Ángeles podrían recibir más de 30 centímetros para el sábado.",
+    "foto": "Los Ángeles",
+    "foto2": "San Francisco",
+    "datos": [
+     "3.8 centímetros en San Francisco",
+     "Más de 30 centímetros para el sábado",
+     "Desfile de las Rosas pospuesto"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "CAE PRESUNTO TIRADOR EN ATLACOMULCO"
+ }
+}

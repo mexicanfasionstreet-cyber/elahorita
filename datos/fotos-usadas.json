@@ -1,15 +1,5 @@
 [
  {
-  "cuando": "2026-12-28T20:05:41+00:00",
-  "archivo": "07.07.2025_-_almoço_de_trabalho_com_o_presidente_da_república_de_cuba,_miguel_días-canel.jpg",
-  "termino": "Miguel Díaz-Canel"
- },
- {
-  "cuando": "2026-12-28T20:05:41+00:00",
-  "archivo": "1920_centro_asturiano1.jpg",
-  "termino": "La Habana"
- },
- {
   "cuando": "2026-12-28T23:05:46+00:00",
   "archivo": "alumnos,_la_habana,_cuba_(9419813189).jpg",
   "termino": "La Habana"
@@ -178,5 +168,15 @@
   "cuando": "2027-01-01T20:01:11+00:00",
   "archivo": "panorámica_guadalajara_desde_edificio_bansi_hacia_norte_(cropped).jpg",
   "termino": "Guadalajara"
+ },
+ {
+  "cuando": "2027-01-01T23:01:08+00:00",
+  "archivo": "fulgencio_batista_y_raúl_castro_de_niño.jpg",
+  "termino": "Raúl Castro"
+ },
+ {
+  "cuando": "2027-01-01T23:01:08+00:00",
+  "archivo": "dji_0197_crp_wiki.jpg",
+  "termino": "La Habana"
  }
 ]

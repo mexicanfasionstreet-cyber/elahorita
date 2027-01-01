@@ -180,7 +180,8 @@
   "2026-12-31-tarde": "automatica 15:03",
   "2026-12-31-noche": "automatica 20:02",
   "2027-01-01-madrugada": "automatica 05:02",
-  "2027-01-01-manana": "automatica 12:03"
+  "2027-01-01-manana": "automatica 12:03",
+  "2027-01-01-tarde": "automatica 15:02"
  },
  "resumen": "2026-12-31",
  "comandos": 2,

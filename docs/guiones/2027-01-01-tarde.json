@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 175,
+ "segundos_estimados": 64.8,
+ "historias": [
+  {
+   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 6,
+   "score": 83.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Fulgencio_Batista_y_Ra%C3%BAl_Castro_de_ni%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Unknown author Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fulgencio_Batista_y_Ra%C3%BAl_Castro_de_ni%C3%B1o.jpg",
+    "credito": "Unknown author Unknown author (Public domain), Wikimedia Commons",
+    "termino": "Raúl Castro",
+    "archivo": "Fulgencio_Batista_y_Raúl_Castro_de_niño.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "RenaatPeeters",
+    "pagina": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "credito": "RenaatPeeters (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "DJI_0197_crp_wiki.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Raúl Castro habla tras el ataque de EU a Cuba y promete vencer los obstáculos",
+  "gancho": "Raúl Castro rompe el silencio tras el ataque de Estados Unidos a La Habana, pero no lo hace en persona.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Raúl Castro envió un mensaje a los cubanos después del ataque de Estados Unidos contra La Habana del lunes pasado. Dijo que, unidos por el deber y los principios, saldrán adelante y vencerán todos los obstáculos. Es la primera vez que el expresidente, de 95 años, se pronuncia públicamente tras la ofensiva. El comunicado no lo difundió él: lo leyó un presentador del informativo de la televisión estatal cubana. En su mensaje tampoco se refirió directamente al ataque contra una instalación militar en el puerto de La Habana. Sus palabras llegaron en Año Nuevo, cuando Cuba conmemora el 68 aniversario del Triunfo de la Revolución. Castro gobernó oficialmente de 2008 a 2018 y es el principal referente vivo de la generación histórica. Horas después del ataque, Donald Trump dejó abierta la posibilidad de nuevos ataques si el gobierno cubano no accede a las demandas de Washington.",
+    "foto": "Raúl Castro",
+    "foto2": "La Habana",
+    "datos": [
+     "Raúl Castro, de 95 años",
+     "68 aniversario del Triunfo",
+     "Gobernó de 2008 a 2018"
+    ],
+    "pantalla": "Raúl Castro promete vencer los obstáculos"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "RAÚL CASTRO HABLA"
+ }
+}

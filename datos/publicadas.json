@@ -1,19 +1,5 @@
 [
  {
-  "cuando": "2026-12-29T15:02:14-08:00",
-  "origen": "franja-tarde",
-  "titulo": "Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba",
-  "link": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html",
-  "entidades": [
-   "cuba",
-   "estados",
-   "investigan",
-   "polymarket",
-   "unidos"
-  ],
-  "video": "https://youtube.com/shorts/RkY6tlTWhCc"
- },
- {
   "cuando": "2026-12-29T20:02:52-08:00",
   "origen": "franja-noche",
   "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
@@ -213,5 +199,18 @@
    "valle"
   ],
   "video": "https://youtube.com/shorts/1rqaUnzyuI8"
+ },
+ {
+  "cuando": "2027-01-01T15:02:46-08:00",
+  "origen": "franja-tarde",
+  "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+  "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "castro",
+   "cuba",
+   "raul",
+   "saldremos"
+  ],
+  "video": "https://youtube.com/shorts/kLoRNdzsVNw"
  }
 ]

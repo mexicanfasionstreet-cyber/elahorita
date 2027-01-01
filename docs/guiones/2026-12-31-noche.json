@@ -1,0 +1,91 @@
+{
+ "origen": "ia",
+ "palabras": 178,
+ "segundos_estimados": 65.9,
+ "historias": [
+  {
+   "titulo": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+   "seccion": "mundo",
+   "medios": 5,
+   "score": 85.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg/1280px-Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico%2C_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "[1]",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico,_2015_(cropped).jpg",
+    "credito": "[1] (CC BY 2.0), Wikimedia Commons",
+    "termino": "Raúl Castro",
+    "archivo": "Raúl_Castro_Ruz_en_México,_2015_(cropped).jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/British_ships_in_the_Seven_Years_War_before_Havana.jpg/1280px-British_ships_in_the_Seven_Years_War_before_Havana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Rafael Monleón",
+    "pagina": "https://commons.wikimedia.org/wiki/File:British_ships_in_the_Seven_Years_War_before_Havana.jpg",
+    "credito": "Rafael Monleón (Public domain), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "British_ships_in_the_Seven_Years_War_before_Havana.jpg"
+   }
+  },
+  {
+   "titulo": "“Saldremos adelante y venceremos”; Raúl Castro tras el ataque de EU a Cuba",
+   "link": "https://lopezdoriga.com/internacional/saldremos-adelante-y-venceremos-raul-castro-tras-el-ataque-de-eu-a-cuba/",
+   "seccion": "mundo",
+   "medios": 4,
+   "score": 80.1,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lee-Zeldin-EPA-Official-Portrait.jpg/1280px-Lee-Zeldin-EPA-Official-Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Unknown author Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Lee-Zeldin-EPA-Official-Portrait.jpg",
+    "credito": "Unknown author Unknown author (Public domain), Wikimedia Commons",
+    "termino": "Lee Zeldin",
+    "archivo": "Lee-Zeldin-EPA-Official-Portrait.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/UN_HQ_2724390955_bfc562c6a9_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 2.0",
+    "autor": "https://www.flickr.com/people/flickr4jazz/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:UN_HQ_2724390955_bfc562c6a9_(cropped).jpg",
+    "credito": "https://www.flickr.com/people/flickr4jazz/ (CC BY 2.0), Wikimedia Commons",
+    "termino": "Sede de la Organización de las Naciones Unidas",
+    "archivo": "UN_HQ_2724390955_bfc562c6a9_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Raúl Castro habla tras el ataque de EU a Cuba y Trump nombra a Zeldin en la ONU",
+  "gancho": "Raúl Castro rompe el silencio tras el bombardeo de Washington a La Habana, y Trump acomoda otra pieza en su gabinete.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Raúl Castro, expresidente de Cuba, habló por primera vez desde el ataque estadounidense del lunes contra La Habana. Mandó un mensaje al pueblo por la televisión estatal, leído por un presentador, en el que habló del nuevo año y del 68 aniversario del Triunfo de la Revolución. Dijo que, unidos por el deber y los principios, saldremos adelante y venceremos todos los obstáculos. No mencionó el ataque de forma explícita. Washington bombardeó cuatro almacenes en el puerto de La Habana con drones y otro supuesto armamento.",
+    "foto": "Raúl Castro",
+    "foto2": "La Habana",
+    "datos": [
+     "68 aniversario del Triunfo",
+     "Cuatro almacenes bombardeados",
+     "Cuba rompió relaciones con EU"
+    ],
+    "pantalla": "Raúl Castro habla tras el ataque de EU a Cuba"
+   },
+   {
+    "kicker": "MUNDO",
+    "texto": "Donald Trump nombró a Lee Zeldin como embajador interino de Estados Unidos ante la ONU. Lo anunció en Truth Social y dijo que Zeldin conservará su puesto al frente de la EPA, con efecto inmediato. El cambio llega porque Mike Waltz deja la misión ante la ONU para ser secretario de prensa de la Casa Blanca a partir del 1 de enero.",
+    "foto": "Lee Zeldin",
+    "foto2": "Sede de la Organización de las Naciones Unidas",
+    "datos": [
+     "Zeldin conserva la EPA",
+     "Waltz llega el 1 de enero",
+     "Tercer secretario de prensa"
+    ],
+    "pantalla": "Trump nombra a Lee Zeldin embajador ante la ONU"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la siguiente.",
+  "gancho_pantalla": "CUBA Y EU HOY"
+ }
+}

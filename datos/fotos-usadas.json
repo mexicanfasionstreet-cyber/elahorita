@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-28T13:01:13+00:00",
-  "archivo": "2019_rudolph_giuliani,_ex-prefeito_de_nova_york_-_48789790128_(cropped).jpg",
-  "termino": "Donald Trump"
- },
- {
-  "cuando": "2026-12-28T15:56:03+00:00",
-  "archivo": "dji_0197_crp_wiki.jpg",
-  "termino": "La Habana"
- },
- {
-  "cuando": "2026-12-28T15:56:03+00:00",
-  "archivo": "2021_storming_of_the_united_states_capitol_dsc09402-2_(50814812006).jpg",
-  "termino": "Donald Trump"
- },
- {
   "cuando": "2026-12-28T20:05:41+00:00",
   "archivo": "07.07.2025_-_almoço_de_trabalho_com_o_presidente_da_república_de_cuba,_miguel_días-canel.jpg",
   "termino": "Miguel Díaz-Canel"
@@ -183,5 +168,15 @@
   "cuando": "2027-01-01T13:01:05+00:00",
   "archivo": "cu_la_habana_9709_028_(17229424611).jpg",
   "termino": "La Habana"
+ },
+ {
+  "cuando": "2027-01-01T20:01:10+00:00",
+  "archivo": "mexico_relief_location_map.jpg",
+  "termino": "Valle de México"
+ },
+ {
+  "cuando": "2027-01-01T20:01:11+00:00",
+  "archivo": "panorámica_guadalajara_desde_edificio_bansi_hacia_norte_(cropped).jpg",
+  "termino": "Guadalajara"
  }
 ]

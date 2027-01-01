@@ -1,3 +1,72 @@
-2027-01-01 11:55 Tijuana · franja pendiente: ninguna
+2027-01-01 12:00 Tijuana · franja pendiente: manana
 sin novedades
-sin novedades
+corriendo la franja manana
+  $ --days 2
+  (19.3 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 48
+  ! Sismologico: feed vacio
+
+1137 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+454 nuevas, 52233 en 30 dias)
+
+  secciones revisadas con IA: 5 cambio(s)
+  178 historias desde 01 05:00
+    96.9 peso  24.5 · El Valle de México y Guadalajara inauguran 2027 con su primera conting
+    86.0 peso  18.0 · Activan fase 1 de contingencia ambiental en CDMX y Edomex tras festejo
+    75.3 peso  13.0 · Israeli strikes in Gaza kill at least 18 Palestinians
+    73.0 peso  18.5 · Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, seg
+  $ --franja manana --json /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-manana.json --link https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html --previo  --link https://24-horas.mx/cdmx/contingencia-valle-mexico-ano-nuevo-2027/ --previo  --reserva https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank --reserva https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella
+  (6.9 s)
+  material nota 1: 444 palabras de https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-gu
+  material nota 2: 0 palabras de https://24-horas.mx/cdmx/contingencia-valle-mexico-ano-nuevo
+aviso: la nota 2 tiene poco material (43 palabras); se quita
+--- GUION (ia) · 1 nota(s) · 177 palabras ~ 66 s ---
+
+TITULO YOUTUBE: Valle de México y Guadalajara arrancan 2027 con contingencia ambiental
+GANCHO: El año nuevo trajo aire contaminado a dos de las zonas metropolitanas más grandes del país.
+
+[CLIMA] El Valle de México y Guadalajara arrancaron 2027 con su primera contingencia ambiental. En el área noreste de la cuenca, la Comisión Ambiental de la Megalópolis reportó exceso de partículas PM10 desde este viernes. La medida se activó a las 09:00 de la mañana, después de que una estación en Coacalco de Berriozábal registrara 220.7 microgramos por metro cúbico, casi cinco veces más del nivel normativo. La Comisión explicó que hay un sistema de alta presión con viento muy débil, dos inversiones térmicas y emisiones por la pirotecnia y las hogueras de la última noche del año. Por eso se limita la actividad industrial y la circulación de vehículos a gasolina o diésel. En Guadalajara, el Sistema de Monitoreo Atmosférico de Jalisco alertó por exceso de PM2.5 y PM10; en algunos puntos la contingencia llega al nivel III, con recomendación de no salir de casa, suspensión de clases y actividades gubernamentales, y uso de cubrebocas.
+
+CIERRE: Esto es El Ahorita. Mantente informado.
+
+  fuente: El Valle de México y Guadalajara inauguran 2027 con su primera conting (7 medios)
+  foto nota 1: Valle de México -> Carport (CC BY 3.0), Wikimedia Commons
+  foto2 nota 1: Guadalajara -> Isacdaavid (CC BY-SA 4.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-manana.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-manana.json
+  (10.1 s)
+guion 2027-01-01-manana.json · 177 palabras · proveedor elevenlabs
+
+  gancho     5.76 s  [elevenlabs]  16 palabras con tiempo  El año nuevo trajo aire contaminado a dos de…
+  nota1     60.88 s  [elevenlabs]  155 palabras con tiempo  El Valle de México y Guadalajara arrancaron …
+  cierre     3.04 s  [elevenlabs]  6 palabras con tiempo  Esto es El Ahorita. Mantente informado.…
+
+total voz: 70.52 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2027-01-01-manana/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-manana.json
+  (93.4 s)
+  diapositiva 00-gancho.png · tomas: principal(6.0)
+  diapositiva 01-nota1.png · tomas: principal(4.1) limpia(4.1) foto2(4.1) principal(4.1) limpia(4.1) dato(3.0) foto2(2.5) dato(3.0) principal(4.4) limpia(4.4) foto2(4.4) principal(4.4) limpia(4.4) dato(3.0) foto2(3.7) principal(3.7)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 16 tomas
+  video cierre: 1 tomas
+subtitulos: 172 estados · 1058 cuadros · 70.5 s
+salida -> /home/runner/work/elahorita/elahorita/build/2027-01-01-manana/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-manana.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-manana-portada.jpg
+duracion: 70.5 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-manana.mp4
+  titulo: Valle de México y Guadalajara arrancan 2027 con contingencia ambiental
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/1rqaUnzyuI8
+

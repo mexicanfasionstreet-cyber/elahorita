@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 177,
+ "segundos_estimados": 65.6,
+ "historias": [
+  {
+   "titulo": "El Valle de México y Guadalajara inauguran 2027 con su primera contingencia ambiental",
+   "link": "https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html",
+   "seccion": "clima",
+   "medios": 7,
+   "score": 96.9,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mexico_relief_location_map.jpg/1280px-Mexico_relief_location_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "Carport",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mexico_relief_location_map.jpg",
+    "credito": "Carport (CC BY 3.0), Wikimedia Commons",
+    "termino": "Valle de México",
+    "archivo": "Mexico_relief_location_map.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Panor%C3%A1mica_Guadalajara_desde_edificio_Bansi_hacia_norte_%28cropped%29.jpg/1280px-Panor%C3%A1mica_Guadalajara_desde_edificio_Bansi_hacia_norte_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Isacdaavid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg",
+    "credito": "Isacdaavid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Guadalajara",
+    "archivo": "Panorámica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Valle de México y Guadalajara arrancan 2027 con contingencia ambiental",
+  "gancho": "El año nuevo trajo aire contaminado a dos de las zonas metropolitanas más grandes del país.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "El Valle de México y Guadalajara arrancaron 2027 con su primera contingencia ambiental. En el área noreste de la cuenca, la Comisión Ambiental de la Megalópolis reportó exceso de partículas PM10 desde este viernes. La medida se activó a las 09:00 de la mañana, después de que una estación en Coacalco de Berriozábal registrara 220.7 microgramos por metro cúbico, casi cinco veces más del nivel normativo. La Comisión explicó que hay un sistema de alta presión con viento muy débil, dos inversiones térmicas y emisiones por la pirotecnia y las hogueras de la última noche del año. Por eso se limita la actividad industrial y la circulación de vehículos a gasolina o diésel. En Guadalajara, el Sistema de Monitoreo Atmosférico de Jalisco alertó por exceso de PM2.5 y PM10; en algunos puntos la contingencia llega al nivel III, con recomendación de no salir de casa, suspensión de clases y actividades gubernamentales, y uso de cubrebocas.",
+    "pantalla": "Valle de México y Guadalajara, en contingencia ambiental",
+    "foto": "Valle de México",
+    "foto2": "Guadalajara",
+    "datos": [
+     "220.7 microgramos por metro cúbico",
+     "Casi cinco veces el nivel normativo",
+     "Nivel III en algunos puntos"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Mantente informado.",
+  "gancho_pantalla": "CONTINGENCIA AMBIENTAL EN MÉXICO"
+ }
+}

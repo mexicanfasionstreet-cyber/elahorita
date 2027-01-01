@@ -1,20 +1,5 @@
 [
  {
-  "cuando": "2026-12-29T12:02:56-08:00",
-  "origen": "franja-manana",
-  "titulo": "Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque de EU contra La Habana",
-  "link": "https://zetatijuana.com/2026/12/diaz-canel-agradece-a-sheinbaum-el-respaldo-de-mexico-tras-el-ataque-de-eu-contra-la-habana/",
-  "entidades": [
-   "canel",
-   "diaz",
-   "eu",
-   "habana",
-   "mexico",
-   "sheinbaum"
-  ],
-  "video": "https://youtube.com/shorts/tNp2a5ZnR2I"
- },
- {
   "cuando": "2026-12-29T15:02:14-08:00",
   "origen": "franja-tarde",
   "titulo": "Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba",
@@ -216,5 +201,17 @@
    "saldremos"
   ],
   "video": "https://youtube.com/shorts/5ZmhCw-Es-Y"
+ },
+ {
+  "cuando": "2027-01-01T12:02:56-08:00",
+  "origen": "franja-manana",
+  "titulo": "El Valle de México y Guadalajara inauguran 2027 con su primera contingencia ambiental",
+  "link": "https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html",
+  "entidades": [
+   "guadalajara",
+   "mexico",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/1rqaUnzyuI8"
  }
 ]

@@ -1,3 +1,70 @@
-2027-01-01 04:55 Tijuana · franja pendiente: ninguna
+2027-01-01 05:00 Tijuana · franja pendiente: madrugada
 sin novedades
-sin novedades
+corriendo la franja madrugada
+  $ --days 2
+  (19.2 s)
+radar · 42 fuentes · ventana 2 dias
+enlaces de Google News resueltos: 54
+  ! Sismologico: feed vacio
+
+1189 noticias · 41/42 fuentes · 1 errores
+datos   -> /home/runner/work/elahorita/elahorita/docs/data/latest.json
+archivo -> /home/runner/work/elahorita/elahorita/datos/noticias.jsonl (+407 nuevas, 51779 en 30 dias)
+
+  secciones revisadas con IA: 8 cambio(s)
+  161 historias desde 31 20:00
+    95.5 peso  34.5 · "Saldremos adelante y venceremos todos los obstáculos": las primeras d
+    71.6 peso  12.5 · La detención del hombre que apretó el gatillo contra Ximena Guzmán y J
+    69.8 peso   8.5 · Deep snow hampers rescue efforts at avalanche-hit Kashmir village
+    68.6 peso   7.0 · Iran to Host Talks With Regional Powers as Trump Weighs Strikes
+  $ --franja madrugada --json /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-madrugada.json --link https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss --previo “Saldremos adelante y venceremos”; Raúl Castro tras el ataque de EU a Cuba --reserva https://elpais.com/mexico/2027-01-01/la-detencion-del-hombre-que-apreto-el-gatillo-contra-ximena-guzman-y-jose-munoz-abre-la-posibilidad-de-conocer-el-movil-del-homicidio.html --reserva https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir
+  (4.1 s)
+  material nota 1: 490 palabras de https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=R
+--- GUION (ia) · 1 nota(s) · 181 palabras ~ 67 s ---
+
+TITULO YOUTUBE: Raúl Castro habla por primera vez tras el ataque de EU a Cuba
+GANCHO: El mensaje de Raúl Castro llegó por televisión, pero no lo dio él.
+
+[MUNDO] Raúl Castro se pronunció por primera vez desde el ataque de Estados Unidos contra La Habana del lunes pasado. El mensaje no lo difundió él: lo leyó un presentador del informativo de la televisión estatal cubana. En el comunicado, Castro, de 95 años, no se refirió directamente al ataque contra una instalación militar en el puerto de La Habana. Habló de un mejor 2027 y del 68 aniversario del Triunfo de la Revolución, y dijo que, unidos por el deber y los principios, saldrán adelante y vencerán todos los obstáculos. El exmandatario, que estuvo en el poder de 2008 a 2018, es el principal referente vivo de la generación histórica de la Revolución. Su última aparición pública conocida fue el 5 de septiembre, en un acto en La Habana. El 28 de diciembre, horas después del ataque, Donald Trump dejó abierta la posibilidad de nuevos ataques si el gobierno de la isla no accede a las demandas de Washington.
+
+CIERRE: Esto es El Ahorita. Nos vemos en la próxima.
+
+  fuente: "Saldremos adelante y venceremos todos los obstáculos": las primeras d (9 medios)
+  foto nota 1: Raúl Castro -> Unknown author Unknown author (CC BY 2.0), Wikimedia Commons
+  foto2 nota 1: La Habana -> Diego Tirira from Quito, Ecuador (CC BY-SA 2.0), Wikimedia Commons
+
+guion -> /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-madrugada.json
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-madrugada.json
+  (13.2 s)
+guion 2027-01-01-madrugada.json · 181 palabras · proveedor elevenlabs
+
+  gancho     4.32 s  [elevenlabs]  13 palabras con tiempo  El mensaje de Raúl Castro llegó por televisi…
+  nota1     60.96 s  [elevenlabs]  159 palabras con tiempo  Raúl Castro se pronunció por primera vez des…
+  cierre     3.04 s  [elevenlabs]  9 palabras con tiempo  Esto es El Ahorita. Nos vemos en la próxima.…
+
+total voz: 69.16 s (3 segmentos)
+audio -> /home/runner/work/elahorita/elahorita/build/2027-01-01-madrugada/voz-completa.mp3
+
+  $ --guion /home/runner/work/elahorita/elahorita/docs/guiones/2027-01-01-madrugada.json
+  (96.7 s)
+  diapositiva 00-gancho.png · tomas: principal(4.6)
+  diapositiva 01-nota1.png · tomas: principal(2.2) dato(3.0) limpia(4.7) foto2(4.7) dato(3.0) principal(3.6) limpia(3.6) dato(3.0) foto2(4.8) principal(4.8) limpia(4.8) foto2(4.8) principal(4.8) limpia(4.8) foto2(4.8)
+  diapositiva 02-cierre.png (cierre de marca)
+  video gancho: 1 tomas
+  video nota1: 15 tomas
+  video cierre: 1 tomas
+subtitulos: 173 estados · 1037 cuadros · 69.2 s
+salida -> /home/runner/work/elahorita/elahorita/build/2027-01-01-madrugada/subtitulos.mov
+
+video -> /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-madrugada.mp4
+portada -> /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-madrugada-portada.jpg
+duracion: 69.2 s
+
+  subiendo a YouTube (public)
+subiendo /home/runner/work/elahorita/elahorita/docs/videos/2027-01-01-madrugada.mp4
+  titulo: Raúl Castro habla por primera vez tras el ataque de EU a Cuba
+  canal: El Ahorita  ·  id UCBw_c7Qm4Fb0WHqRdx6EUoQ
+
+listo: https://youtube.com/shorts/5ZmhCw-Es-Y
+

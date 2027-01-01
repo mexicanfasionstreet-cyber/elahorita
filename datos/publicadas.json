@@ -1,33 +1,5 @@
 [
  {
-  "cuando": "2026-12-28T20:03:14-08:00",
-  "origen": "franja-noche",
-  "titulo": "México, Brasil y Canadá expresan preocupación por ataques de EE.UU. contra Cuba y piden evitar nueva ofensiva",
-  "link": "https://lopezdoriga.com/nacional/mexico-brasil-y-canada-expresan-preocupacion-por-ataques-de-eu-contra-cuba-y-piden-evitar-nueva-ofensiva/",
-  "entidades": [
-   "brasil",
-   "canada",
-   "cuba",
-   "mexico"
-  ],
-  "video": "https://youtube.com/shorts/XSXrJ013-wI"
- },
- {
-  "cuando": "2026-12-29T05:02:27-08:00",
-  "origen": "franja-madrugada",
-  "titulo": "Muere Ana Gabriela Esparza, esposa del futbolista Julián Quiñones",
-  "link": "https://lopezdoriga.com/deportes/muere-ana-gabriela-esparza-esposa-del-futbolista-julian-quinones/",
-  "entidades": [
-   "ana",
-   "esparza",
-   "gabriela",
-   "julian",
-   "muere",
-   "quinones"
-  ],
-  "video": "https://youtube.com/shorts/Tff1V4k0f0c"
- },
- {
   "cuando": "2026-12-29T12:02:56-08:00",
   "origen": "franja-manana",
   "titulo": "Díaz-Canel agradece a Sheinbaum el respaldo de México tras el ataque de EU contra La Habana",
@@ -231,5 +203,18 @@
    "saldremos"
   ],
   "video": "https://youtube.com/shorts/QlRRcfwDvE8"
+ },
+ {
+  "cuando": "2027-01-01T05:02:56-08:00",
+  "origen": "franja-madrugada",
+  "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+  "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+  "entidades": [
+   "castro",
+   "cuba",
+   "raul",
+   "saldremos"
+  ],
+  "video": "https://youtube.com/shorts/5ZmhCw-Es-Y"
  }
 ]

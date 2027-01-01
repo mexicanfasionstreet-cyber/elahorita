@@ -1,26 +1,4 @@
 {
- "2026-12-25": [
-  {
-   "hora": "05:02",
-   "id": "3nswro5pWBE",
-   "titulo": "Ataques rusos en Ucrania dejan dos muertos en plena tregua navideña"
-  },
-  {
-   "hora": "12:01",
-   "id": "r5Ek4E0ABq0",
-   "titulo": "Culiacán: detienen a 4 vinculados con Los Mayos, facción del Cártel de Sinaloa"
-  },
-  {
-   "hora": "15:03",
-   "id": "Tfrqb1qwi4g",
-   "titulo": "Tormenta invernal en EU cancela vuelos y deja sin luz a miles en Navidad"
-  },
-  {
-   "hora": "20:02",
-   "id": "3xOCqTb-O3w",
-   "titulo": "Sheinbaum alerta por frente frío 14 y tormenta invernal en México"
-  }
- ],
  "2026-12-26": [
   {
    "hora": "05:02",
@@ -156,6 +134,13 @@
    "hora": "20:02",
    "id": "QlRRcfwDvE8",
    "titulo": "Raúl Castro habla tras el ataque de EU a Cuba y Trump nombra a Zeldin en la ONU"
+  }
+ ],
+ "2027-01-01": [
+  {
+   "hora": "05:02",
+   "id": "5ZmhCw-Es-Y",
+   "titulo": "Raúl Castro habla por primera vez tras el ataque de EU a Cuba"
   }
  ]
 }

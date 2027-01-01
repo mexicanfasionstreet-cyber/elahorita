@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 181,
+ "segundos_estimados": 67.0,
+ "historias": [
+  {
+   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "seccion": "mundo",
+   "medios": 9,
+   "score": 95.5,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cristina_Fern%C3%A1ndez_and_Ra%C3%BAl_Castro.jpg/1280px-Cristina_Fern%C3%A1ndez_and_Ra%C3%BAl_Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Unknown author Unknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cristina_Fern%C3%A1ndez_and_Ra%C3%BAl_Castro.jpg",
+    "credito": "Unknown author Unknown author (CC BY 2.0), Wikimedia Commons",
+    "termino": "Raúl Castro",
+    "archivo": "Cristina_Fernández_and_Raúl_Castro.jpg"
+   },
+   "foto2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/CU_La_Habana_9709_028_%2817229424611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Diego Tirira from Quito, Ecuador",
+    "pagina": "https://commons.wikimedia.org/wiki/File:CU_La_Habana_9709_028_(17229424611).jpg",
+    "credito": "Diego Tirira from Quito, Ecuador (CC BY-SA 2.0), Wikimedia Commons",
+    "termino": "La Habana",
+    "archivo": "CU_La_Habana_9709_028_(17229424611).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Raúl Castro habla por primera vez tras el ataque de EU a Cuba",
+  "gancho": "El mensaje de Raúl Castro llegó por televisión, pero no lo dio él.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "texto": "Raúl Castro se pronunció por primera vez desde el ataque de Estados Unidos contra La Habana del lunes pasado. El mensaje no lo difundió él: lo leyó un presentador del informativo de la televisión estatal cubana. En el comunicado, Castro, de 95 años, no se refirió directamente al ataque contra una instalación militar en el puerto de La Habana. Habló de un mejor 2027 y del 68 aniversario del Triunfo de la Revolución, y dijo que, unidos por el deber y los principios, saldrán adelante y vencerán todos los obstáculos. El exmandatario, que estuvo en el poder de 2008 a 2018, es el principal referente vivo de la generación histórica de la Revolución. Su última aparición pública conocida fue el 5 de septiembre, en un acto en La Habana. El 28 de diciembre, horas después del ataque, Donald Trump dejó abierta la posibilidad de nuevos ataques si el gobierno de la isla no accede a las demandas de Washington.",
+    "pantalla": "Raúl Castro rompe el silencio tras el ataque",
+    "foto": "Raúl Castro",
+    "foto2": "La Habana",
+    "datos": [
+     "Primera vez que habla",
+     "95 años",
+     "68 aniversario de la Revolución"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en la próxima.",
+  "gancho_pantalla": "RAÚL CASTRO HABLA"
+ }
+}

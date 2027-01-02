@@ -1,16 +1,5 @@
 [
  {
-  "cuando": "2026-12-29T20:02:52-08:00",
-  "origen": "franja-noche",
-  "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
-  "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-  "entidades": [
-   "cuba",
-   "trump"
-  ],
-  "video": "https://youtube.com/shorts/ezzGtpgQ-6s"
- },
- {
   "cuando": "2026-12-30T05:33:03-08:00",
   "origen": "franja-madrugada",
   "titulo": "Muere a los 86 años Felipe Arizmendi, el cardenal que reivindicó las luchas indígenas en Chiapas",
@@ -212,5 +201,17 @@
    "saldremos"
   ],
   "video": "https://youtube.com/shorts/kLoRNdzsVNw"
+ },
+ {
+  "cuando": "2027-01-01T20:03:03-08:00",
+  "origen": "franja-noche",
+  "titulo": "El Valle de México y Guadalajara inauguran 2027 con su primera contingencia ambiental",
+  "link": "https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html",
+  "entidades": [
+   "guadalajara",
+   "mexico",
+   "valle"
+  ],
+  "video": "https://youtube.com/shorts/jeJiIT9npu8"
  }
 ]

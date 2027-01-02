@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 183,
+ "segundos_estimados": 67.8,
+ "historias": [
+  {
+   "titulo": "El Valle de México y Guadalajara inauguran 2027 con su primera contingencia ambiental",
+   "link": "https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html",
+   "seccion": "clima",
+   "medios": 8,
+   "score": 92.8,
+   "sensible": "",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Felipe_de_Berriozabal_Estatua_Coacalco.JPG/1280px-Felipe_de_Berriozabal_Estatua_Coacalco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Felipe_de_Berriozabal_Estatua_Coacalco.JPG",
+    "credito": "ProtoplasmaKid (CC BY-SA 4.0), Wikimedia Commons",
+    "termino": "Coacalco de Berriozábal",
+    "archivo": "Felipe_de_Berriozabal_Estatua_Coacalco.JPG"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/00287_templo_de_san_agust%C3%ADn_2.jpg/1280px-00287_templo_de_san_agust%C3%ADn_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Sergio Aguilar Meza",
+    "pagina": "https://commons.wikimedia.org/wiki/File:00287_templo_de_san_agust%C3%ADn_2.jpg",
+    "credito": "Sergio Aguilar Meza (CC BY-SA 3.0), Wikimedia Commons",
+    "termino": "Guadalajara",
+    "archivo": "00287_templo_de_san_agustín_2.jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "Valle de México y Guadalajara arrancan 2027 con contingencia ambiental",
+  "gancho": "El año nuevo trajo aire contaminado a dos zonas metropolitanas del país.",
+  "notas": [
+   {
+    "kicker": "CLIMA",
+    "texto": "El Valle de México y Guadalajara arrancaron 2027 con su primera contingencia ambiental. En la Zona Noreste del Valle la alerta es por partículas PM10, y en la capital de Jalisco por PM10 y PM2.5. La Comisión Ambiental de la Megalópolis informó que la medida rige desde las nueve de la mañana de este viernes. La detonó una estación en Coacalco de Berriozábal, que registró 220.7 microgramos por metro cúbico de PM10, casi cinco veces más del nivel normativo. La causa: un sistema de alta presión con viento muy débil, dos inversiones térmicas y la pirotecnia y las hogueras de la última noche del año. Por eso se limita o suspende la actividad industrial y la circulación de vehículos a gasolina o diésel. En Guadalajara, el Sistema de Monitoreo Atmosférico de Jalisco reporta exceso de PM2.5 y PM10; en algunos puntos la contingencia llega al nivel III, con recomendación de no salir de casa, suspensión de clases y actividades de gobierno, y uso de cubrebocas.",
+    "foto": "Coacalco de Berriozábal",
+    "foto2": "Guadalajara",
+    "datos": [
+     "220.7 microgramos de PM10",
+     "Casi cinco veces el nivel normativo",
+     "Nivel III en algunos puntos"
+    ],
+    "pantalla": "Valle de México y Guadalajara, en contingencia"
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Mantente informado.",
+  "gancho_pantalla": "CONTINGENCIA AMBIENTAL HOY"
+ }
+}

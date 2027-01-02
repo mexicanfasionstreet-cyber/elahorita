@@ -1,26 +1,4 @@
 {
- "2026-12-26": [
-  {
-   "hora": "05:02",
-   "id": "7EShQnekyM0",
-   "titulo": "Boko Haram mata a 56 soldados de Chad cerca de la frontera con Níger"
-  },
-  {
-   "hora": "12:02",
-   "id": "wFom9ZswTf0",
-   "titulo": "Rusia reanuda ataques contra Kiev al terminar la tregua navideña"
-  },
-  {
-   "hora": "15:02",
-   "id": "SjEPLWiGgrs",
-   "titulo": "Rusia reanuda bombardeos en Ucrania tras la tregua navideña"
-  },
-  {
-   "hora": "20:03",
-   "id": "uXuEk1RUsz4",
-   "titulo": "Peña Nieto reaparece en una foto con Daniel Guillén, del PVEM"
-  }
- ],
  "2026-12-27": [
   {
    "hora": "05:37",
@@ -156,6 +134,13 @@
    "hora": "20:03",
    "id": "jeJiIT9npu8",
    "titulo": "Valle de México y Guadalajara arrancan 2027 con contingencia ambiental"
+  }
+ ],
+ "2027-01-02": [
+  {
+   "hora": "05:02",
+   "id": "7Di5cmloE-8",
+   "titulo": "EE UU e Israel atacan Irán y Teherán responde con misiles"
   }
  ]
 }

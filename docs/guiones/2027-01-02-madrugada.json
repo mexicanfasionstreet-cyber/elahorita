@@ -1,0 +1,53 @@
+{
+ "origen": "ia",
+ "palabras": 165,
+ "segundos_estimados": 61.1,
+ "historias": [
+  {
+   "titulo": "Los mapas de la nueva oleada de ataques de EE UU e Israel y la respuesta de Irán",
+   "link": "https://elpais.com/internacional/2027-01-02/los-mapas-de-la-nueva-oleada-de-ataques-de-ee-uu-e-israel-y-la-respuesta-de-iran.html",
+   "seccion": "mundo",
+   "medios": 8,
+   "score": 99.3,
+   "sensible": "",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Portrait_of_Mojtaba_Khamenei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY 4.0",
+    "autor": "This is a file from the Ali Khamenei website, which states in its footer , \"All Content b…",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg",
+    "credito": "This is a file from the Ali Khamenei website, which states in its footer , \"All Content b… (CC BY 4.0), Wikimedia Commons",
+    "termino": "Mojtaba Jameneí",
+    "archivo": "Portrait_of_Mojtaba_Khamenei.jpg"
+   },
+   "foto2": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Azadi_Tower_%2829358497718%29_%28cropped%29.jpg/1280px-Azadi_Tower_%2829358497718%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Blondinrikard Fröberg from Göteborg, Sweden",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_(29358497718)_(cropped).jpg",
+    "credito": "Blondinrikard Fröberg from Göteborg, Sweden (CC BY 2.0), Wikimedia Commons",
+    "termino": "Teherán",
+    "archivo": "Azadi_Tower_(29358497718)_(cropped).jpg"
+   }
+  }
+ ],
+ "guion": {
+  "titulo": "EE UU e Israel atacan Irán y Teherán responde con misiles",
+  "gancho": "La ofensiva alcanzó 27 ciudades iraníes y Teherán ya respondió contra Israel y el Golfo.",
+  "notas": [
+   {
+    "kicker": "MUNDO",
+    "pantalla": "EE UU e Israel golpean 27 ciudades de Irán",
+    "texto": "Estados Unidos e Israel lanzaron de madrugada una nueva ofensiva contra Irán. El Ejército israelí confirmó que entre los objetivos estaba el líder supremo, Mojtaba Jameneí, aunque no se sabe si resultó herido. Los ataques alcanzaron 27 ciudades, entre ellas Teherán y Mashhad, y dejaron al menos 97 muertos y 389 heridos, según el balance oficial. El Pentágono informó que se usó la bomba GBU-43 MOAB, conocida como la madre de todas las bombas: pesa 9,8 toneladas y es la primera vez desde 2017 que se emplea en combate. Irán respondió con su primer ataque contra Israel desde abril, y la Guardia Revolucionaria dijo haber golpeado instalaciones de la Quinta Flota en Baréin y posiciones de EE UU en Omán. Emiratos Árabes Unidos y Kuwait reportaron la intercepción de misiles. El presidente iraní, Masud Pezeshkián, advirtió que la represalia será aplastante.",
+    "foto": "Mojtaba Jameneí",
+    "foto2": "Teherán",
+    "datos": [
+     "27 ciudades alcanzadas",
+     "97 muertos y 389 heridos",
+     "Bomba MOAB de 9,8 toneladas"
+    ]
+   }
+  ],
+  "cierre": "Esto es El Ahorita. Nos vemos en el siguiente.",
+  "gancho_pantalla": "OFENSIVA CONTRA IRÁN"
+ }
+}
